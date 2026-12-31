@@ -1,0 +1,17 @@
+// The line between somebody's phone and their own Mac. Both keep a connection open to this address, so the phone hears every step at once, wherever it is.
+// Nothing secret in here, and nothing to type in: who may use a line is worked out from the pairing key (src/index.ts).
+{
+  "$schema": "node_modules/wrangler/config-schema.json",
+  "name": "yappy-link",
+  "main": "src/index.ts",
+  "compatibility_date": "2026-12-01",
+  "workers_dev": false,
+  "preview_urls": false,
+  "routes": [{ "pattern": "link.yappy.mov", "custom_domain": true }],
+  "durable_objects": { "bindings": [{ "name": "LINE", "class_name": "Line" }] },
+  "exports": { "Line": { "type": "durable-object", "storage": "sqlite" } },
+  // For one address on the internet, which a whole house can share.
+  "ratelimits": [{ "name": "DOOR", "namespace_id": "7711", "simple": { "limit": 900, "period": 60 } }],
+  // Our own lines only. Addresses and names of lines aren't kept.
+  "observability": { "enabled": true, "logs": { "enabled": true, "invocation_logs": false } }
+}

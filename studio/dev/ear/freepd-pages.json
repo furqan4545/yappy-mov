@@ -1,0 +1,1457 @@
+{
+ "note": "What stood on the pages of freepd.com (2024, web archive). Each page says that all its music is CC0 1.0. Made by music.py pages.",
+ "tracks": [
+  {
+   "title": "Study and Relax",
+   "author": "Kevin MacLeod",
+   "file": "Study and Relax.mp3",
+   "page": "https://web.archive.org/web/2024/https://freepd.com/"
+  },
+  {
+   "title": "The Celebrated Minuet",
+   "author": "Rafael Krux",
+   "file": "The Celebrated Minuet.mp3",
+   "page": "https://web.archive.org/web/2024/https://freepd.com/"
+  },
+  {
+   "title": "Battle Ready",
+   "author": "Bryan Teoh",
+   "file": "Battle Ready.mp3",
+   "page": "https://web.archive.org/web/2024/https://freepd.com/epic.php"
+  },
+  {
+   "title": "Think About It",
+   "author": "Bryan Teoh",
+   "file": "Think About It.mp3",
+   "page": "https://web.archive.org/web/2024/https://freepd.com/epic.php"
+  },
+  {
+   "title": "Release the Hybrids",
+   "author": "Bryan Teoh",
+   "file": "Release the Hybrids.mp3",
+   "page": "https://web.archive.org/web/2024/https://freepd.com/epic.php"
+  },
+  {
+   "title": "Honor Bound",
+   "author": "Bryan Teoh",
+   "file": "Honor Bound.mp3",
+   "page": "https://web.archive.org/web/2024/https://freepd.com/epic.php"
+  },
+  {
+   "title": "Go On Without Me",
+   "author": "Bryan Teoh",
+   "file": "Go On Without Me.mp3",
+   "page": "https://web.archive.org/web/2024/https://freepd.com/epic.php"
+  },
+  {
+   "title": "The Ice Giants",
+   "author": "Kevin MacLeod",
+   "file": "The Ice Giants.mp3",
+   "page": "https://web.archive.org/web/2024/https://freepd.com/epic.php"
+  },
+  {
+   "title": "Gothamlicious",
+   "author": "Kevin MacLeod",
+   "file": "Gothamlicious.mp3",
+   "page": "https://web.archive.org/web/2024/https://freepd.com/epic.php"
+  },
+  {
+   "title": "New Hero in Town",
+   "author": "Kevin MacLeod",
+   "file": "New Hero in Town.mp3",
+   "page": "https://web.archive.org/web/2024/https://freepd.com/epic.php"
+  },
+  {
+   "title": "Strength of the Titans",
+   "author": "Kevin MacLeod",
+   "file": "Strength of the Titans.mp3",
+   "page": "https://web.archive.org/web/2024/https://freepd.com/epic.php"
+  },
+  {
+   "title": "Ancient Rite",
+   "author": "Kevin MacLeod",
+   "file": "Ancient Rite.mp3",
+   "page": "https://web.archive.org/web/2024/https://freepd.com/epic.php"
+  },
+  {
+   "title": "Evil Incoming",
+   "author": "Kevin MacLeod",
+   "file": "Evil Incoming.mp3",
+   "page": "https://web.archive.org/web/2024/https://freepd.com/epic.php"
+  },
+  {
+   "title": "Night Vigil",
+   "author": "Kevin MacLeod",
+   "file": "Night Vigil.mp3",
+   "page": "https://web.archive.org/web/2024/https://freepd.com/epic.php"
+  },
+  {
+   "title": "Adventure",
+   "author": "Rafael Krux",
+   "file": "Adventure.mp3",
+   "page": "https://web.archive.org/web/2024/https://freepd.com/epic.php"
+  },
+  {
+   "title": "Behind Enemy Lines",
+   "author": "Rafael Krux",
+   "file": "Behind Enemy Lines.mp3",
+   "page": "https://web.archive.org/web/2024/https://freepd.com/epic.php"
+  },
+  {
+   "title": "Mothership",
+   "author": "Rafael Krux",
+   "file": "Mothership.mp3",
+   "page": "https://web.archive.org/web/2024/https://freepd.com/epic.php"
+  },
+  {
+   "title": "Emotional Blockbuster 2",
+   "author": "Rafael Krux",
+   "file": "Emotional Blockbuster 2.mp3",
+   "page": "https://web.archive.org/web/2024/https://freepd.com/epic.php"
+  },
+  {
+   "title": "Hit n Smash",
+   "author": "Rafael Krux",
+   "file": "Hit n Smash.mp3",
+   "page": "https://web.archive.org/web/2024/https://freepd.com/epic.php"
+  },
+  {
+   "title": "Cornfield Chase",
+   "author": "Rafael Krux",
+   "file": "Cornfield Chase.mp3",
+   "page": "https://web.archive.org/web/2024/https://freepd.com/epic.php"
+  },
+  {
+   "title": "Rulers of Our Lands",
+   "author": "Rafael Krux",
+   "file": "Rulers of Our Lands.mp3",
+   "page": "https://web.archive.org/web/2024/https://freepd.com/epic.php"
+  },
+  {
+   "title": "Black Knight",
+   "author": "Rafael Krux",
+   "file": "Black Knight.mp3",
+   "page": "https://web.archive.org/web/2024/https://freepd.com/epic.php"
+  },
+  {
+   "title": "Heroic Adventure",
+   "author": "Rafael Krux",
+   "file": "Heroic Adventure.mp3",
+   "page": "https://web.archive.org/web/2024/https://freepd.com/epic.php"
+  },
+  {
+   "title": "Video Game Blockbuster",
+   "author": "Rafael Krux",
+   "file": "Video Game Blockbuster.mp3",
+   "page": "https://web.archive.org/web/2024/https://freepd.com/epic.php"
+  },
+  {
+   "title": "Big Eyes",
+   "author": "Rafael Krux",
+   "file": "Big Eyes.mp3",
+   "page": "https://web.archive.org/web/2024/https://freepd.com/epic.php"
+  },
+  {
+   "title": "Night Attack",
+   "author": "Rafael Krux",
+   "file": "Night Attack.mp3",
+   "page": "https://web.archive.org/web/2024/https://freepd.com/epic.php"
+  },
+  {
+   "title": "Epic Blockbuster 2",
+   "author": "Rafael Krux",
+   "file": "Epic Blockbuster 2.mp3",
+   "page": "https://web.archive.org/web/2024/https://freepd.com/epic.php"
+  },
+  {
+   "title": "Kings Trailer",
+   "author": "Rafael Krux",
+   "file": "Kings Trailer.mp3",
+   "page": "https://web.archive.org/web/2024/https://freepd.com/epic.php"
+  },
+  {
+   "title": "Epic Boss Battle",
+   "author": "Rafael Krux",
+   "file": "Epic Boss Battle.mp3",
+   "page": "https://web.archive.org/web/2024/https://freepd.com/epic.php"
+  },
+  {
+   "title": "Assassin",
+   "author": "Rafael Krux",
+   "file": "Assassin.mp3",
+   "page": "https://web.archive.org/web/2024/https://freepd.com/epic.php"
+  },
+  {
+   "title": "Lonely Mountain",
+   "author": "Rafael Krux",
+   "file": "Lonely Mountain.mp3",
+   "page": "https://web.archive.org/web/2024/https://freepd.com/epic.php"
+  },
+  {
+   "title": "The Range",
+   "author": "Rafael Krux",
+   "file": "The Range.mp3",
+   "page": "https://web.archive.org/web/2024/https://freepd.com/epic.php"
+  },
+  {
+   "title": "Awkward Apocalyptic Pickup",
+   "author": "Anonymous",
+   "file": "Awkward Apocalyptic Pickup.mp3",
+   "page": "https://web.archive.org/web/2024/https://freepd.com/misc.php"
+  },
+  {
+   "title": "Improv for Evil",
+   "author": "Brian Boyko",
+   "file": "Improv for Evil.mp3",
+   "page": "https://web.archive.org/web/2024/https://freepd.com/misc.php"
+  },
+  {
+   "title": "Ambush in Rattlesnake Gulch",
+   "author": "Brian Boyko",
+   "file": "Ambush in Rattlesnake Gulch.mp3",
+   "page": "https://web.archive.org/web/2024/https://freepd.com/misc.php"
+  },
+  {
+   "title": "Sun Up Gunned Down",
+   "author": "Bryan Teoh",
+   "file": "Sun Up Gunned Down.mp3",
+   "page": "https://web.archive.org/web/2024/https://freepd.com/misc.php"
+  },
+  {
+   "title": "Shutup I'm Doing This alt",
+   "author": "Bryan Teoh",
+   "file": "Shutup I'm Doing This alt.mp3",
+   "page": "https://web.archive.org/web/2024/https://freepd.com/misc.php"
+  },
+  {
+   "title": "Murder On The Bayou",
+   "author": "Bryan Teoh",
+   "file": "Murder On The Bayou.mp3",
+   "page": "https://web.archive.org/web/2024/https://freepd.com/misc.php"
+  },
+  {
+   "title": "Gotta Keep On Movin",
+   "author": "Bryan Teoh",
+   "file": "Gotta Keep On Movin.mp3",
+   "page": "https://web.archive.org/web/2024/https://freepd.com/misc.php"
+  },
+  {
+   "title": "Drop Point",
+   "author": "Bryan Teoh",
+   "file": "Drop Point.mp3",
+   "page": "https://web.archive.org/web/2024/https://freepd.com/misc.php"
+  },
+  {
+   "title": "Finally See The Light",
+   "author": "Bryan Teoh",
+   "file": "Finally See The Light.mp3",
+   "page": "https://web.archive.org/web/2024/https://freepd.com/misc.php"
+  },
+  {
+   "title": "A Waltz For Naseem",
+   "author": "dogsounds",
+   "file": "A Waltz For Naseem.mp3",
+   "page": "https://web.archive.org/web/2024/https://freepd.com/misc.php"
+  },
+  {
+   "title": "River Meditation",
+   "author": "Jason Shaw",
+   "file": "River Meditation.mp3",
+   "page": "https://web.archive.org/web/2024/https://freepd.com/misc.php"
+  },
+  {
+   "title": "Sciencenet Theme",
+   "author": "Kevin MacLeod",
+   "file": "Sciencenet Theme.mp3",
+   "page": "https://web.archive.org/web/2024/https://freepd.com/misc.php"
+  },
+  {
+   "title": "Improved Ice Cream Truck",
+   "author": "Kevin MacLeod",
+   "file": "Improved Ice Cream Truck.mp3",
+   "page": "https://web.archive.org/web/2024/https://freepd.com/misc.php"
+  },
+  {
+   "title": "Sunday Dub",
+   "author": "Kevin MacLeod",
+   "file": "Sunday Dub.mp3",
+   "page": "https://web.archive.org/web/2024/https://freepd.com/misc.php"
+  },
+  {
+   "title": "Burning Trapezoid of Fire",
+   "author": "Kevin MacLeod",
+   "file": "Burning Trapezoid of Fire.mp3",
+   "page": "https://web.archive.org/web/2024/https://freepd.com/misc.php"
+  },
+  {
+   "title": "Abstract Anxiety",
+   "author": "Kevin MacLeod",
+   "file": "Abstract Anxiety.mp3",
+   "page": "https://web.archive.org/web/2024/https://freepd.com/misc.php"
+  },
+  {
+   "title": "Bass Meant Jazz",
+   "author": "Kevin MacLeod",
+   "file": "Bass Meant Jazz.mp3",
+   "page": "https://web.archive.org/web/2024/https://freepd.com/misc.php"
+  },
+  {
+   "title": "A Good Bass for Gambling",
+   "author": "Komiku",
+   "file": "A Good Bass for Gambling.mp3",
+   "page": "https://web.archive.org/web/2024/https://freepd.com/misc.php"
+  },
+  {
+   "title": "Bleu",
+   "author": "Komiku",
+   "file": "Bleu.mp3",
+   "page": "https://web.archive.org/web/2024/https://freepd.com/misc.php"
+  },
+  {
+   "title": "Spec Ops",
+   "author": "Rafael Krux",
+   "file": "Spec Ops.mp3",
+   "page": "https://web.archive.org/web/2024/https://freepd.com/misc.php"
+  },
+  {
+   "title": "Quick Metal Riff 1",
+   "author": "Brett VanDonsel",
+   "file": "Quick Metal Riff 1.mp3",
+   "page": "https://web.archive.org/web/2024/https://freepd.com/misc.php"
+  },
+  {
+   "title": "Jethro on the Run",
+   "author": "Anonymous",
+   "file": "Jethro on the Run.mp3",
+   "page": "https://web.archive.org/web/2024/https://freepd.com/misc.php"
+  },
+  {
+   "title": "Trip Up North",
+   "author": "Bryan Teoh",
+   "file": "Trip Up North.mp3",
+   "page": "https://web.archive.org/web/2024/https://freepd.com/misc.php"
+  },
+  {
+   "title": "Lukewarm Banjo",
+   "author": "Kevin MacLeod",
+   "file": "Lukewarm Banjo.mp3",
+   "page": "https://web.archive.org/web/2024/https://freepd.com/misc.php"
+  },
+  {
+   "title": "Magical Transition",
+   "author": "Kevin MacLeod",
+   "file": "Magical Transition.mp3",
+   "page": "https://web.archive.org/web/2024/https://freepd.com/misc.php"
+  },
+  {
+   "title": "Painting Room",
+   "author": "Kevin MacLeod",
+   "file": "Painting Room.mp3",
+   "page": "https://web.archive.org/web/2024/https://freepd.com/misc.php"
+  },
+  {
+   "title": "Royal Coupling",
+   "author": "Kevin MacLeod",
+   "file": "Royal Coupling.mp3",
+   "page": "https://web.archive.org/web/2024/https://freepd.com/misc.php"
+  },
+  {
+   "title": "Nordic Wist",
+   "author": "Kevin MacLeod",
+   "file": "Nordic Wist.mp3",
+   "page": "https://web.archive.org/web/2024/https://freepd.com/misc.php"
+  },
+  {
+   "title": "Dancing at the Inn",
+   "author": "Kevin MacLeod",
+   "file": "Dancing at the Inn.mp3",
+   "page": "https://web.archive.org/web/2024/https://freepd.com/misc.php"
+  },
+  {
+   "title": "Witch Waltz",
+   "author": "Kevin MacLeod",
+   "file": "Witch Waltz.mp3",
+   "page": "https://web.archive.org/web/2024/https://freepd.com/misc.php"
+  },
+  {
+   "title": "The Britons",
+   "author": "Kevin MacLeod",
+   "file": "The Britons.mp3",
+   "page": "https://web.archive.org/web/2024/https://freepd.com/misc.php"
+  },
+  {
+   "title": "Forest Night",
+   "author": "Phase Shift",
+   "file": "Forest Night.mp3",
+   "page": "https://web.archive.org/web/2024/https://freepd.com/misc.php"
+  },
+  {
+   "title": "One Step Closer",
+   "author": "Rafael Krux",
+   "file": "One Step Closer.mp3",
+   "page": "https://web.archive.org/web/2024/https://freepd.com/misc.php"
+  },
+  {
+   "title": "Brewing Potions",
+   "author": "Rafael Krux",
+   "file": "Brewing Potions.mp3",
+   "page": "https://web.archive.org/web/2024/https://freepd.com/misc.php"
+  },
+  {
+   "title": "Stompin at Midnight - Vinyl Recording",
+   "author": "Kevin MacLeod",
+   "file": "Stompin at Midnight - Vinyl Recording.mp3",
+   "page": "https://web.archive.org/web/2024/https://freepd.com/misc.php"
+  },
+  {
+   "title": "Stompin at Midnight",
+   "author": "Kevin MacLeod",
+   "file": "Stompin at Midnight.mp3",
+   "page": "https://web.archive.org/web/2024/https://freepd.com/misc.php"
+  },
+  {
+   "title": "Swing Maching",
+   "author": "Kevin MacLeod",
+   "file": "Swing Maching.mp3",
+   "page": "https://web.archive.org/web/2024/https://freepd.com/misc.php"
+  },
+  {
+   "title": "Martini Sunset",
+   "author": "Anonymous",
+   "file": "Martini Sunset.mp3",
+   "page": "https://web.archive.org/web/2024/https://freepd.com/misc.php"
+  },
+  {
+   "title": "Groovin",
+   "author": "Brian Boyko",
+   "file": "Groovin.mp3",
+   "page": "https://web.archive.org/web/2024/https://freepd.com/misc.php"
+  },
+  {
+   "title": "Hold on a Sec",
+   "author": "Bryan Teoh",
+   "file": "Hold on a Sec.mp3",
+   "page": "https://web.archive.org/web/2024/https://freepd.com/misc.php"
+  },
+  {
+   "title": "Fake It Til You Fake It",
+   "author": "Kevin MacLeod",
+   "file": "Fake It Til You Fake It.mp3",
+   "page": "https://web.archive.org/web/2024/https://freepd.com/misc.php"
+  },
+  {
+   "title": "Funkeriffic",
+   "author": "Kevin MacLeod",
+   "file": "Funkeriffic.mp3",
+   "page": "https://web.archive.org/web/2024/https://freepd.com/misc.php"
+  },
+  {
+   "title": "Compy Jazz",
+   "author": "Kevin MacLeod",
+   "file": "Compy Jazz.mp3",
+   "page": "https://web.archive.org/web/2024/https://freepd.com/misc.php"
+  },
+  {
+   "title": "Flutey Jazz",
+   "author": "Kevin MacLeod",
+   "file": "Flutey Jazz.mp3",
+   "page": "https://web.archive.org/web/2024/https://freepd.com/misc.php"
+  },
+  {
+   "title": "Neptunian Princess",
+   "author": "Bryan Teoh",
+   "file": "Neptunian Princess.mp3",
+   "page": "https://web.archive.org/web/2024/https://freepd.com/misc.php"
+  },
+  {
+   "title": "Downtown Boogie",
+   "author": "Bryan Teoh",
+   "file": "Downtown Boogie.mp3",
+   "page": "https://web.archive.org/web/2024/https://freepd.com/misc.php"
+  },
+  {
+   "title": "I Guess What I'm Trying to Say",
+   "author": "Bryan Teoh",
+   "file": "I Guess What I'm Trying to Say.mp3",
+   "page": "https://web.archive.org/web/2024/https://freepd.com/misc.php"
+  },
+  {
+   "title": "Soundtrack From the Starcourt Mall",
+   "author": "Bryan Teoh",
+   "file": "Soundtrack From the Starcourt Mall.mp3",
+   "page": "https://web.archive.org/web/2024/https://freepd.com/misc.php"
+  },
+  {
+   "title": "Planeteer Reaction",
+   "author": "Bryan Teoh",
+   "file": "Planeteer Reaction.mp3",
+   "page": "https://web.archive.org/web/2024/https://freepd.com/misc.php"
+  },
+  {
+   "title": "Rain or Snow alt",
+   "author": "Bryan Teoh",
+   "file": "Rain or Snow alt.mp3",
+   "page": "https://web.archive.org/web/2024/https://freepd.com/misc.php"
+  },
+  {
+   "title": "Infinite Peace",
+   "author": "Kevin MacLeod",
+   "file": "Infinite Peace.mp3",
+   "page": "https://web.archive.org/web/2024/https://freepd.com/misc.php"
+  },
+  {
+   "title": "Blippy Trance",
+   "author": "Kevin MacLeod",
+   "file": "Blippy Trance.mp3",
+   "page": "https://web.archive.org/web/2024/https://freepd.com/misc.php"
+  },
+  {
+   "title": "Energizing",
+   "author": "Kevin MacLeod",
+   "file": "Energizing.mp3",
+   "page": "https://web.archive.org/web/2024/https://freepd.com/misc.php"
+  },
+  {
+   "title": "Wisdom in the Sun",
+   "author": "Kevin MacLeod",
+   "file": "Wisdom in the Sun.mp3",
+   "page": "https://web.archive.org/web/2024/https://freepd.com/misc.php"
+  },
+  {
+   "title": "Adding the Sun",
+   "author": "Kevin MacLeod",
+   "file": "Adding the Sun.mp3",
+   "page": "https://web.archive.org/web/2024/https://freepd.com/misc.php"
+  },
+  {
+   "title": "Infinite Wonder",
+   "author": "Kevin MacLeod",
+   "file": "Infinite Wonder.mp3",
+   "page": "https://web.archive.org/web/2024/https://freepd.com/misc.php"
+  },
+  {
+   "title": "Mana Two - Part 3",
+   "author": "Kevin MacLeod",
+   "file": "Mana Two - Part 3.mp3",
+   "page": "https://web.archive.org/web/2024/https://freepd.com/misc.php"
+  },
+  {
+   "title": "Study and Relax",
+   "author": "Kevin MacLeod",
+   "file": "Study and Relax.mp3",
+   "page": "https://web.archive.org/web/2024/https://freepd.com/misc.php"
+  },
+  {
+   "title": "Mana Two - Part 1",
+   "author": "Kevin MacLeod",
+   "file": "Mana Two - Part 1.mp3",
+   "page": "https://web.archive.org/web/2024/https://freepd.com/misc.php"
+  },
+  {
+   "title": "Mana Two - Part 2",
+   "author": "Kevin MacLeod",
+   "file": "Mana Two - Part 2.mp3",
+   "page": "https://web.archive.org/web/2024/https://freepd.com/misc.php"
+  },
+  {
+   "title": "Kalimba Relaxation Music",
+   "author": "Kevin MacLeod",
+   "file": "Kalimba Relaxation Music.mp3",
+   "page": "https://web.archive.org/web/2024/https://freepd.com/misc.php"
+  },
+  {
+   "title": "Deep Relaxation",
+   "author": "Kevin MacLeod",
+   "file": "Deep Relaxation",
+   "page": "https://web.archive.org/web/2024/https://freepd.com/misc.php"
+  },
+  {
+   "title": "Ancient Winds",
+   "author": "Kevin MacLeod",
+   "file": "Ancient Winds.mp3",
+   "page": "https://web.archive.org/web/2024/https://freepd.com/misc.php"
+  },
+  {
+   "title": "Ebbs and Flows",
+   "author": "Kevin MacLeod",
+   "file": "Ebbs and Flows.mp3",
+   "page": "https://web.archive.org/web/2024/https://freepd.com/misc.php"
+  },
+  {
+   "title": "Elf Meditation",
+   "author": "Kevin MacLeod",
+   "file": "Elf Meditation.mp3",
+   "page": "https://web.archive.org/web/2024/https://freepd.com/misc.php"
+  },
+  {
+   "title": "Wind of the Rainforest",
+   "author": "Kevin MacLeod",
+   "file": "Wind of the Rainforest.mp3",
+   "page": "https://web.archive.org/web/2024/https://freepd.com/misc.php"
+  },
+  {
+   "title": "Vivace Momentum",
+   "author": "Kevin MacLeod",
+   "file": "Vivace Momentum.mp3",
+   "page": "https://web.archive.org/web/2024/https://freepd.com/misc.php"
+  },
+  {
+   "title": "Brandenburg Concerto III, Allegro I",
+   "author": "dogsounds",
+   "file": "Brandenburg Concerto III, Allegro I.mp3",
+   "page": "https://web.archive.org/web/2024/https://freepd.com/misc.php"
+  },
+  {
+   "title": "Goldcrest",
+   "author": "James Anderson",
+   "file": "Goldcrest.mp3",
+   "page": "https://web.archive.org/web/2024/https://freepd.com/misc.php"
+  },
+  {
+   "title": "Dark Hallway",
+   "author": "Kevin MacLeod",
+   "file": "Dark Hallway.mp3",
+   "page": "https://web.archive.org/web/2024/https://freepd.com/misc.php"
+  },
+  {
+   "title": "Painful Disorientation",
+   "author": "Kevin MacLeod",
+   "file": "Painful Disorientation.mp3",
+   "page": "https://web.archive.org/web/2024/https://freepd.com/misc.php"
+  },
+  {
+   "title": "Aquarium",
+   "author": "Kevin MacLeod",
+   "file": "Aquarium.mp3",
+   "page": "https://web.archive.org/web/2024/https://freepd.com/misc.php"
+  },
+  {
+   "title": "Icicles Melting",
+   "author": "Kevin MacLeod",
+   "file": "Icicles Melting.mp3",
+   "page": "https://web.archive.org/web/2024/https://freepd.com/misc.php"
+  },
+  {
+   "title": "The Celebrated Minuet",
+   "author": "Rafael Krux",
+   "file": "The Celebrated Minuet.mp3",
+   "page": "https://web.archive.org/web/2024/https://freepd.com/misc.php"
+  },
+  {
+   "title": "The Celebrated Minuet for Piano",
+   "author": "Rafael Krux",
+   "file": "The Celebrated Minuet for Piano.mp3",
+   "page": "https://web.archive.org/web/2024/https://freepd.com/misc.php"
+  },
+  {
+   "title": "Wizard Circus",
+   "author": "Kevin MacLeod",
+   "file": "Wizard Circus.mp3",
+   "page": "https://web.archive.org/web/2024/https://freepd.com/comedy.php"
+  },
+  {
+   "title": "Cha-Cha Ender",
+   "author": "Anonymous",
+   "file": "Cha-Cha Ender.mp3",
+   "page": "https://web.archive.org/web/2024/https://freepd.com/comedy.php"
+  },
+  {
+   "title": "Hello! Ma Baby",
+   "author": "Anonymous",
+   "file": "Hello! Ma Baby.mp3",
+   "page": "https://web.archive.org/web/2024/https://freepd.com/comedy.php"
+  },
+  {
+   "title": "Busybody",
+   "author": "Bryan Teoh",
+   "file": "Busybody.mp3",
+   "page": "https://web.archive.org/web/2024/https://freepd.com/comedy.php"
+  },
+  {
+   "title": "Wakka Wakka",
+   "author": "Bryan Teoh",
+   "file": "Wakka Wakka.mp3",
+   "page": "https://web.archive.org/web/2024/https://freepd.com/comedy.php"
+  },
+  {
+   "title": "Going Bananas",
+   "author": "Bryan Teoh",
+   "file": "Going Bananas.mp3",
+   "page": "https://web.archive.org/web/2024/https://freepd.com/comedy.php"
+  },
+  {
+   "title": "Managing Mischief",
+   "author": "Bryan Teoh",
+   "file": "Managing Mischief.mp3",
+   "page": "https://web.archive.org/web/2024/https://freepd.com/comedy.php"
+  },
+  {
+   "title": "My Giant Bunny Friend",
+   "author": "Bryan Teoh",
+   "file": "My Giant Bunny Friend.mp3",
+   "page": "https://web.archive.org/web/2024/https://freepd.com/comedy.php"
+  },
+  {
+   "title": "Spring Chicken",
+   "author": "Bryan Teoh",
+   "file": "Spring Chicken.mp3",
+   "page": "https://web.archive.org/web/2024/https://freepd.com/comedy.php"
+  },
+  {
+   "title": "Fright Night Twist",
+   "author": "Bryan Teoh",
+   "file": "Fright Night Twist.mp3",
+   "page": "https://web.archive.org/web/2024/https://freepd.com/comedy.php"
+  },
+  {
+   "title": "Alls Fair In Love",
+   "author": "Bryan Teoh",
+   "file": "Alls Fair In Love.mp3",
+   "page": "https://web.archive.org/web/2024/https://freepd.com/comedy.php"
+  },
+  {
+   "title": "Take the Ride",
+   "author": "Bryan Teoh",
+   "file": "Take the Ride.mp3",
+   "page": "https://web.archive.org/web/2024/https://freepd.com/comedy.php"
+  },
+  {
+   "title": "Comic Game Loop - Mischief",
+   "author": "Kevin MacLeod",
+   "file": "Comic Game Loop - Mischief.mp3",
+   "page": "https://web.archive.org/web/2024/https://freepd.com/comedy.php"
+  },
+  {
+   "title": "Baltic Levity",
+   "author": "Kevin MacLeod",
+   "file": "Baltic Levity.mp3",
+   "page": "https://web.archive.org/web/2024/https://freepd.com/comedy.php"
+  },
+  {
+   "title": "Dance of the Tuba Plum Fairy",
+   "author": "Kevin MacLeod",
+   "file": "Dance of the Tuba Plum Fairy.mp3",
+   "page": "https://web.archive.org/web/2024/https://freepd.com/comedy.php"
+  },
+  {
+   "title": "Circus of Freaks",
+   "author": "Kevin MacLeod",
+   "file": "Circus of Freaks.mp3",
+   "page": "https://web.archive.org/web/2024/https://freepd.com/comedy.php"
+  },
+  {
+   "title": "Barroom Ballet",
+   "author": "Kevin MacLeod",
+   "file": "Barroom Ballet.mp3",
+   "page": "https://web.archive.org/web/2024/https://freepd.com/comedy.php"
+  },
+  {
+   "title": "Holiday Weasel",
+   "author": "Kevin MacLeod",
+   "file": "Holiday Weasel.mp3",
+   "page": "https://web.archive.org/web/2024/https://freepd.com/comedy.php"
+  },
+  {
+   "title": "Organ Filler",
+   "author": "Kevin MacLeod",
+   "file": "Organ Filler.mp3",
+   "page": "https://web.archive.org/web/2024/https://freepd.com/comedy.php"
+  },
+  {
+   "title": "Krampus's Workshop",
+   "author": "Kevin MacLeod",
+   "file": "Krampus's Workshop.mp3",
+   "page": "https://web.archive.org/web/2024/https://freepd.com/comedy.php"
+  },
+  {
+   "title": "Drunken Party",
+   "author": "Kevin MacLeod",
+   "file": "Drunken Party.mp3",
+   "page": "https://web.archive.org/web/2024/https://freepd.com/comedy.php"
+  },
+  {
+   "title": "BeBop for Joey",
+   "author": "Kevin MacLeod",
+   "file": "BeBop for Joey.mp3",
+   "page": "https://web.archive.org/web/2024/https://freepd.com/comedy.php"
+  },
+  {
+   "title": "Fenster's Explanation",
+   "author": "Kevin MacLeod",
+   "file": "Fenster's Explanation.mp3",
+   "page": "https://web.archive.org/web/2024/https://freepd.com/comedy.php"
+  },
+  {
+   "title": "Frogs Legs Rag",
+   "author": "Kevin MacLeod",
+   "file": "Frogs Legs Rag.mp3",
+   "page": "https://web.archive.org/web/2024/https://freepd.com/comedy.php"
+  },
+  {
+   "title": "Maple Leaf Rag",
+   "author": "Kevin MacLeod",
+   "file": "Maple Leaf Rag.mp3",
+   "page": "https://web.archive.org/web/2024/https://freepd.com/comedy.php"
+  },
+  {
+   "title": "Night in the Castle",
+   "author": "Kevin MacLeod",
+   "file": "Night in the Castle.mp3",
+   "page": "https://web.archive.org/web/2024/https://freepd.com/comedy.php"
+  },
+  {
+   "title": "The Entertainer",
+   "author": "Kevin MacLeod",
+   "file": "The Entertainer.mp3",
+   "page": "https://web.archive.org/web/2024/https://freepd.com/comedy.php"
+  },
+  {
+   "title": "Horns",
+   "author": "Kevin MacLeod",
+   "file": "Horns.mp3",
+   "page": "https://web.archive.org/web/2024/https://freepd.com/comedy.php"
+  },
+  {
+   "title": "Joey's Song",
+   "author": "Kevin MacLeod",
+   "file": "Joey's Song.mp3",
+   "page": "https://web.archive.org/web/2024/https://freepd.com/comedy.php"
+  },
+  {
+   "title": "Sad Drunken Party",
+   "author": "Kevin MacLeod",
+   "file": "Sad Drunken Party.mp3",
+   "page": "https://web.archive.org/web/2024/https://freepd.com/comedy.php"
+  },
+  {
+   "title": "Attic Secrets",
+   "author": "Rafael Krux",
+   "file": "Attic Secrets.mp3",
+   "page": "https://web.archive.org/web/2024/https://freepd.com/comedy.php"
+  },
+  {
+   "title": "Fancy Family",
+   "author": "Rafael Krux",
+   "file": "Fancy Family.mp3",
+   "page": "https://web.archive.org/web/2024/https://freepd.com/comedy.php"
+  },
+  {
+   "title": "Vintage Party",
+   "author": "Rafael Krux",
+   "file": "Vintage Party.mp3",
+   "page": "https://web.archive.org/web/2024/https://freepd.com/comedy.php"
+  },
+  {
+   "title": "Llama in Pajama",
+   "author": "Rafael Krux",
+   "file": "Llama in Pajama.mp3",
+   "page": "https://web.archive.org/web/2024/https://freepd.com/comedy.php"
+  },
+  {
+   "title": "Barnville",
+   "author": "Rafael Krux",
+   "file": "Barnville.mp3",
+   "page": "https://web.archive.org/web/2024/https://freepd.com/comedy.php"
+  },
+  {
+   "title": "Hopeful",
+   "author": "Rafael Krux",
+   "file": "Hopeful.mp3",
+   "page": "https://web.archive.org/web/2024/https://freepd.com/comedy.php"
+  },
+  {
+   "title": "Monsters in Hotel",
+   "author": "Rafael Krux",
+   "file": "Monsters in Hotel.mp3",
+   "page": "https://web.archive.org/web/2024/https://freepd.com/comedy.php"
+  },
+  {
+   "title": "Rush",
+   "author": "Rafael Krux",
+   "file": "Rush.mp3",
+   "page": "https://web.archive.org/web/2024/https://freepd.com/comedy.php"
+  },
+  {
+   "title": "Creepy Comedy",
+   "author": "Rafael Krux",
+   "file": "Creepy Comedy.mp3",
+   "page": "https://web.archive.org/web/2024/https://freepd.com/comedy.php"
+  },
+  {
+   "title": "Jungle Mission",
+   "author": "Rafael Krux",
+   "file": "Jungle Mission.mp3",
+   "page": "https://web.archive.org/web/2024/https://freepd.com/comedy.php"
+  },
+  {
+   "title": "Ghost Town",
+   "author": "Rafael Krux",
+   "file": "Ghost Town.mp3",
+   "page": "https://web.archive.org/web/2024/https://freepd.com/comedy.php"
+  },
+  {
+   "title": "Madness of Linda",
+   "author": "Rafael Krux",
+   "file": "Madness of Linda.mp3",
+   "page": "https://web.archive.org/web/2024/https://freepd.com/comedy.php"
+  },
+  {
+   "title": "Silly Boy",
+   "author": "Rafael Krux",
+   "file": "Silly Boy.mp3",
+   "page": "https://web.archive.org/web/2024/https://freepd.com/comedy.php"
+  },
+  {
+   "title": "Modern Island Jam",
+   "author": "Kevin MacLeod",
+   "file": "Modern Island Jam.mp3",
+   "page": "https://web.archive.org/web/2024/https://freepd.com/world.php"
+  },
+  {
+   "title": "Palm and Soul",
+   "author": "Kevin MacLeod",
+   "file": "Palm and Soul.mp3",
+   "page": "https://web.archive.org/web/2024/https://freepd.com/world.php"
+  },
+  {
+   "title": "Coy Koi",
+   "author": "Anonymous",
+   "file": "Coy Koi.mp3",
+   "page": "https://web.archive.org/web/2024/https://freepd.com/world.php"
+  },
+  {
+   "title": "Bavarian Seascape",
+   "author": "Anonymous",
+   "file": "Bavarian Seascape.mp3",
+   "page": "https://web.archive.org/web/2024/https://freepd.com/world.php"
+  },
+  {
+   "title": "Aquatic City Vanished",
+   "author": "Bryan Teoh",
+   "file": "Aquatic City Vanished.mp3",
+   "page": "https://web.archive.org/web/2024/https://freepd.com/world.php"
+  },
+  {
+   "title": "Forest Frolic Loop",
+   "author": "Kevin MacLeod",
+   "file": "Forest Frolic Loop.mp3",
+   "page": "https://web.archive.org/web/2024/https://freepd.com/world.php"
+  },
+  {
+   "title": "Village Tarantella",
+   "author": "Kevin MacLeod",
+   "file": "Village Tarantella.mp3",
+   "page": "https://web.archive.org/web/2024/https://freepd.com/world.php"
+  },
+  {
+   "title": "Connecting Rainbows",
+   "author": "Kevin MacLeod",
+   "file": "Connecting Rainbows.mp3",
+   "page": "https://web.archive.org/web/2024/https://freepd.com/world.php"
+  },
+  {
+   "title": "Windy Old Weather",
+   "author": "Kevin MacLeod",
+   "file": "Windy Old Weather.mp3",
+   "page": "https://web.archive.org/web/2024/https://freepd.com/world.php"
+  },
+  {
+   "title": "Bollywood Groove",
+   "author": "Kevin MacLeod",
+   "file": "Bollywood Groove.mp3",
+   "page": "https://web.archive.org/web/2024/https://freepd.com/world.php"
+  },
+  {
+   "title": "Experimental Test Subject",
+   "author": "Kevin MacLeod",
+   "file": "Experimental Test Subject.mp3",
+   "page": "https://web.archive.org/web/2024/https://freepd.com/world.php"
+  },
+  {
+   "title": "Hillbilly Swing",
+   "author": "Kevin MacLeod",
+   "file": "Hillbilly Swing.mp3",
+   "page": "https://web.archive.org/web/2024/https://freepd.com/world.php"
+  },
+  {
+   "title": "Cumbish",
+   "author": "Kevin MacLeod",
+   "file": "Cumbish.mp3",
+   "page": "https://web.archive.org/web/2024/https://freepd.com/world.php"
+  },
+  {
+   "title": "Del Rio Bravo",
+   "author": "Kevin MacLeod",
+   "file": "Del Rio Bravo.mp3",
+   "page": "https://web.archive.org/web/2024/https://freepd.com/world.php"
+  },
+  {
+   "title": "Midnight in the Green House",
+   "author": "Kevin MacLeod",
+   "file": "Midnight in the Green House.mp3",
+   "page": "https://web.archive.org/web/2024/https://freepd.com/world.php"
+  },
+  {
+   "title": "Breaking Bollywood",
+   "author": "Kevin MacLeod",
+   "file": "Breaking Bollywood.mp3",
+   "page": "https://web.archive.org/web/2024/https://freepd.com/world.php"
+  },
+  {
+   "title": "Shenzhen Nightlife",
+   "author": "Kevin MacLeod",
+   "file": "Shenzhen Nightlife.mp3",
+   "page": "https://web.archive.org/web/2024/https://freepd.com/world.php"
+  },
+  {
+   "title": "Desert Conflict",
+   "author": "Rafael Krux",
+   "file": "Desert Conflict.mp3",
+   "page": "https://web.archive.org/web/2024/https://freepd.com/world.php"
+  },
+  {
+   "title": "Eye of Forgiveness",
+   "author": "Rafael Krux",
+   "file": "Eye of Forgiveness.mp3",
+   "page": "https://web.archive.org/web/2024/https://freepd.com/world.php"
+  },
+  {
+   "title": "Footsteps in the Attic",
+   "author": "Arthur Fordsworthy",
+   "file": "Footsteps in the Attic.mp3",
+   "page": "https://web.archive.org/web/2024/https://freepd.com/horror.php"
+  },
+  {
+   "title": "Mysterious Lights",
+   "author": "Bryan Teoh",
+   "file": "Mysterious Lights.mp3",
+   "page": "https://web.archive.org/web/2024/https://freepd.com/horror.php"
+  },
+  {
+   "title": "Alien Spaceship Atmosphere",
+   "author": "Kevin MacLeod",
+   "file": "Alien Spaceship Atmosphere.mp3",
+   "page": "https://web.archive.org/web/2024/https://freepd.com/horror.php"
+  },
+  {
+   "title": "Satin Danger",
+   "author": "Kevin MacLeod",
+   "file": "Satin Danger.mp3",
+   "page": "https://web.archive.org/web/2024/https://freepd.com/horror.php"
+  },
+  {
+   "title": "Horroriffic",
+   "author": "Kevin MacLeod",
+   "file": "Horroriffic.mp3",
+   "page": "https://web.archive.org/web/2024/https://freepd.com/horror.php"
+  },
+  {
+   "title": "Mind Chaos",
+   "author": "Kevin MacLeod",
+   "file": "Mind Chaos.mp3",
+   "page": "https://web.archive.org/web/2024/https://freepd.com/horror.php"
+  },
+  {
+   "title": "Cursed Intro",
+   "author": "Rafael Krux",
+   "file": "Cursed Intro.mp3",
+   "page": "https://web.archive.org/web/2024/https://freepd.com/horror.php"
+  },
+  {
+   "title": "Hidden Truth",
+   "author": "Rafael Krux",
+   "file": "Hidden Truth.mp3",
+   "page": "https://web.archive.org/web/2024/https://freepd.com/horror.php"
+  },
+  {
+   "title": "The Land of the Dead",
+   "author": "Rafael Krux",
+   "file": "The Land of the Dead.mp3",
+   "page": "https://web.archive.org/web/2024/https://freepd.com/horror.php"
+  },
+  {
+   "title": "Horror Mytery",
+   "author": "Rafael Krux",
+   "file": "Horror Mytery.mp3",
+   "page": "https://web.archive.org/web/2024/https://freepd.com/horror.php"
+  },
+  {
+   "title": "Horror Suspense",
+   "author": "Rafael Krux",
+   "file": "Horror Suspense.mp3",
+   "page": "https://web.archive.org/web/2024/https://freepd.com/horror.php"
+  },
+  {
+   "title": "Dawn of the Apocalypse",
+   "author": "Rafael Krux",
+   "file": "Dawn of the Apocalypse.mp3",
+   "page": "https://web.archive.org/web/2024/https://freepd.com/horror.php"
+  },
+  {
+   "title": "Alien Invasion",
+   "author": "Rafael Krux",
+   "file": "Alien Invasion.mp3",
+   "page": "https://web.archive.org/web/2024/https://freepd.com/horror.php"
+  },
+  {
+   "title": "Asking Questions",
+   "author": "Rafael Krux",
+   "file": "Asking Questions.mp3",
+   "page": "https://web.archive.org/web/2024/https://freepd.com/horror.php"
+  },
+  {
+   "title": "Isolation Waltz",
+   "author": "Bryan Teoh",
+   "file": "Isolation Waltz.mp3",
+   "page": "https://web.archive.org/web/2024/https://freepd.com/romantic.php"
+  },
+  {
+   "title": "Lucky Break",
+   "author": "Bryan Teoh",
+   "file": "Lucky Break.mp3",
+   "page": "https://web.archive.org/web/2024/https://freepd.com/romantic.php"
+  },
+  {
+   "title": "Landra's Dream",
+   "author": "Jason Shaw",
+   "file": "Landra's Dream.mp3",
+   "page": "https://web.archive.org/web/2024/https://freepd.com/romantic.php"
+  },
+  {
+   "title": "Piano Magic Motive",
+   "author": "Kevin MacLeod",
+   "file": "Piano Magic Motive.mp3",
+   "page": "https://web.archive.org/web/2024/https://freepd.com/romantic.php"
+  },
+  {
+   "title": "Amazing Grace",
+   "author": "Kevin MacLeod",
+   "file": "Amazing Grace.mp3",
+   "page": "https://web.archive.org/web/2024/https://freepd.com/romantic.php"
+  },
+  {
+   "title": "Night in Venice",
+   "author": "Kevin MacLeod",
+   "file": "Night in Venice.mp3",
+   "page": "https://web.archive.org/web/2024/https://freepd.com/romantic.php"
+  },
+  {
+   "title": "Patience Party",
+   "author": "Kevin MacLeod",
+   "file": "Patience Party.mp3",
+   "page": "https://web.archive.org/web/2024/https://freepd.com/romantic.php"
+  },
+  {
+   "title": "A Very Brady Special",
+   "author": "Kevin MacLeod",
+   "file": "A Very Brady Special.mp3",
+   "page": "https://web.archive.org/web/2024/https://freepd.com/romantic.php"
+  },
+  {
+   "title": "Champ de tournesol",
+   "author": "Komiku",
+   "file": "Champ de tournesol.mp3",
+   "page": "https://web.archive.org/web/2024/https://freepd.com/romantic.php"
+  },
+  {
+   "title": "La Citadelle",
+   "author": "Komiku",
+   "file": "La Citadelle.mp3",
+   "page": "https://web.archive.org/web/2024/https://freepd.com/romantic.php"
+  },
+  {
+   "title": "Lovely Piano Song",
+   "author": "Rafael Krux",
+   "file": "Lovely Piano Song.mp3",
+   "page": "https://web.archive.org/web/2024/https://freepd.com/romantic.php"
+  },
+  {
+   "title": "Shining Stars",
+   "author": "Rafael Krux",
+   "file": "Shining Stars.mp3",
+   "page": "https://web.archive.org/web/2024/https://freepd.com/romantic.php"
+  },
+  {
+   "title": "Romantic Inspiration",
+   "author": "Rafael Krux",
+   "file": "Romantic Inspiration.mp3",
+   "page": "https://web.archive.org/web/2024/https://freepd.com/romantic.php"
+  },
+  {
+   "title": "Pond",
+   "author": "Rafael Krux",
+   "file": "Pond.mp3",
+   "page": "https://web.archive.org/web/2024/https://freepd.com/romantic.php"
+  },
+  {
+   "title": "Nostalgic Piano",
+   "author": "Rafael Krux",
+   "file": "Nostalgic Piano.mp3",
+   "page": "https://web.archive.org/web/2024/https://freepd.com/romantic.php"
+  },
+  {
+   "title": "Stunted Adventure",
+   "author": "Bryan Teoh",
+   "file": "Stunted Adventure.mp3",
+   "page": "https://web.archive.org/web/2024/https://freepd.com/scoring.php"
+  },
+  {
+   "title": "Slice of Life",
+   "author": "Bryan Teoh",
+   "file": "Slice of Life.mp3",
+   "page": "https://web.archive.org/web/2024/https://freepd.com/scoring.php"
+  },
+  {
+   "title": "Patron Saint of Heists",
+   "author": "Bryan Teoh",
+   "file": "Patron Saint of Heists.mp3",
+   "page": "https://web.archive.org/web/2024/https://freepd.com/scoring.php"
+  },
+  {
+   "title": "Driving Concern",
+   "author": "Kevin MacLeod",
+   "file": "Driving Concern.mp3",
+   "page": "https://web.archive.org/web/2024/https://freepd.com/scoring.php"
+  },
+  {
+   "title": "Funky Energy Loop",
+   "author": "Kevin MacLeod",
+   "file": "Funky Energy Loop.mp3",
+   "page": "https://web.archive.org/web/2024/https://freepd.com/scoring.php"
+  },
+  {
+   "title": "City Run",
+   "author": "Rafael Krux",
+   "file": "City Run.mp3",
+   "page": "https://web.archive.org/web/2024/https://freepd.com/scoring.php"
+  },
+  {
+   "title": "Dreams of Vain",
+   "author": "Rafael Krux",
+   "file": "Dreams of Vain.mp3",
+   "page": "https://web.archive.org/web/2024/https://freepd.com/scoring.php"
+  },
+  {
+   "title": "The Drama",
+   "author": "Rafael Krux",
+   "file": "The Drama.mp3",
+   "page": "https://web.archive.org/web/2024/https://freepd.com/scoring.php"
+  },
+  {
+   "title": "After the End",
+   "author": "Rafael Krux",
+   "file": "After the End.mp3",
+   "page": "https://web.archive.org/web/2024/https://freepd.com/scoring.php"
+  },
+  {
+   "title": "Beginning of Conflict",
+   "author": "Rafael Krux",
+   "file": "Beginning of Conflict.mp3",
+   "page": "https://web.archive.org/web/2024/https://freepd.com/scoring.php"
+  },
+  {
+   "title": "Guerilla Tactics",
+   "author": "Rafael Krux",
+   "file": "Guerilla Tactics.mp3",
+   "page": "https://web.archive.org/web/2024/https://freepd.com/scoring.php"
+  },
+  {
+   "title": "Travelers Notebook",
+   "author": "Rafael Krux",
+   "file": "Travelers Notebook.mp3",
+   "page": "https://web.archive.org/web/2024/https://freepd.com/scoring.php"
+  },
+  {
+   "title": "Desert Fox",
+   "author": "Rafael Krux",
+   "file": "Desert Fox.mp3",
+   "page": "https://web.archive.org/web/2024/https://freepd.com/scoring.php"
+  },
+  {
+   "title": "Desert Fox Underscore",
+   "author": "Rafael Krux",
+   "file": "Desert Fox Underscore.mp3",
+   "page": "https://web.archive.org/web/2024/https://freepd.com/scoring.php"
+  },
+  {
+   "title": "Action Strike",
+   "author": "Rafael Krux",
+   "file": "Action Strike.mp3",
+   "page": "https://web.archive.org/web/2024/https://freepd.com/scoring.php"
+  },
+  {
+   "title": "Ice and Snow",
+   "author": "Rafael Krux",
+   "file": "Ice and Snow.mp3",
+   "page": "https://web.archive.org/web/2024/https://freepd.com/scoring.php"
+  },
+  {
+   "title": "Final Step",
+   "author": "Rafael Krux",
+   "file": "Final Step.mp3",
+   "page": "https://web.archive.org/web/2024/https://freepd.com/scoring.php"
+  },
+  {
+   "title": "Magic in the Garden",
+   "author": "Rafael Krux",
+   "file": "Magic in the Garden.mp3",
+   "page": "https://web.archive.org/web/2024/https://freepd.com/scoring.php"
+  },
+  {
+   "title": "Fresh Focus",
+   "author": "Kevin MacLeod",
+   "file": "Fresh Focus.mp3",
+   "page": "https://web.archive.org/web/2024/https://freepd.com/upbeat.php"
+  },
+  {
+   "title": "Natural Vibes",
+   "author": "Kevin MacLeod",
+   "file": "Natural Vibes.mp3",
+   "page": "https://web.archive.org/web/2024/https://freepd.com/upbeat.php"
+  },
+  {
+   "title": "And Just Like That",
+   "author": "Bryan Teoh",
+   "file": "And Just Like That.mp3",
+   "page": "https://web.archive.org/web/2024/https://freepd.com/upbeat.php"
+  },
+  {
+   "title": "Bar Brawl",
+   "author": "Bryan Teoh",
+   "file": "Bar Brawl.mp3",
+   "page": "https://web.archive.org/web/2024/https://freepd.com/upbeat.php"
+  },
+  {
+   "title": "From Page to Practice",
+   "author": "Bryan Teoh",
+   "file": "From Page to Practice.mp3",
+   "page": "https://web.archive.org/web/2024/https://freepd.com/upbeat.php"
+  },
+  {
+   "title": "Inventing Flight",
+   "author": "Bryan Teoh",
+   "file": "Inventing Flight.mp3",
+   "page": "https://web.archive.org/web/2024/https://freepd.com/upbeat.php"
+  },
+  {
+   "title": "Funshine",
+   "author": "Kevin MacLeod",
+   "file": "Funshine.mp3",
+   "page": "https://web.archive.org/web/2024/https://freepd.com/upbeat.php"
+  },
+  {
+   "title": "Pickled Pink",
+   "author": "Kevin MacLeod",
+   "file": "Pickled Pink.mp3",
+   "page": "https://web.archive.org/web/2024/https://freepd.com/upbeat.php"
+  },
+  {
+   "title": "Screen Saver",
+   "author": "Kevin MacLeod",
+   "file": "Screen Saver.mp3",
+   "page": "https://web.archive.org/web/2024/https://freepd.com/upbeat.php"
+  },
+  {
+   "title": "City Sunshine",
+   "author": "Kevin MacLeod",
+   "file": "City Sunshine.mp3",
+   "page": "https://web.archive.org/web/2024/https://freepd.com/upbeat.php"
+  },
+  {
+   "title": "Still Pickin",
+   "author": "Kevin MacLeod",
+   "file": "Still Pickin.mp3",
+   "page": "https://web.archive.org/web/2024/https://freepd.com/upbeat.php"
+  },
+  {
+   "title": "Limit 70",
+   "author": "Kevin MacLeod",
+   "file": "Limit 70.mp3",
+   "page": "https://web.archive.org/web/2024/https://freepd.com/upbeat.php"
+  },
+  {
+   "title": "Motions",
+   "author": "Rafael Krux",
+   "file": "Motions.mp3",
+   "page": "https://web.archive.org/web/2024/https://freepd.com/upbeat.php"
+  },
+  {
+   "title": "Happy Whistling Ukulele",
+   "author": "Rafael Krux",
+   "file": "Happy Whistling Ukulele.mp3",
+   "page": "https://web.archive.org/web/2024/https://freepd.com/upbeat.php"
+  },
+  {
+   "title": "Advertime",
+   "author": "Rafael Krux",
+   "file": "Advertime.mp3",
+   "page": "https://web.archive.org/web/2024/https://freepd.com/upbeat.php"
+  },
+  {
+   "title": "Inspiration",
+   "author": "Rafael Krux",
+   "file": "Inspiration.mp3",
+   "page": "https://web.archive.org/web/2024/https://freepd.com/upbeat.php"
+  },
+  {
+   "title": "Ukulele Song",
+   "author": "Rafael Krux",
+   "file": "Ukulele Song.mp3",
+   "page": "https://web.archive.org/web/2024/https://freepd.com/upbeat.php"
+  },
+  {
+   "title": "Stereotype News",
+   "author": "Rafael Krux",
+   "file": "Stereotype News.mp3",
+   "page": "https://web.archive.org/web/2024/https://freepd.com/upbeat.php"
+  },
+  {
+   "title": "Backbeat",
+   "author": "Kevin MacLeod",
+   "file": "Backbeat.mp3",
+   "page": "https://web.archive.org/web/2024/https://freepd.com/electronic.php"
+  },
+  {
+   "title": "Bit Bit Loop",
+   "author": "Kevin MacLeod",
+   "file": "Bit Bit Loop.mp3",
+   "page": "https://web.archive.org/web/2024/https://freepd.com/electronic.php"
+  },
+  {
+   "title": "Hear What They Say",
+   "author": "Kevin MacLeod",
+   "file": "Hear What They Say.mp3",
+   "page": "https://web.archive.org/web/2024/https://freepd.com/electronic.php"
+  },
+  {
+   "title": "Meditating Beat",
+   "author": "Kevin MacLeod",
+   "file": "Meditating Beat.mp3",
+   "page": "https://web.archive.org/web/2024/https://freepd.com/electronic.php"
+  },
+  {
+   "title": "Arpent",
+   "author": "Kevin MacLeod",
+   "file": "Arpent.mp3",
+   "page": "https://web.archive.org/web/2024/https://freepd.com/electronic.php"
+  },
+  {
+   "title": "Beat One",
+   "author": "Kevin MacLeod",
+   "file": "Beat One.mp3",
+   "page": "https://web.archive.org/web/2024/https://freepd.com/electronic.php"
+  },
+  {
+   "title": "Goodnightmare",
+   "author": "Kevin MacLeod",
+   "file": "Goodnightmare.mp3",
+   "page": "https://web.archive.org/web/2024/https://freepd.com/electronic.php"
+  },
+  {
+   "title": "3 am West End",
+   "author": "statusq",
+   "file": "3 am West End.mp3",
+   "page": "https://web.archive.org/web/2024/https://freepd.com/electronic.php"
+  }
+ ]
+}

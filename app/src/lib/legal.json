@@ -1,0 +1,580 @@
+{
+ "privacy": [
+  {
+   "kind": "title",
+   "parts": [
+    "Yappy.mov privacy"
+   ]
+  },
+  {
+   "kind": "text",
+   "parts": [
+    "Last changed: 31 December 2026"
+   ]
+  },
+  {
+   "kind": "text",
+   "parts": [
+    "You talk, Yappy.mov makes a video. This page says where your voice, your photos and your videos go on the way. There are no ads in the app, nobody follows what you do in it, and we never sell anything about you."
+   ]
+  },
+  {
+   "kind": "head",
+   "parts": [
+    "When your own computer makes the video"
+   ]
+  },
+  {
+   "kind": "text",
+   "parts": [
+    "You need no account, and we keep nothing. Not your recording, not your words, not your video."
+   ]
+  },
+  {
+   "kind": "item",
+   "parts": [
+    "",
+    "Your computer",
+    " gets the recording and the photos and videos you add. They are deleted from it 7 days after the video was made. The finished video stays there until you delete it in the app."
+   ]
+  },
+  {
+   "kind": "item",
+   "parts": [
+    "",
+    "Claude, made by Anthropic",
+    ", gets the words you said, notes about how you sounded (louder, slower, happier), and still pictures of the scenes to check them. The recording itself is never sent to Claude. If you add your own photos, or stills of your own videos, Claude sees those too, to know where they fit. This happens under your own Claude account and its settings."
+   ]
+  },
+  {
+   "kind": "item",
+   "parts": [
+    "",
+    "If you choose another model",
+    " in the settings of Yappy on your computer, it gets exactly the same instead of Claude: ",
+    "ChatGPT, made by OpenAI",
+    ", under your own ChatGPT account, or ",
+    "DeepSeek, a company in China",
+    ", with a key of your own. That key stays in your Mac's Keychain. Where this page says Claude, it then means that model."
+   ]
+  },
+  {
+   "kind": "item",
+   "parts": [
+    "",
+    "Between your phone and your computer",
+    " is a small server of ours, link.yappy.mov, which runs at Cloudflare. Away from your Wi-Fi, your recording and your video pass through it. It hands them on and doesn't keep them. It only remembers whether your computer is online, and for about two days how far each video is. That is locked, and only your phone can open it."
+   ]
+  },
+  {
+   "kind": "item",
+   "parts": [
+    "",
+    "When that server can't be reached",
+    ", your computer opens another way through Cloudflare. So that your phone finds it, a locked note with its address is left on ntfy.sh. Only your phone can open that, too."
+   ]
+  },
+  {
+   "kind": "item",
+   "parts": [
+    "",
+    "To show real things",
+    ", your computer looks up what you talk about on the web: the names of brands, people and places, and the page addresses that are in your note. It opens those pages, searches Google and DuckDuckGo, and gets facts and pictures from Wikipedia, Wikidata, Wikimedia Commons and Simple Icons. When a page is shown being used, words that fit your note are typed into it. These sites see those words and your computer's internet address, like with any website. They never get your recording."
+   ]
+  },
+  {
+   "kind": "item",
+   "parts": [
+    "",
+    "Music and tools",
+    " are downloaded once from the places that publish them: GitHub, Hugging Face, the Python Package Index, Google and the Internet Archive. A piece of music that isn't on your computer yet is fetched from the Internet Archive when a video needs it. Your finished video is listened to on your computer only."
+   ]
+  },
+  {
+   "kind": "item",
+   "parts": [
+    "",
+    "For real clips",
+    ", your computer sends a few search words to Wikimedia Commons, for example \"rainy street\", and fetches clips from there, from the Internet Archive and from ISO Republic. Those sites see its internet address, like with any website."
+   ]
+  },
+  {
+   "kind": "item",
+   "parts": [
+    "",
+    "To tell you a video is ready",
+    ", your phone asks your computer and shows the message itself. It doesn't go through anybody else."
+   ]
+  },
+  {
+   "kind": "head",
+   "parts": [
+    "Your cloned voice"
+   ]
+  },
+  {
+   "kind": "text",
+   "parts": [
+    "With \"Use my cloned voice\" on, AI says your words again in your own voice, clean like in a studio. This needs a copy of your voice."
+   ]
+  },
+  {
+   "kind": "item",
+   "parts": [
+    "",
+    "It is only made after you say yes.",
+    " It is made once, from a piece of your recording of up to 25 seconds, and it only speaks your own videos. Say no, or turn on \"Keep my original voice\", and your videos use your real recording. It is cleaned and cut on your computer."
+   ]
+  },
+  {
+   "kind": "item",
+   "parts": [
+    "",
+    "With VoiceStudio on your computer",
+    ", the copy and that piece of recording stay on your computer. Nothing about your voice is sent anywhere."
+   ]
+  },
+  {
+   "kind": "item",
+   "parts": [
+    "",
+    "With a voice model that you chose in Yappy on your computer",
+    ", the copy and that piece of recording stay on your computer too, and nothing about your voice is sent anywhere. The models are downloaded from Hugging Face, and audio.cpp, the program that runs them, from GitHub."
+   ]
+  },
+  {
+   "kind": "item",
+   "parts": [
+    "",
+    "With Fish Audio",
+    ", if your computer has a key for it, that piece of your recording and the words of every video go to a company called Fish Audio, which makes the copy and speaks the words. The copy is kept private there, under the account the key belongs to. The app tells you before you say yes."
+   ]
+  },
+  {
+   "kind": "item",
+   "parts": [
+    "",
+    "You can delete it any time",
+    " in Settings, Cloned voice. The copy and the piece of recording are deleted from your computer, and the copy from Fish Audio too. A voice you had already made in VoiceStudio yourself stays there."
+   ]
+  },
+  {
+   "kind": "item",
+   "parts": [
+    "",
+    "Only record your own voice.",
+    " Don't make a copy of somebody else's."
+   ]
+  },
+  {
+   "kind": "text",
+   "parts": [
+    "Our own studio, the one you pay for, doesn't make copies of voices."
+   ]
+  },
+  {
+   "kind": "head",
+   "parts": [
+    "Your B-roll folder"
+   ]
+  },
+  {
+   "kind": "text",
+   "parts": [
+    "With Use my B-roll on, Claude may pick from your own pictures and videos in one folder on your computer."
+   ]
+  },
+  {
+   "kind": "item",
+   "parts": [
+    "",
+    "It is off until you turn it on.",
+    " The app shows you which folder it is first. Another folder can only be chosen on the computer itself."
+   ]
+  },
+  {
+   "kind": "item",
+   "parts": [
+    "",
+    "Your files stay on your computer.",
+    " They are only read, never changed, moved or deleted. A piece that is used becomes part of your video, and the copy made for that is deleted from your computer 7 days after the video was made."
+   ]
+  },
+  {
+   "kind": "item",
+   "parts": [
+    "",
+    "Claude gets small still pictures",
+    " of everything in the folder, with the file names, to know what each one shows. It writes one line about each. Those lines are kept on your computer, so every file is only looked at once. This happens under your own Claude account and its settings."
+   ]
+  },
+  {
+   "kind": "item",
+   "parts": [
+    "",
+    "Private things are left out",
+    " when Claude recognises them, such as identity papers, bank cards and private messages. It can miss one, so don't keep them in this folder."
+   ]
+  },
+  {
+   "kind": "item",
+   "parts": [
+    "",
+    "Other people",
+    " in your pictures and videos should be fine with being in a video you share."
+   ]
+  },
+  {
+   "kind": "text",
+   "parts": [
+    "Our own studio, the one you pay for, has no such folder."
+   ]
+  },
+  {
+   "kind": "head",
+   "parts": [
+    "When our studio makes the video"
+   ]
+  },
+  {
+   "kind": "text",
+   "parts": [
+    "Our studio isn't open yet, so today none of this happens. Once it is open, you sign in with Apple or Google, because we need to know whose videos are whose."
+   ]
+  },
+  {
+   "kind": "item",
+   "parts": [
+    "",
+    "We keep",
+    " the number Apple or Google gives us for you, your email address if you share it, and a list of what you bought and used."
+   ]
+  },
+  {
+   "kind": "item",
+   "parts": [
+    "",
+    "We get",
+    " your recording and the photos and videos you add. We delete the recording and what you added as soon as the video is finished, or after 7 days if it didn't work. We delete the finished video from our computers after 7 days. The copy on your phone stays."
+   ]
+  },
+  {
+   "kind": "item",
+   "parts": [
+    "",
+    "OpenRouter",
+    " passes the words of your recording and pictures from your video on to the company that runs the model that makes it, under our account and without your name. We only use companies that say they don't store it and don't train on it."
+   ]
+  },
+  {
+   "kind": "item",
+   "parts": [
+    "",
+    "Apple or Google",
+    " take the payment. We never see your card. ",
+    "RevenueCat",
+    " tells us what was bought, under a random number."
+   ]
+  },
+  {
+   "kind": "item",
+   "parts": [
+    "The names, page addresses and search words from your note go to the same websites as above, from our server. The \"ready\" message goes through Expo and then Apple or Google."
+   ]
+  },
+  {
+   "kind": "head",
+   "parts": [
+    "On your phone"
+   ]
+  },
+  {
+   "kind": "text",
+   "parts": [
+    "Your recordings and videos stay in the app until you delete them there, or delete the app. The microphone is only on while you record. The app only sees the photos you pick."
+   ]
+  },
+  {
+   "kind": "head",
+   "parts": [
+    "Deleting"
+   ]
+  },
+  {
+   "kind": "text",
+   "parts": [
+    "",
+    "Settings, Delete account",
+    " removes your account, your sign-in and every video on our computers right away. The list of what was bought stays under a random number that belongs to nobody, because we have to be able to explain our books."
+   ]
+  },
+  {
+   "kind": "text",
+   "parts": [
+    "Deleting a video in the app also deletes it from the computer that made it. If that computer is off, it happens as soon as it is back."
+   ]
+  },
+  {
+   "kind": "head",
+   "parts": [
+    "Reporting a video"
+   ]
+  },
+  {
+   "kind": "text",
+   "parts": [
+    "Report opens an email to us. We get what you write in it, and your email address. Not the video."
+   ]
+  },
+  {
+   "kind": "head",
+   "parts": [
+    "The companies named here"
+   ]
+  },
+  {
+   "kind": "text",
+   "parts": [
+    "Each of them gets only what is written on this page, and only to do its part. What they do with it is written on their own privacy pages."
+   ]
+  },
+  {
+   "kind": "head",
+   "parts": [
+    "Taking back your yes"
+   ]
+  },
+  {
+   "kind": "item",
+   "parts": [
+    "",
+    "Settings, Disconnect this computer:",
+    " nothing is sent there any more."
+   ]
+  },
+  {
+   "kind": "item",
+   "parts": [
+    "",
+    "Settings, Delete cloned voice:",
+    " the copy of your voice is deleted."
+   ]
+  },
+  {
+   "kind": "item",
+   "parts": [
+    "",
+    "Settings of your phone:",
+    " you can turn off the microphone, the camera and messages for Yappy.mov at any time."
+   ]
+  },
+  {
+   "kind": "head",
+   "parts": [
+    "Children"
+   ]
+  },
+  {
+   "kind": "text",
+   "parts": [
+    "Yappy.mov isn't made for children under 13."
+   ]
+  },
+  {
+   "kind": "head",
+   "parts": [
+    "Questions"
+   ]
+  },
+  {
+   "kind": "text",
+   "parts": [
+    "Write to ali@yappy.mov. We are Epoxlab, LLC, 131 Continental Dr, Suite 305, Newark, DE 19713, USA. If this page changes in a way that matters, the app tells you before you make the next video."
+   ]
+  }
+ ],
+ "terms": [
+  {
+   "kind": "title",
+   "parts": [
+    "Yappy.mov terms"
+   ]
+  },
+  {
+   "kind": "text",
+   "parts": [
+    "Last changed: 28 December 2026"
+   ]
+  },
+  {
+   "kind": "item",
+   "parts": [
+    "",
+    "Your videos are yours.",
+    " So is everything you say and add. You let us use it only to make your video."
+   ]
+  },
+  {
+   "kind": "item",
+   "parts": [
+    "",
+    "Only add what you may use.",
+    " Don't record people who don't want it, and don't make videos that break the law, threaten somebody, pretend to be somebody else, or show children in a sexual way. We can close an account that does."
+   ]
+  },
+  {
+   "kind": "item",
+   "parts": [
+    "",
+    "Clips, music and sounds",
+    " in a video are ones anybody may use for free, also for business."
+   ]
+  },
+  {
+   "kind": "item",
+   "parts": [
+    "",
+    "Claude makes mistakes.",
+    " Watch a video before you share it. What it says and shows is up to you."
+   ]
+  },
+  {
+   "kind": "item",
+   "parts": [
+    "",
+    "Buying videos from our studio.",
+    " There are two ways. ",
+    "40 videos",
+    " are one payment, and they never expire. ",
+    "The monthly plan",
+    " gives you 20 new videos every month. The app shows the price before you pay."
+   ]
+  },
+  {
+   "kind": "item",
+   "parts": [
+    "",
+    "The monthly plan renews by itself",
+    " every month, for the price you saw, until you cancel. Apple or Google takes the money up to a day before the next month begins. Videos left at the end of a month are gone when the next 20 come."
+   ]
+  },
+  {
+   "kind": "item",
+   "parts": [
+    "",
+    "Cancelling",
+    " works at any time in the App Store or in Google Play, or in the app under Get videos. Do it at least a day before the next payment. You keep what is left until the month you paid for is over. Deleting the app or your account doesn't cancel the plan."
+   ]
+  },
+  {
+   "kind": "item",
+   "parts": [
+    "",
+    "One recording, one video.",
+    " Each finished video uses one of yours, the ones of the month first. If ours fails or you stop it, you get it back. If its month is over by then, you have 7 more days to use it."
+   ]
+  },
+  {
+   "kind": "item",
+   "parts": [
+    "",
+    "Up to 2 minutes.",
+    " A video from our studio can be up to 2 minutes long. It plays a little faster than you talk, so a recording can be up to 2 minutes and 18 seconds."
+   ]
+  },
+  {
+   "kind": "item",
+   "parts": [
+    "",
+    "If we ever close our studio,",
+    " we say so 60 days before, and nothing renews after that."
+   ]
+  },
+  {
+   "kind": "item",
+   "parts": [
+    "",
+    "Money back",
+    " goes through Apple or Google, where you paid. What is left from that payment is gone then, and videos you already made with it are taken off the next ones you get."
+   ]
+  },
+  {
+   "kind": "item",
+   "parts": [
+    "",
+    "Using your own computer",
+    " is free. Your Claude plan is between you and Anthropic, and their rules count there."
+   ]
+  },
+  {
+   "kind": "item",
+   "parts": [
+    "",
+    "We do our best",
+    " but can't promise that the studio always works. If something goes wrong because of us, we pay back at most what you paid in the last 12 months, except where the law gives you more."
+   ]
+  },
+  {
+   "kind": "text",
+   "parts": [
+    "Questions: ali@yappy.mov. We are Epoxlab, LLC, 131 Continental Dr, Suite 305, Newark, DE 19713, USA."
+   ]
+  }
+ ],
+ "delete": [
+  {
+   "kind": "title",
+   "parts": [
+    "Delete your Yappy.mov account"
+   ]
+  },
+  {
+   "kind": "text",
+   "parts": [
+    "",
+    "In the app:",
+    " open Settings, then Delete account. It works right away."
+   ]
+  },
+  {
+   "kind": "text",
+   "parts": [
+    "",
+    "Without the app:",
+    " write to ali@yappy.mov from the address of your Apple or Google account. We delete it within 30 days and tell you when it is done."
+   ]
+  },
+  {
+   "kind": "head",
+   "parts": [
+    "What goes"
+   ]
+  },
+  {
+   "kind": "text",
+   "parts": [
+    "Your account, your sign-in, your email address, and every recording, photo and video on our computers. Videos you bought and didn't use are gone too."
+   ]
+  },
+  {
+   "kind": "text",
+   "parts": [
+    "",
+    "A monthly plan goes on until you cancel it",
+    " in the App Store or the Play Store: your money goes through them, and we can't stop it for you."
+   ]
+  },
+  {
+   "kind": "head",
+   "parts": [
+    "What stays"
+   ]
+  },
+  {
+   "kind": "text",
+   "parts": [
+    "A list of purchases under a random number that belongs to nobody, because we have to be able to explain our books. Videos saved on your phone stay on your phone."
+   ]
+  }
+ ]
+}

@@ -1,0 +1,127 @@
+{
+ "note": "The pictures of the first film. No credit has to be given for any of them.",
+ "files": {
+  "sunset.jpg": {
+   "what": "Above The Clouds",
+   "by": "ISO Republic",
+   "licence": "CC0-1.0",
+   "url": "https://isorepublic.com/wp-content/uploads/2018/11/above-the-clouds.jpg"
+  },
+  "city.jpg": {
+   "what": "City Rain",
+   "by": "ISO Republic",
+   "licence": "CC0-1.0",
+   "url": "https://isorepublic.com/wp-content/uploads/2018/11/city-rain.jpg"
+  },
+  "clouds.jpg": {
+   "what": "Above The Clouds, another part of it",
+   "by": "ISO Republic",
+   "licence": "CC0-1.0",
+   "url": "https://isorepublic.com/wp-content/uploads/2018/11/above-the-clouds.jpg"
+  },
+  "coffee.jpg": {
+   "what": "Coffee   Cookies",
+   "by": "ISO Republic",
+   "licence": "CC0-1.0",
+   "url": "https://isorepublic.com/wp-content/uploads/2018/11/coffee-cookies.jpg"
+  },
+  "hotdog.jpg": {
+   "what": "Hot Dog Mustard",
+   "by": "ISO Republic",
+   "licence": "CC0-1.0",
+   "url": "https://isorepublic.com/wp-content/uploads/2018/11/isorepublic-hot-dog-1.jpg"
+  },
+  "rain.jpg": {
+   "what": "Window Rain Drops",
+   "by": "ISO Republic",
+   "licence": "CC0-1.0",
+   "url": "https://isorepublic.com/wp-content/uploads/2018/11/rain-drop.jpg"
+  },
+  "cookies.jpg": {
+   "what": "Baking Cookies",
+   "by": "ISO Republic",
+   "licence": "CC0-1.0",
+   "url": "https://isorepublic.com/wp-content/uploads/2018/11/isorepublic-baking-cookies-1.jpg"
+  },
+  "cafe.jpg": {
+   "what": "Vintage Coffee Shop Counter",
+   "by": "ISO Republic",
+   "licence": "CC0-1.0",
+   "url": "https://isorepublic.com/wp-content/uploads/2018/11/coffee-shop.jpg"
+  },
+  "plants.jpg": {
+   "what": "Television in Minimal Living Room",
+   "by": "ISO Republic",
+   "licence": "CC0-1.0",
+   "url": "https://isorepublic.com/wp-content/uploads/2018/11/tv-room.jpg"
+  },
+  "car.jpg": {
+   "what": "Classic Sports Car",
+   "by": "ISO Republic",
+   "licence": "CC0-1.0",
+   "url": "https://isorepublic.com/wp-content/uploads/2018/11/classic-sports-car.jpg"
+  },
+  "leaves.jpg": {
+   "what": "a moment of \"Birch Tree Leaves\"",
+   "by": "ISO Republic",
+   "licence": "CC0-1.0",
+   "url": "https://isorepublic.com/video/birch-tree-leaves/"
+  },
+  "forest.jpg": {
+   "what": "a moment of \"Drone View of Snowy Forest\"",
+   "by": "ISO Republic",
+   "licence": "CC0-1.0",
+   "url": "https://isorepublic.com/video/drone-snow-forest/"
+  },
+  "waves.jpg": {
+   "what": "a moment of \"Waves Rushing\"",
+   "by": "ISO Republic",
+   "licence": "CC0-1.0",
+   "url": "https://isorepublic.com/video/waves-rushing/"
+  },
+  "wind.jpg": {
+   "what": "a moment of \"Wind Turbine at Sunrise\"",
+   "by": "ISO Republic",
+   "licence": "CC0-1.0",
+   "url": "https://isorepublic.com/video/wind-turbine-at-sunrise/"
+  },
+  "moon.jpg": {
+   "what": "a moment of \"Moonrise\"",
+   "by": "ISO Republic",
+   "licence": "CC0-1.0",
+   "url": "https://isorepublic.com/video/moonrise/"
+  },
+  "camera.webp": {
+   "what": "made in Blender by dev/first/props.py",
+   "licence": "own work"
+  },
+  "deck.jpg": {
+   "what": "made in Blender by dev/first/props.py",
+   "licence": "own work"
+  },
+  "arm.webp": {
+   "what": "made in Blender by dev/first/props.py",
+   "licence": "own work"
+  },
+  "vinyl.webp": {
+   "what": "made in Blender by dev/first/props.py",
+   "licence": "own work"
+  },
+  "note-a.webp": {
+   "what": "made in Blender by dev/first/props.py",
+   "licence": "own work"
+  },
+  "note-b.webp": {
+   "what": "made in Blender by dev/first/props.py",
+   "licence": "own work"
+  },
+  "note-c.webp": {
+   "what": "made in Blender by dev/first/props.py",
+   "licence": "own work"
+  },
+  "yappy.webp": {
+   "what": "the app's own toy, brand/toys/yappy.png",
+   "licence": "own work"
+  }
+ }
+}

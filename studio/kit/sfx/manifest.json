@@ -1,0 +1,1656 @@
+{
+ "version": 1,
+ "checked": "2026-12-26",
+ "about": "Real recordings, public domain or CC0. \"heard\" is what the listening model earshot said: how well the sound matches its name (3 and more is strong), how sure it was between all names here, and how likely it is a real recording.",
+ "sounds": [
+  {
+   "file": "rain-window.m4a",
+   "name": "rain falling against a window pane heard from inside a room",
+   "main": ["rain", "raindrops", "drizzle"],
+   "words": ["window", "glass", "drops", "inside", "indoors", "windshield", "car", "tapping", "pattering"],
+   "bed": true,
+   "seconds": 12.0,
+   "source": "https://commons.wikimedia.org/wiki/File:Rain_against_the_window.ogg",
+   "original": "Rain against the window",
+   "author": "cori",
+   "license": "Public domain",
+   "heard": {
+    "match": 5.0,
+    "surest": 1.0,
+    "real": 0.84
+   }
+  },
+  {
+   "file": "rain-street.m4a",
+   "name": "steady rain falling on a street outdoors",
+   "main": ["rain", "rainfall", "downpour"],
+   "words": ["street", "outside", "outdoors", "asphalt", "pavement", "parking", "lot", "wet", "puddles", "city", "night", "walking"],
+   "bed": true,
+   "seconds": 12.0,
+   "source": "https://commons.wikimedia.org/wiki/File:Rain_(1).ogg",
+   "original": "Rain (1)",
+   "author": "ezwa",
+   "license": "Public domain",
+   "heard": {
+    "match": 4.2,
+    "surest": 0.95,
+    "real": 0.91
+   }
+  },
+  {
+   "file": "rain-roof.m4a",
+   "name": "rain drumming on a roof",
+   "main": ["rain"],
+   "words": ["roof", "veranda", "umbrella", "tent"],
+   "bed": true,
+   "seconds": 12.0,
+   "source": "https://commons.wikimedia.org/wiki/File:Rain_on_a_veranda_and_t.ogg",
+   "original": "Rain on a veranda and t",
+   "author": "ezwa",
+   "license": "Public domain",
+   "heard": {
+    "match": 4.2,
+    "surest": 0.82,
+    "real": 0.9
+   }
+  },
+  {
+   "file": "thunder-far.m4a",
+   "name": "thunder rolling in the distance",
+   "main": ["thunder", "storm"],
+   "words": ["distant", "far", "rumble", "lightning"],
+   "bed": false,
+   "seconds": 6.8,
+   "source": "https://archive.org/details/SSE_Library_WEATHER",
+   "original": "THUNDER/THUN_Thunder; long distant rolling sound_CS_USC.mp3",
+   "author": "USC School of Cinematic Arts / Sunset Editorial collection",
+   "license": "CC0-1.0",
+   "heard": {
+    "match": 3.0,
+    "surest": 1.0,
+    "real": 0.72
+   }
+  },
+  {
+   "file": "thunder-clap.m4a",
+   "name": "loud thunder clap",
+   "main": ["thunder", "lightning"],
+   "words": ["clap", "crack", "loud", "strike"],
+   "bed": false,
+   "seconds": 6.3,
+   "source": "https://archive.org/details/SSE_Library_WEATHER",
+   "original": "THUNDER/THUN_Thunder claps with long ring out; variation_CS_USC.mp3",
+   "author": "USC School of Cinematic Arts / Sunset Editorial collection",
+   "license": "CC0-1.0",
+   "heard": {
+    "match": 3.9,
+    "surest": 0.99,
+    "real": 0.8
+   }
+  },
+  {
+   "file": "wind-trees.m4a",
+   "name": "gentle breeze rustling leaves in the trees with birds",
+   "main": ["leaves", "breeze", "forest", "trees", "wind", "windy"],
+   "words": ["rustle", "rustling", "woods", "branches", "blowing", "gust"],
+   "bed": true,
+   "seconds": 12.0,
+   "source": "https://commons.wikimedia.org/wiki/File:Gentle_breeze_and_birds_singing.ogg",
+   "original": "Gentle breeze and birds singing",
+   "author": "ezwa",
+   "license": "Public domain",
+   "heard": {
+    "match": 3.5,
+    "surest": 0.98,
+    "real": 0.89
+   }
+  },
+  {
+   "file": "waves.m4a",
+   "name": "ocean waves washing onto a beach",
+   "main": ["waves", "sea", "ocean", "surf"],
+   "words": ["beach", "shore", "coast", "tide"],
+   "bed": true,
+   "seconds": 11.86,
+   "source": "https://commons.wikimedia.org/wiki/File:On_a_pebble_beach.ogg",
+   "original": "On a pebble beach",
+   "author": "earthcalling",
+   "license": "Public domain",
+   "heard": {
+    "match": 5.8,
+    "surest": 1.0,
+    "real": 0.87
+   }
+  },
+  {
+   "file": "stream.m4a",
+   "name": "small stream of water flowing over stones",
+   "main": ["stream", "river", "creek", "brook"],
+   "words": ["flowing", "water", "rapids"],
+   "bed": true,
+   "seconds": 10.0,
+   "source": "https://commons.wikimedia.org/wiki/File:Welling_rivulet_in_the_woods.ogg",
+   "original": "Welling rivulet in the woods",
+   "author": "stephan",
+   "license": "Public domain",
+   "heard": {
+    "match": 4.9,
+    "surest": 1.0,
+    "real": 0.87
+   }
+  },
+  {
+   "file": "birds.m4a",
+   "name": "birds singing in a garden in the morning",
+   "main": ["birds", "bird", "birdsong", "chirping"],
+   "words": ["morning", "garden", "park", "sunrise", "dawn"],
+   "bed": true,
+   "seconds": 12.0,
+   "source": "https://commons.wikimedia.org/wiki/File:Birdsong_mild_sunny_day.ogg",
+   "original": "Birdsong mild sunny day",
+   "author": "stephan",
+   "license": "Public domain",
+   "heard": {
+    "match": 5.3,
+    "surest": 0.95,
+    "real": 0.98
+   }
+  },
+  {
+   "file": "crickets.m4a",
+   "name": "crickets chirping at night",
+   "main": ["crickets", "cricket", "insects", "night"],
+   "words": ["countryside", "summer", "field"],
+   "bed": true,
+   "seconds": 12.0,
+   "source": "https://archive.org/details/SSE_Library_AMBIENCE",
+   "original": "TROPICAL/AMBTrop_Night time jungle background_CS_USC.mp3",
+   "author": "USC School of Cinematic Arts / Sunset Editorial collection",
+   "license": "CC0-1.0",
+   "heard": {
+    "match": 2.9,
+    "surest": 0.05,
+    "real": 0.86
+   }
+  },
+  {
+   "file": "seagulls.m4a",
+   "name": "seagulls calling by the sea",
+   "main": ["seagull", "seagulls", "gulls"],
+   "words": ["harbor", "harbour"],
+   "bed": false,
+   "seconds": 5.48,
+   "source": "https://commons.wikimedia.org/wiki/File:Gull_1.ogg",
+   "original": "Gull 1",
+   "author": "avphillips",
+   "license": "Public domain",
+   "heard": {
+    "match": 5.4,
+    "surest": 1.0,
+    "real": 0.96
+   }
+  },
+  {
+   "file": "fire.m4a",
+   "name": "crackling wood fire in a fireplace",
+   "main": ["fire", "campfire", "fireplace", "crackling", "flames"],
+   "words": ["burning", "crackle", "wood"],
+   "bed": true,
+   "seconds": 12.0,
+   "source": "https://commons.wikimedia.org/wiki/File:Dry_grass_burning_in_open_fireplace.ogg",
+   "original": "Dry grass burning in open fireplace",
+   "author": "ezwa",
+   "license": "Public domain",
+   "heard": {
+    "match": 5.3,
+    "surest": 0.99,
+    "real": 0.97
+   }
+  },
+  {
+   "file": "match.m4a",
+   "name": "match being struck and lit",
+   "main": ["match", "lighter"],
+   "words": ["strike", "lighting", "candle", "lit"],
+   "bed": false,
+   "seconds": 0.96,
+   "source": "https://archive.org/details/Red_Library_Foley_Props_1",
+   "original": "R16-13-Match Being Struck and Lit.mp3",
+   "author": "USC School of Cinematic Arts / Sunset Editorial collection",
+   "license": "CC0-1.0",
+   "heard": {
+    "match": 3.6,
+    "surest": 0.92,
+    "real": 0.94
+   }
+  },
+  {
+   "file": "city.m4a",
+   "name": "busy city street ambience with cars passing",
+   "main": ["city", "street", "town"],
+   "words": ["urban", "downtown", "sidewalk"],
+   "bed": true,
+   "seconds": 12.0,
+   "source": "https://archive.org/details/SSE_Library_AMBIENCE",
+   "original": "TRAFFIC/AMBTraf_Light traffic on Sunset Blvd_CS_USC.mp3",
+   "author": "USC School of Cinematic Arts / Sunset Editorial collection",
+   "license": "CC0-1.0",
+   "heard": {
+    "match": 3.4,
+    "surest": 0.64,
+    "real": 0.81
+   }
+  },
+  {
+   "file": "traffic.m4a",
+   "name": "constant highway traffic noise",
+   "main": ["traffic", "highway"],
+   "words": ["road", "cars", "passing", "freeway", "motorway"],
+   "bed": true,
+   "seconds": 12.0,
+   "source": "https://commons.wikimedia.org/wiki/File:Highway_from_bridge_center.ogg",
+   "original": "Highway from bridge center",
+   "author": "stephan",
+   "license": "Public domain",
+   "heard": {
+    "match": 4.2,
+    "surest": 0.95,
+    "real": 0.96
+   }
+  },
+  {
+   "file": "car-horn.m4a",
+   "name": "car horn honking",
+   "main": ["horn", "honk", "honking"],
+   "words": ["beep", "impatient"],
+   "bed": false,
+   "seconds": 2.0,
+   "source": "https://archive.org/details/Red_Library_Bells_Horns_Whistles",
+   "original": "R12-50-Old Car Horn Beeps.mp3",
+   "author": "USC School of Cinematic Arts / Sunset Editorial collection",
+   "license": "CC0-1.0",
+   "heard": {
+    "match": 6.0,
+    "surest": 0.99,
+    "real": 0.66
+   }
+  },
+  {
+   "file": "car-start.m4a",
+   "name": "car engine starting and idling",
+   "main": ["car", "engine", "ignition", "motor"],
+   "words": ["start", "starting", "starts", "idle"],
+   "bed": false,
+   "seconds": 5.0,
+   "source": "https://commons.wikimedia.org/wiki/File:Starting_a_car_and_driving.ogg",
+   "original": "Starting a car and driving",
+   "author": "stephan",
+   "license": "Public domain",
+   "heard": {
+    "match": 5.6,
+    "surest": 0.83,
+    "real": 0.97
+   }
+  },
+  {
+   "file": "car-inside.m4a",
+   "name": "inside a car driving on a road, steady engine and tyre hum",
+   "main": ["car", "driving", "road"],
+   "words": ["inside", "interior", "drive", "drives", "cabin"],
+   "bed": true,
+   "seconds": 12.0,
+   "source": "https://archive.org/details/SSE_Library_VEHICLES",
+   "original": "CAR/VEHCar_Large car interior start & drive; speeds_CS_USC.mp3",
+   "author": "USC School of Cinematic Arts / Sunset Editorial collection",
+   "license": "CC0-1.0",
+   "heard": {
+    "match": 5.6,
+    "surest": 0.97,
+    "real": 0.92
+   }
+  },
+  {
+   "file": "car-door.m4a",
+   "name": "car door closing",
+   "main": ["car"],
+   "words": ["door", "closing", "close", "closes", "shut", "shuts", "slam", "opening", "open", "parking"],
+   "bed": false,
+   "seconds": 1.38,
+   "source": "https://archive.org/details/Red_Library_Cars_1",
+   "original": "R03-15-Old Auto Door Open and Close.mp3",
+   "author": "USC School of Cinematic Arts / Sunset Editorial collection",
+   "license": "CC0-1.0",
+   "heard": {
+    "match": 4.3,
+    "surest": 1,
+    "real": 0.87
+   }
+  },
+  {
+   "file": "seatbelt.m4a",
+   "name": "seat belt being buckled with a click",
+   "main": ["seatbelt", "belt", "buckle"],
+   "words": ["buckling"],
+   "bed": false,
+   "seconds": 1.34,
+   "source": "https://commons.wikimedia.org/wiki/File:Buckling_on_seatbelt_clattering.ogg",
+   "original": "Buckling on seatbelt clattering",
+   "author": "natalie",
+   "license": "Public domain",
+   "heard": {
+    "match": 4.2,
+    "surest": 0.9,
+    "real": 0.99
+   }
+  },
+  {
+   "file": "motorbike.m4a",
+   "name": "motorcycle driving by",
+   "main": ["motorcycle", "motorbike", "scooter"],
+   "words": ["moped"],
+   "bed": false,
+   "seconds": 5.94,
+   "source": "https://commons.wikimedia.org/wiki/File:Moped_driving_by.ogg",
+   "original": "Moped driving by",
+   "author": "stephan",
+   "license": "Public domain",
+   "heard": {
+    "match": 3.8,
+    "surest": 0.97,
+    "real": 0.95
+   }
+  },
+  {
+   "file": "train.m4a",
+   "name": "train wheels clacking on the tracks heard from inside the carriage",
+   "main": ["train", "railway"],
+   "words": ["tracks", "rails", "carriage", "wagon", "travel", "subway", "metro"],
+   "bed": true,
+   "seconds": 12.0,
+   "source": "https://commons.wikimedia.org/wiki/File:Complete_train_ride_4_minutes.ogg",
+   "original": "Complete train ride 4 minutes",
+   "author": "stephan",
+   "license": "Public domain",
+   "heard": {
+    "match": 4.9,
+    "surest": 0.96,
+    "real": 0.93
+   }
+  },
+  {
+   "file": "plane.m4a",
+   "name": "steady hum inside an airplane cabin",
+   "main": ["plane", "airplane", "flight", "aircraft"],
+   "words": ["flying", "cabin", "airport"],
+   "bed": true,
+   "seconds": 12.0,
+   "source": "https://commons.wikimedia.org/wiki/File:Sound_in_air_plane_2.ogg",
+   "original": "Sound in air plane 2",
+   "author": "ezwa",
+   "license": "Public domain",
+   "heard": {
+    "match": 3.5,
+    "surest": 0.46,
+    "real": 0.91
+   }
+  },
+  {
+   "file": "elevator.m4a",
+   "name": "elevator doors sliding closed",
+   "main": ["elevator", "lift"],
+   "words": ["doors", "floor"],
+   "bed": false,
+   "seconds": 5.92,
+   "source": "https://commons.wikimedia.org/wiki/File:Elevator_ride.ogg",
+   "original": "Elevator ride",
+   "author": "stephan",
+   "license": "Public domain",
+   "heard": {
+    "match": 7.8,
+    "surest": 1,
+    "real": 0.94
+   }
+  },
+  {
+   "file": "bicycle.m4a",
+   "name": "bicycle freewheel ticking while riding",
+   "main": ["bicycle", "bike", "cycling"],
+   "words": ["wheel", "pedal", "riding"],
+   "bed": false,
+   "seconds": 4.84,
+   "source": "https://archive.org/details/SSE_Library_VEHICLES",
+   "original": "BICYCLE/VEHBike_10 speed bicycle; very close_CS_USC.mp3",
+   "author": "USC School of Cinematic Arts / Sunset Editorial collection",
+   "license": "CC0-1.0",
+   "heard": {
+    "match": 3.2,
+    "surest": 0.67,
+    "real": 0.96
+   }
+  },
+  {
+   "file": "cafe.m4a",
+   "name": "quiet cafe chatter with cups and dishes",
+   "main": ["cafe", "coffee", "restaurant", "diner", "chatter", "bar"],
+   "words": ["shop", "murmur", "people", "talking", "counter", "background", "quiet"],
+   "bed": true,
+   "seconds": 12.0,
+   "source": "https://commons.wikimedia.org/wiki/File:Restaurant_ambience.ogg",
+   "original": "Restaurant ambience",
+   "author": "stephan",
+   "license": "Public domain",
+   "heard": {
+    "match": 5.6,
+    "surest": 0.9,
+    "real": 0.98
+   }
+  },
+  {
+   "file": "crowd.m4a",
+   "name": "large crowd of people talking in a big hall",
+   "main": ["crowd", "people", "hall"],
+   "words": ["talking", "station", "murmur", "party", "busy", "background"],
+   "bed": true,
+   "seconds": 12.0,
+   "source": "https://commons.wikimedia.org/wiki/File:Festival_concert_people_crowd.ogg",
+   "original": "Festival concert people crowd",
+   "author": "stephan",
+   "license": "Public domain",
+   "heard": {
+    "match": 4.8,
+    "surest": 0.52,
+    "real": 0.94
+   }
+  },
+  {
+   "file": "party.m4a",
+   "name": "party with people talking and laughing",
+   "main": ["party", "friends"],
+   "words": ["celebration", "laughing", "talking", "bar", "club"],
+   "bed": true,
+   "seconds": 5.96,
+   "source": "https://archive.org/details/Red_Library_Crowds_Indoor_2",
+   "original": "R08-50-Group at a Party.mp3",
+   "author": "USC School of Cinematic Arts / Sunset Editorial collection",
+   "license": "CC0-1.0",
+   "heard": {
+    "match": 6.9,
+    "surest": 0.87,
+    "real": 0.92
+   }
+  },
+  {
+   "file": "cheer.m4a",
+   "name": "crowd cheering and clapping",
+   "main": ["cheer", "cheering"],
+   "words": ["crowd", "win", "victory", "celebrate", "hurray", "stadium", "goal", "finish"],
+   "bed": false,
+   "seconds": 5.98,
+   "source": "https://archive.org/details/SSE_Library_CROWDS",
+   "original": "CHEERING/CRWDCheer_Outdoor crowd reactions; cheering; very happy_CS_USC.mp3",
+   "author": "USC School of Cinematic Arts / Sunset Editorial collection",
+   "license": "CC0-1.0",
+   "heard": {
+    "match": 4.5,
+    "surest": 0.99,
+    "real": 0.83
+   }
+  },
+  {
+   "file": "applause.m4a",
+   "name": "audience applauding",
+   "main": ["applause", "clapping", "clap"],
+   "words": ["audience", "claps", "stage"],
+   "bed": false,
+   "seconds": 5.76,
+   "source": "https://commons.wikimedia.org/wiki/File:Applause_i.ogg",
+   "original": "Applause i",
+   "author": "thore",
+   "license": "Public domain",
+   "heard": {
+    "match": 4.4,
+    "surest": 0.98,
+    "real": 0.98
+   }
+  },
+  {
+   "file": "laugh-group.m4a",
+   "name": "small group of people laughing",
+   "main": ["laughter", "laughing", "laugh"],
+   "words": ["friends", "laughs", "joke"],
+   "bed": false,
+   "seconds": 3.4,
+   "source": "https://archive.org/details/Red_Library_Crowds_Indoor_2",
+   "original": "R15-84-Intimate Group Laughing.mp3",
+   "author": "USC School of Cinematic Arts / Sunset Editorial collection",
+   "license": "CC0-1.0",
+   "heard": {
+    "match": 5.6,
+    "surest": 0.96,
+    "real": 1.0
+   }
+  },
+  {
+   "file": "laugh-woman.m4a",
+   "name": "woman laughing",
+   "main": ["laugh", "laughing", "giggle"],
+   "words": ["woman", "girl", "giggling"],
+   "bed": false,
+   "seconds": 3.14,
+   "source": "https://archive.org/details/Red_Library_Voices_Women",
+   "original": "R16-06-Woman Laughing.mp3",
+   "author": "USC School of Cinematic Arts / Sunset Editorial collection",
+   "license": "CC0-1.0",
+   "heard": {
+    "match": 5.4,
+    "surest": 0.99,
+    "real": 1.0
+   }
+  },
+  {
+   "file": "laugh-man.m4a",
+   "name": "man bursting out laughing",
+   "main": ["laugh", "laughing", "chuckle"],
+   "words": ["man", "burst"],
+   "bed": false,
+   "seconds": 4.0,
+   "source": "https://commons.wikimedia.org/wiki/File:Bursting_out_laughing.ogg",
+   "original": "Bursting out laughing",
+   "author": "ezwa",
+   "license": "Public domain",
+   "heard": {
+    "match": 5.0,
+    "surest": 0.98,
+    "real": 1.0
+   }
+  },
+  {
+   "file": "kids.m4a",
+   "name": "children playing in a playground",
+   "main": ["kids", "children", "playground"],
+   "words": ["school", "playing", "recess"],
+   "bed": true,
+   "seconds": 12.0,
+   "source": "https://commons.wikimedia.org/wiki/File:Douzen_kids_on_playground.ogg",
+   "original": "Douzen kids on playground",
+   "author": "stephan",
+   "license": "Public domain",
+   "heard": {
+    "match": 5.8,
+    "surest": 0.95,
+    "real": 0.85
+   }
+  },
+  {
+   "file": "baby-cry.m4a",
+   "name": "baby crying",
+   "main": ["baby"],
+   "words": ["cry", "crying", "infant", "newborn"],
+   "bed": false,
+   "seconds": 5.0,
+   "source": "https://archive.org/details/Red_Library_Voices_Children",
+   "original": "R15-26-Long Baby Cries.mp3",
+   "author": "USC School of Cinematic Arts / Sunset Editorial collection",
+   "license": "CC0-1.0",
+   "heard": {
+    "match": 5.9,
+    "surest": 1.0,
+    "real": 0.94
+   }
+  },
+  {
+   "file": "sigh.m4a",
+   "name": "person sighing",
+   "main": ["sigh", "exhale"],
+   "words": ["sighs", "sighing", "breath", "out", "relief", "tired", "deep"],
+   "bed": false,
+   "seconds": 3.0,
+   "source": "https://commons.wikimedia.org/wiki/File:Four_sighs.ogg",
+   "original": "Four sighs",
+   "author": "ezwa",
+   "license": "Public domain",
+   "heard": {
+    "match": 6.4,
+    "surest": 1,
+    "real": 0.99
+   }
+  },
+  {
+   "file": "breath-heavy.m4a",
+   "name": "person breathing heavily, out of breath",
+   "main": ["breathing", "breath", "panting"],
+   "words": ["breathe", "exhausted", "effort", "lungs", "deep", "runner"],
+   "bed": false,
+   "seconds": 4.74,
+   "source": "https://archive.org/details/Red_Library_Voices_Women",
+   "original": "R15-54-Woman Out of Breath.mp3",
+   "author": "USC School of Cinematic Arts / Sunset Editorial collection",
+   "license": "CC0-1.0",
+   "heard": {
+    "match": 7.8,
+    "surest": 1.0,
+    "real": 0.95
+   }
+  },
+  {
+   "file": "yawn.m4a",
+   "name": "person yawning",
+   "main": ["yawn"],
+   "words": ["yawning", "sleepy", "tired", "waking"],
+   "bed": false,
+   "seconds": 1.9,
+   "source": "https://commons.wikimedia.org/wiki/File:Yawning_1.ogg",
+   "original": "Yawning 1",
+   "author": "ezwa",
+   "license": "Public domain",
+   "heard": {
+    "match": 5.0,
+    "surest": 0.99,
+    "real": 0.99
+   }
+  },
+  {
+   "file": "heartbeat.m4a",
+   "name": "slow human heartbeat",
+   "main": ["heartbeat", "heart", "pulse"],
+   "words": ["beating", "beat"],
+   "bed": false,
+   "seconds": 5.38,
+   "source": "https://archive.org/details/SSE_Library_HUMAN",
+   "original": "HEARTBEAT/HMNHart_Human heartbeat; fast_CS_USC.mp3",
+   "author": "USC School of Cinematic Arts / Sunset Editorial collection",
+   "license": "CC0-1.0",
+   "heard": {
+    "match": 4.4,
+    "surest": 1,
+    "real": 0.93
+   }
+  },
+  {
+   "file": "cough.m4a",
+   "name": "man coughing",
+   "main": ["cough"],
+   "words": ["coughing", "throat", "sick"],
+   "bed": false,
+   "seconds": 1.3,
+   "source": "https://commons.wikimedia.org/wiki/File:Cough_1.ogg",
+   "original": "Cough 1",
+   "author": "ezwa",
+   "license": "Public domain",
+   "heard": {
+    "match": 6.4,
+    "surest": 1,
+    "real": 1.0
+   }
+  },
+  {
+   "file": "steps-hard.m4a",
+   "name": "footsteps walking on a hard floor",
+   "main": ["footsteps", "steps", "walking"],
+   "words": ["walk", "shoes", "hallway", "corridor", "tile", "floor", "concrete", "asphalt", "pavement", "sidewalk", "wet", "running", "heels"],
+   "bed": false,
+   "seconds": 5.0,
+   "source": "https://archive.org/details/Red_Library_Footsteps_2",
+   "original": "R10-55-Slow Confident Footsteps.mp3",
+   "author": "USC School of Cinematic Arts / Sunset Editorial collection",
+   "license": "CC0-1.0",
+   "heard": {
+    "match": 5.2,
+    "surest": 1.0,
+    "real": 0.66
+   }
+  },
+  {
+   "file": "steps-wood.m4a",
+   "name": "footsteps on a wooden floor",
+   "main": ["footsteps", "steps", "walking"],
+   "words": ["wooden", "floor", "house", "room", "wood"],
+   "bed": false,
+   "seconds": 5.0,
+   "source": "https://archive.org/details/Red_Library_Footsteps_1",
+   "original": "R10-21-Walking with Boots on Wooden Floor.mp3",
+   "author": "USC School of Cinematic Arts / Sunset Editorial collection",
+   "license": "CC0-1.0",
+   "heard": {
+    "match": 5.5,
+    "surest": 0.99,
+    "real": 0.87
+   }
+  },
+  {
+   "file": "steps-gravel.m4a",
+   "name": "footsteps walking on gravel",
+   "main": ["footsteps", "steps", "gravel", "walking"],
+   "words": ["path", "outside", "trail", "stones"],
+   "bed": false,
+   "seconds": 3.82,
+   "source": "https://archive.org/details/Red_Library_Footsteps_1",
+   "original": "R10-08-Walking Outside on Gravel.mp3",
+   "author": "USC School of Cinematic Arts / Sunset Editorial collection",
+   "license": "CC0-1.0",
+   "heard": {
+    "match": 5.8,
+    "surest": 0.99,
+    "real": 0.75
+   }
+  },
+  {
+   "file": "steps-leaves.m4a",
+   "name": "footsteps in dry leaves",
+   "main": ["footsteps", "steps", "leaves", "walking"],
+   "words": ["forest", "autumn", "woods"],
+   "bed": false,
+   "seconds": 5.0,
+   "source": "https://archive.org/details/Red_Library_Footsteps_2",
+   "original": "R10-44-Footsteps in Leaves.mp3",
+   "author": "USC School of Cinematic Arts / Sunset Editorial collection",
+   "license": "CC0-1.0",
+   "heard": {
+    "match": 4.2,
+    "surest": 0.98,
+    "real": 0.91
+   }
+  },
+  {
+   "file": "steps-snow.m4a",
+   "name": "footsteps crunching in snow",
+   "main": ["footsteps", "steps", "snow", "walking"],
+   "words": ["winter", "crunch", "ice"],
+   "bed": false,
+   "seconds": 5.0,
+   "source": "https://archive.org/details/Red_Library_Footsteps_2",
+   "original": "R10-35-Footsteps in Deep Snow.mp3",
+   "author": "USC School of Cinematic Arts / Sunset Editorial collection",
+   "license": "CC0-1.0",
+   "heard": {
+    "match": 3.8,
+    "surest": 0.98,
+    "real": 0.79
+   }
+  },
+  {
+   "file": "steps-stairs.m4a",
+   "name": "footsteps going up wooden stairs",
+   "main": ["stairs", "footsteps", "steps", "climbing"],
+   "words": ["staircase", "upstairs", "downstairs"],
+   "bed": false,
+   "seconds": 3.78,
+   "source": "https://archive.org/details/Red_Library_Footsteps_4",
+   "original": "R11-42-Careful Steps Up Stairs.mp3",
+   "author": "USC School of Cinematic Arts / Sunset Editorial collection",
+   "license": "CC0-1.0",
+   "heard": {
+    "match": 5.7,
+    "surest": 1.0,
+    "real": 0.79
+   }
+  },
+  {
+   "file": "steps-water.m4a",
+   "name": "footsteps splashing in shallow water",
+   "main": ["puddle", "splash", "splashing", "footsteps"],
+   "words": ["puddles", "water", "wet", "sneakers", "steps"],
+   "bed": false,
+   "seconds": 4.0,
+   "source": "https://archive.org/details/Red_Library_Footsteps_2",
+   "original": "R10-31-Walking in Water.mp3",
+   "author": "USC School of Cinematic Arts / Sunset Editorial collection",
+   "license": "CC0-1.0",
+   "heard": {
+    "match": 5.4,
+    "surest": 1.0,
+    "real": 0.91
+   }
+  },
+  {
+   "file": "running.m4a",
+   "name": "person running with quick footsteps on pavement",
+   "main": ["running", "run", "jogging", "footsteps"],
+   "words": ["runner", "sprint", "sneakers", "steps"],
+   "bed": false,
+   "seconds": 4.68,
+   "source": "https://archive.org/details/Red_Library_Footsteps_3",
+   "original": "R11-09-Jogging Outside.mp3",
+   "author": "USC School of Cinematic Arts / Sunset Editorial collection",
+   "license": "CC0-1.0",
+   "heard": {
+    "match": 4.1,
+    "surest": 0.86,
+    "real": 0.91
+   }
+  },
+  {
+   "file": "door-open.m4a",
+   "name": "wooden door opening with a door handle",
+   "main": ["door", "gate"],
+   "words": ["opening", "open", "opens", "handle", "pushes", "enter", "exit", "room", "swinging", "push", "through"],
+   "bed": false,
+   "seconds": 1.52,
+   "source": "https://archive.org/details/Red_Library_Doors",
+   "original": "R09-23-Door Open and Shut with Knob.mp3",
+   "author": "USC School of Cinematic Arts / Sunset Editorial collection",
+   "license": "CC0-1.0",
+   "heard": {
+    "match": 5.1,
+    "surest": 1.0,
+    "real": 0.6
+   }
+  },
+  {
+   "file": "door-close.m4a",
+   "name": "door closing",
+   "main": ["door"],
+   "words": ["closing", "close", "closes", "shut", "shuts", "leaves", "room", "behind"],
+   "bed": false,
+   "seconds": 0.8,
+   "source": "https://archive.org/details/Red_Library_Doors",
+   "original": "R09-34-Two Doors.mp3",
+   "author": "USC School of Cinematic Arts / Sunset Editorial collection",
+   "license": "CC0-1.0",
+   "heard": {
+    "match": 4.3,
+    "surest": 0.97,
+    "real": 0.97
+   }
+  },
+  {
+   "file": "door-creak.m4a",
+   "name": "old door creaking slowly",
+   "main": ["creak", "creaking", "squeak", "door", "hinge"],
+   "words": ["squeaky", "old"],
+   "bed": false,
+   "seconds": 4.0,
+   "source": "https://archive.org/details/Red_Library_Creaks",
+   "original": "R09-16-Long Door Squeak.mp3",
+   "author": "USC School of Cinematic Arts / Sunset Editorial collection",
+   "license": "CC0-1.0",
+   "heard": {
+    "match": 5.0,
+    "surest": 0.99,
+    "real": 0.85
+   }
+  },
+  {
+   "file": "door-heavy.m4a",
+   "name": "heavy metal door slamming shut",
+   "main": ["door", "gate", "locker"],
+   "words": ["heavy", "metal", "slam", "gym", "garage", "slams"],
+   "bed": false,
+   "seconds": 1.46,
+   "source": "https://archive.org/details/Red_Library_Doors",
+   "original": "R09-01-Metal Door Slam.mp3",
+   "author": "USC School of Cinematic Arts / Sunset Editorial collection",
+   "license": "CC0-1.0",
+   "heard": {
+    "match": 4.5,
+    "surest": 0.79,
+    "real": 0.88
+   }
+  },
+  {
+   "file": "knock.m4a",
+   "name": "knocking on a wooden door",
+   "main": ["knock", "knocking"],
+   "words": ["knocks", "door"],
+   "bed": false,
+   "seconds": 1.14,
+   "source": "https://archive.org/details/Red_Library_Doors",
+   "original": "R29-48-Knocks on Normal Door.mp3",
+   "author": "USC School of Cinematic Arts / Sunset Editorial collection",
+   "license": "CC0-1.0",
+   "heard": {
+    "match": 4.9,
+    "surest": 0.99,
+    "real": 0.92
+   }
+  },
+  {
+   "file": "doorbell.m4a",
+   "name": "doorbell ringing",
+   "main": ["doorbell", "bell"],
+   "words": ["ring", "rings", "visitor", "chime"],
+   "bed": false,
+   "seconds": 1.68,
+   "source": "https://archive.org/details/Red_Library_Bells_Horns_Whistles",
+   "original": "R09-11-Door Bell.mp3",
+   "author": "USC School of Cinematic Arts / Sunset Editorial collection",
+   "license": "CC0-1.0",
+   "heard": {
+    "match": 4.4,
+    "surest": 1.0,
+    "real": 0.74
+   }
+  },
+  {
+   "file": "shop-bell.m4a",
+   "name": "small shop door bell jingling",
+   "main": ["bell", "jingle"],
+   "words": ["shop", "door", "cafe", "store", "entering"],
+   "bed": false,
+   "seconds": 0.38,
+   "source": "https://archive.org/details/Red_Library_Bells_Horns_Whistles",
+   "original": "R04-36-Small Bell.mp3",
+   "author": "USC School of Cinematic Arts / Sunset Editorial collection",
+   "license": "CC0-1.0",
+   "heard": {
+    "match": 4.0,
+    "surest": 0.98,
+    "real": 0.97
+   }
+  },
+  {
+   "file": "keys.m4a",
+   "name": "bunch of keys jingling",
+   "main": ["keys", "key"],
+   "words": ["jingle", "jingling", "keyring", "car"],
+   "bed": false,
+   "seconds": 1.34,
+   "source": "https://archive.org/details/Red_Library_Doors",
+   "original": "R09-42-Unlocking a Door with Key Jingle.mp3",
+   "author": "USC School of Cinematic Arts / Sunset Editorial collection",
+   "license": "CC0-1.0",
+   "heard": {
+    "match": 3.6,
+    "surest": 0.69,
+    "real": 0.92
+   }
+  },
+  {
+   "file": "unlock.m4a",
+   "name": "key turning in a door lock",
+   "main": ["unlock", "lock", "key", "locking"],
+   "words": ["door", "turning"],
+   "bed": false,
+   "seconds": 3.0,
+   "source": "https://archive.org/details/Red_Library_Doors",
+   "original": "R09-42-Unlocking a Door with Key Jingle.mp3",
+   "author": "USC School of Cinematic Arts / Sunset Editorial collection",
+   "license": "CC0-1.0",
+   "heard": {
+    "match": 4.0,
+    "surest": 1.0,
+    "real": 0.92
+   }
+  },
+  {
+   "file": "switch.m4a",
+   "name": "light switch being flipped with a click",
+   "main": ["switch", "switched", "click", "clicks", "lamp", "light"],
+   "words": ["off", "on", "button", "turning", "room"],
+   "bed": false,
+   "seconds": 0.74,
+   "source": "https://archive.org/details/SSE_Library_MECHANICAL",
+   "original": "SWITCH/MECHSwtch_Footsteps; turning off several light switches_CS_USC.mp3",
+   "author": "USC School of Cinematic Arts / Sunset Editorial collection",
+   "license": "CC0-1.0",
+   "heard": {
+    "match": 2.3,
+    "surest": 0.28,
+    "real": 0.92
+   }
+  },
+  {
+   "file": "clock.m4a",
+   "name": "clock ticking",
+   "main": ["clock", "tick", "ticking"],
+   "words": ["time", "second", "hand", "waiting", "minutes", "hours"],
+   "bed": true,
+   "seconds": 10.0,
+   "source": "https://commons.wikimedia.org/wiki/File:Alarm_clock_ticking.ogg",
+   "original": "Alarm clock ticking",
+   "author": "ezwa",
+   "license": "Public domain",
+   "heard": {
+    "match": 3.9,
+    "surest": 0.99,
+    "real": 0.76
+   }
+  },
+  {
+   "file": "alarm.m4a",
+   "name": "alarm clock ringing",
+   "main": ["alarm"],
+   "words": ["clock", "ringing", "ring", "buzzing", "wake", "waking", "snooze", "morning", "phone"],
+   "bed": false,
+   "seconds": 4.0,
+   "source": "https://archive.org/details/SSE_Library_ALARMS",
+   "original": "CLOCK/ALRMClok_Mechanical alarm clock ringing; two different_CS_USC.mp3",
+   "author": "USC School of Cinematic Arts / Sunset Editorial collection",
+   "license": "CC0-1.0",
+   "heard": {
+    "match": 5.2,
+    "surest": 0.99,
+    "real": 0.86
+   }
+  },
+  {
+   "file": "phone-ring.m4a",
+   "name": "old telephone ringing",
+   "main": ["ring", "ringing"],
+   "words": ["phone", "telephone", "call", "calling"],
+   "bed": false,
+   "seconds": 4.0,
+   "source": "https://archive.org/details/Red_Library_Communications",
+   "original": "R19-53-Old Telephone Ringing.mp3",
+   "author": "USC School of Cinematic Arts / Sunset Editorial collection",
+   "license": "CC0-1.0",
+   "heard": {
+    "match": 6.1,
+    "surest": 1,
+    "real": 0.79
+   }
+  },
+  {
+   "file": "typing.m4a",
+   "name": "typing on a computer keyboard",
+   "main": ["typing", "keyboard"],
+   "words": ["laptop", "computer", "keys", "type", "office", "clicking"],
+   "bed": false,
+   "seconds": 5.92,
+   "source": "https://commons.wikimedia.org/wiki/File:Typing_medium_speed.ogg",
+   "original": "Typing medium speed",
+   "author": "teto_yasha",
+   "license": "Public domain",
+   "heard": {
+    "match": 5.6,
+    "surest": 1.0,
+    "real": 0.97
+   }
+  },
+  {
+   "file": "typewriter.m4a",
+   "name": "typing on an old typewriter",
+   "main": ["typewriter"],
+   "words": ["typing", "letters"],
+   "bed": false,
+   "seconds": 4.88,
+   "source": "https://archive.org/details/Red_Library_Communications",
+   "original": "R20-02-Manual Typewriter.mp3",
+   "author": "USC School of Cinematic Arts / Sunset Editorial collection",
+   "license": "CC0-1.0",
+   "heard": {
+    "match": 5.4,
+    "surest": 1.0,
+    "real": 0.98
+   }
+  },
+  {
+   "file": "page.m4a",
+   "name": "page of a book being turned",
+   "main": ["page", "book"],
+   "words": ["turning", "turns", "pages", "reading", "paper", "flip", "diary", "notebook"],
+   "bed": false,
+   "seconds": 1.18,
+   "source": "https://commons.wikimedia.org/wiki/File:Old_book.ogg",
+   "original": "Old book",
+   "author": "cori",
+   "license": "Public domain",
+   "heard": {
+    "match": 3.9,
+    "surest": 0.95,
+    "real": 0.95
+   }
+  },
+  {
+   "file": "paper.m4a",
+   "name": "paper being crumpled",
+   "main": ["paper"],
+   "words": ["crumple", "crumpling", "crumpled", "letter", "wrapping"],
+   "bed": false,
+   "seconds": 3.0,
+   "source": "https://archive.org/details/Red_Library_Foley_Props_2",
+   "original": "R17-48-Paper Crumpling.mp3",
+   "author": "USC School of Cinematic Arts / Sunset Editorial collection",
+   "license": "CC0-1.0",
+   "heard": {
+    "match": 3.7,
+    "surest": 0.91,
+    "real": 0.81
+   }
+  },
+  {
+   "file": "writing.m4a",
+   "name": "writing with a pencil on paper",
+   "main": ["writing", "pen", "pencil", "scribbling", "drawing"],
+   "words": ["write", "paper", "notebook", "signature"],
+   "bed": false,
+   "seconds": 4.64,
+   "source": "https://commons.wikimedia.org/wiki/File:Writing_with_inkpen.ogg",
+   "original": "Writing with inkpen",
+   "author": "stephan",
+   "license": "Public domain",
+   "heard": {
+    "match": 6.3,
+    "surest": 1,
+    "real": 0.98
+   }
+  },
+  {
+   "file": "kettle.m4a",
+   "name": "water boiling in an electric kettle",
+   "main": ["kettle", "boiling"],
+   "words": ["water", "boil", "steam", "tea"],
+   "bed": true,
+   "seconds": 9.0,
+   "source": "https://commons.wikimedia.org/wiki/File:Boiling_lentils.ogg",
+   "original": "Boiling lentils",
+   "author": "hugh",
+   "license": "Public domain",
+   "heard": {
+    "match": 3.9,
+    "surest": 0.95,
+    "real": 0.89
+   }
+  },
+  {
+   "file": "pour.m4a",
+   "name": "water being poured into a cup",
+   "main": ["pouring", "pour"],
+   "words": ["poured", "water", "tea", "cup", "mug", "glass", "drink", "milk", "wine"],
+   "bed": false,
+   "seconds": 3.98,
+   "source": "https://commons.wikimedia.org/wiki/File:Pouring_iced_tea.ogg",
+   "original": "Pouring iced tea",
+   "author": "chocoholic",
+   "license": "Public domain",
+   "heard": {
+    "match": 5.2,
+    "surest": 0.99,
+    "real": 0.98
+   }
+  },
+  {
+   "file": "espresso.m4a",
+   "name": "espresso machine hissing steam",
+   "main": ["espresso", "machine", "steam"],
+   "words": ["coffee", "barista", "hiss", "cafe", "latte", "milk", "hissing", "steaming"],
+   "bed": false,
+   "seconds": 6.5,
+   "source": "https://commons.wikimedia.org/wiki/File:Espresso_machine.ogg",
+   "original": "Espresso machine",
+   "author": "hugh",
+   "license": "Public domain",
+   "heard": {
+    "match": 4.3,
+    "surest": 0.95,
+    "real": 0.96
+   }
+  },
+  {
+   "file": "coffee-drip.m4a",
+   "name": "drip coffee maker bubbling and dripping",
+   "main": ["coffee"],
+   "words": ["maker", "drip", "brewing", "morning", "machine"],
+   "bed": false,
+   "seconds": 6.06,
+   "source": "https://commons.wikimedia.org/wiki/File:Drip_coffee_maker_dripping.ogg",
+   "original": "Drip coffee maker dripping",
+   "author": "hugh",
+   "license": "Public domain",
+   "heard": {
+    "match": 4.5,
+    "surest": 0.96,
+    "real": 0.95
+   }
+  },
+  {
+   "file": "chop.m4a",
+   "name": "chopping vegetables with a knife on a board",
+   "main": ["chopping", "chop", "cutting"],
+   "words": ["knife", "vegetables", "cooking", "kitchen"],
+   "bed": false,
+   "seconds": 3.72,
+   "source": "https://commons.wikimedia.org/wiki/File:Cutting_beet_greens.ogg",
+   "original": "Cutting beet greens",
+   "author": "hugh",
+   "license": "Public domain",
+   "heard": {
+    "match": 3.6,
+    "surest": 0.96,
+    "real": 1.0
+   }
+  },
+  {
+   "file": "frying.m4a",
+   "name": "food sizzling in a frying pan",
+   "main": ["frying", "sizzle", "sizzling"],
+   "words": ["pan", "cooking", "oil", "kitchen", "egg"],
+   "bed": true,
+   "seconds": 10.0,
+   "source": "https://commons.wikimedia.org/wiki/File:Sauteing_leeks.ogg",
+   "original": "Sauteing leeks",
+   "author": "hugh",
+   "license": "Public domain",
+   "heard": {
+    "match": 6.2,
+    "surest": 1,
+    "real": 0.93
+   }
+  },
+  {
+   "file": "fridge.m4a",
+   "name": "refrigerator humming",
+   "main": ["fridge", "refrigerator"],
+   "words": ["freezer", "hum", "kitchen", "night"],
+   "bed": true,
+   "seconds": 10.0,
+   "source": "https://commons.wikimedia.org/wiki/File:Inside_of_refrigerator.ogg",
+   "original": "Inside of refrigerator",
+   "author": "stephan",
+   "license": "Public domain",
+   "heard": {
+    "match": 4.6,
+    "surest": 0.97,
+    "real": 0.97
+   }
+  },
+  {
+   "file": "shower.m4a",
+   "name": "shower running",
+   "main": ["shower"],
+   "words": ["water", "bathroom", "washing", "hair"],
+   "bed": true,
+   "seconds": 12.0,
+   "source": "https://commons.wikimedia.org/wiki/File:Shower.ogg",
+   "original": "Shower",
+   "author": "natalie",
+   "license": "Public domain",
+   "heard": {
+    "match": 5.3,
+    "surest": 0.98,
+    "real": 0.96
+   }
+  },
+  {
+   "file": "tap.m4a",
+   "name": "water running from a tap into a sink",
+   "main": ["tap", "faucet", "sink"],
+   "words": ["water", "washing", "hands", "dishes"],
+   "bed": true,
+   "seconds": 6.28,
+   "source": "https://archive.org/details/Red_Library_Water_2",
+   "original": "R23-41-Water from Sink.mp3",
+   "author": "USC School of Cinematic Arts / Sunset Editorial collection",
+   "license": "CC0-1.0",
+   "heard": {
+    "match": 4.8,
+    "surest": 0.88,
+    "real": 0.92
+   }
+  },
+  {
+   "file": "swim.m4a",
+   "name": "person swimming in a pool",
+   "main": ["swimming", "swim", "diving", "pool"],
+   "words": ["splash", "water"],
+   "bed": false,
+   "seconds": 5.58,
+   "source": "https://archive.org/details/Red_Library_Water_2",
+   "original": "R23-24-Person Swimming.mp3",
+   "author": "USC School of Cinematic Arts / Sunset Editorial collection",
+   "license": "CC0-1.0",
+   "heard": {
+    "match": 4.2,
+    "surest": 1.0,
+    "real": 0.67
+   }
+  },
+  {
+   "file": "washing-machine.m4a",
+   "name": "washing machine running",
+   "main": ["washing", "laundry"],
+   "words": ["machine", "spin", "clothes"],
+   "bed": true,
+   "seconds": 11.09,
+   "source": "https://commons.wikimedia.org/wiki/File:Washing_machine_last_spin.ogg",
+   "original": "Washing machine last spin",
+   "author": "ezwa",
+   "license": "Public domain",
+   "heard": {
+    "match": 4.7,
+    "surest": 0.72,
+    "real": 0.95
+   }
+  },
+  {
+   "file": "dog-bark.m4a",
+   "name": "dog barking",
+   "main": ["dog", "bark", "barking"],
+   "words": ["puppy"],
+   "bed": false,
+   "seconds": 1.08,
+   "source": "https://archive.org/details/Red_Library_Animals_Dogs",
+   "original": "R01-62-Single Dog Barks.mp3",
+   "author": "USC School of Cinematic Arts / Sunset Editorial collection",
+   "license": "CC0-1.0",
+   "heard": {
+    "match": 4.8,
+    "surest": 1.0,
+    "real": 0.96
+   }
+  },
+  {
+   "file": "cat-purr.m4a",
+   "name": "cat purring",
+   "main": ["purr", "purring", "cat"],
+   "words": ["kitten"],
+   "bed": true,
+   "seconds": 7.72,
+   "source": "https://commons.wikimedia.org/wiki/File:Purring_cat_bertie.ogg",
+   "original": "Purring cat bertie",
+   "author": "jim_mowatt",
+   "license": "Public domain",
+   "heard": {
+    "match": 5.3,
+    "surest": 1.0,
+    "real": 0.95
+   }
+  },
+  {
+   "file": "cat-meow.m4a",
+   "name": "cat meowing",
+   "main": ["meow", "cat"],
+   "words": ["meowing", "kitten"],
+   "bed": false,
+   "seconds": 1.28,
+   "source": "https://commons.wikimedia.org/wiki/File:Meow_of_a_Siamese_cat_-_freemaster2.wav",
+   "original": "File:Meow of a Siamese cat - freemaster2.wav",
+   "author": "freemaster2",
+   "license": "CC0-1.0",
+   "heard": {
+    "match": 5.3,
+    "surest": 1,
+    "real": 0.89
+   }
+  },
+  {
+   "file": "gym-weights.m4a",
+   "name": "heavy metal weights clanking down on a rack in a gym",
+   "main": ["weights", "weight", "barbell", "dumbbell", "plates"],
+   "words": ["gym", "rack", "clank", "clanking", "metal", "lifting", "set", "dropped", "floor"],
+   "bed": false,
+   "seconds": 3.0,
+   "source": "https://archive.org/details/SSE_Library_METAL",
+   "original": "IMPACT/METLImpt_Misc metal hitting metal; good tone; bad_CS_USC.mp3",
+   "author": "USC School of Cinematic Arts / Sunset Editorial collection",
+   "license": "CC0-1.0",
+   "heard": {
+    "match": 4.0,
+    "surest": 0.78,
+    "real": 0.91
+   }
+  },
+  {
+   "file": "zip.m4a",
+   "name": "zipper being pulled",
+   "main": ["zip", "zipper"],
+   "words": ["bag", "jacket", "backpack", "closing", "opening"],
+   "bed": false,
+   "seconds": 1.34,
+   "source": "https://archive.org/details/Red_Library_Machines_2",
+   "original": "R23-47-Zipper being Zipped.mp3",
+   "author": "USC School of Cinematic Arts / Sunset Editorial collection",
+   "license": "CC0-1.0",
+   "heard": {
+    "match": 3.7,
+    "surest": 0.93,
+    "real": 0.98
+   }
+  },
+  {
+   "file": "child-laugh.m4a",
+   "name": "small child giggling and laughing",
+   "main": ["giggle", "laugh", "laughing"],
+   "words": ["child", "kid", "toddler", "baby", "giggling"],
+   "bed": false,
+   "seconds": 3.3,
+   "source": "https://archive.org/details/Red_Library_Voices_Children",
+   "original": "R16-05-Children Laughing.mp3",
+   "author": "USC School of Cinematic Arts / Sunset Editorial collection",
+   "license": "CC0-1.0",
+   "heard": {
+    "match": 6.9,
+    "surest": 0.99,
+    "real": 0.98
+   }
+  },
+  {
+   "file": "plate-break.m4a",
+   "name": "plate falling and breaking on the floor",
+   "main": ["plate", "dish", "vase"],
+   "words": ["pottery", "breaking", "breaks", "smash", "shatter", "falls"],
+   "bed": false,
+   "seconds": 1.98,
+   "source": "https://archive.org/details/SSE_Library_CERAMICS",
+   "original": "CRASH & DEBRIS/CERMCrsh_Pottery fall and breaks; several takes_CS_USC.mp3",
+   "author": "USC School of Cinematic Arts / Sunset Editorial collection",
+   "license": "CC0-1.0",
+   "heard": {
+    "match": 5.4,
+    "surest": 1.0,
+    "real": 0.99
+   }
+  },
+  {
+   "file": "helicopter.m4a",
+   "name": "helicopter flying by",
+   "main": ["helicopter"],
+   "words": [],
+   "bed": false,
+   "seconds": 5.46,
+   "source": "https://commons.wikimedia.org/wiki/File:Helicopter_over_a_lake.ogg",
+   "original": "Helicopter over a lake",
+   "author": "ezwa",
+   "license": "Public domain",
+   "heard": {
+    "match": 4.2,
+    "surest": 0.94,
+    "real": 0.97
+   }
+  },
+  {
+   "file": "basketball.m4a",
+   "name": "basketball bouncing on a court",
+   "main": ["basketball", "ball"],
+   "words": ["bouncing", "dribbling", "court", "bounce"],
+   "bed": false,
+   "seconds": 4.98,
+   "source": "https://archive.org/details/SSE_Library_SPORTS",
+   "original": "COURT/SPRTCourt_Basketball; dribbling and shooting hoops_CS_USC.mp3",
+   "author": "USC School of Cinematic Arts / Sunset Editorial collection",
+   "license": "CC0-1.0",
+   "heard": {
+    "match": 3.6,
+    "surest": 0.93,
+    "real": 0.97
+   }
+  },
+  {
+   "file": "drawer.m4a",
+   "name": "wooden drawer sliding shut",
+   "main": ["drawer"],
+   "words": ["desk", "cupboard", "closing"],
+   "bed": false,
+   "seconds": 1.24,
+   "source": "https://commons.wikimedia.org/wiki/File:Wooden_desk_drawer.ogg",
+   "original": "Wooden desk drawer",
+   "author": "hugh",
+   "license": "Public domain",
+   "heard": {
+    "match": 5.9,
+    "surest": 1.0,
+    "real": 0.92
+   }
+  },
+  {
+   "file": "camera.m4a",
+   "name": "camera shutter click",
+   "main": ["camera", "shutter"],
+   "words": ["photo", "picture", "click"],
+   "bed": false,
+   "seconds": 1.14,
+   "source": "https://commons.wikimedia.org/wiki/File:Pocket_camera_start_and_shut_down.ogg",
+   "original": "Pocket camera start and shut down",
+   "author": "stephan",
+   "license": "Public domain",
+   "heard": {
+    "match": 3.9,
+    "surest": 1,
+    "real": 0.93
+   }
+  },
+  {
+   "file": "coins.m4a",
+   "name": "coins dropped on a table",
+   "main": ["coins", "coin"],
+   "words": ["money", "change", "cash"],
+   "bed": false,
+   "seconds": 0.9,
+   "source": "https://commons.wikimedia.org/wiki/File:Coins_dropped_on_wooden_floor.ogg",
+   "original": "Coins dropped on wooden floor",
+   "author": "ezwa",
+   "license": "Public domain",
+   "heard": {
+    "match": 5.2,
+    "surest": 1.0,
+    "real": 0.92
+   }
+  },
+  {
+   "file": "church-bell.m4a",
+   "name": "church bells ringing in the distance",
+   "main": ["church", "bells"],
+   "words": ["bell", "wedding", "tower"],
+   "bed": false,
+   "seconds": 7.14,
+   "source": "https://commons.wikimedia.org/wiki/File:Churchbells.ogg",
+   "original": "Churchbells",
+   "author": "Natalie",
+   "license": "Public domain",
+   "heard": {
+    "match": 3.5,
+    "surest": 0.96,
+    "real": 0.91
+   }
+  },
+  {
+   "file": "school-bell.m4a",
+   "name": "school bell ringing",
+   "main": ["school"],
+   "words": ["bell", "ring", "class", "recess"],
+   "bed": false,
+   "seconds": 3.62,
+   "source": "https://commons.wikimedia.org/wiki/File:Old_school_bell_1.ogg",
+   "original": "Old school bell 1",
+   "author": "ezwa",
+   "license": "Public domain",
+   "heard": {
+    "match": 3.6,
+    "surest": 1,
+    "real": 0.95
+   }
+  },
+  {
+   "file": "glass-break.m4a",
+   "name": "glass breaking on the floor",
+   "main": ["glass", "shatter"],
+   "words": ["breaking", "break", "smash", "broken", "plate"],
+   "bed": false,
+   "seconds": 2.5,
+   "source": "https://archive.org/details/SSE_Library_GLASS",
+   "original": "CRASH & DEBRIS/GLASCrsh_Small glass breaks_CS_USC.mp3",
+   "author": "USC School of Cinematic Arts / Sunset Editorial collection",
+   "license": "CC0-1.0",
+   "heard": {
+    "match": 4.8,
+    "surest": 1.0,
+    "real": 0.95
+   }
+  },
+  {
+   "file": "broom.m4a",
+   "name": "sweeping the floor with a broom",
+   "main": ["broom", "sweeping"],
+   "words": ["sweep", "cleaning", "floor"],
+   "bed": false,
+   "seconds": 2.28,
+   "source": "https://archive.org/details/Red_Library_Foley_Props_2",
+   "original": "R18-41-Push Broom, Dirty Floor.mp3",
+   "author": "USC School of Cinematic Arts / Sunset Editorial collection",
+   "license": "CC0-1.0",
+   "heard": {
+    "match": 3.6,
+    "surest": 0.89,
+    "real": 0.98
+   }
+  },
+  {
+   "file": "fireworks.m4a",
+   "name": "fireworks exploding in the sky",
+   "main": ["fireworks", "firework"],
+   "words": ["celebration", "new", "year"],
+   "bed": false,
+   "seconds": 7.96,
+   "source": "https://archive.org/details/SSE_Library_FIREWORKS",
+   "original": "COMMERCIAL/FRWKComr_Large fireworks with exploding rockets_CS_USC.mp3",
+   "author": "USC School of Cinematic Arts / Sunset Editorial collection",
+   "license": "CC0-1.0",
+   "heard": {
+    "match": 3.6,
+    "surest": 0.69,
+    "real": 0.61
+   }
+  },
+  {
+   "file": "siren.m4a",
+   "name": "police siren passing in the distance",
+   "main": ["siren", "ambulance", "police"],
+   "words": ["emergency"],
+   "bed": false,
+   "seconds": 5.12,
+   "source": "https://commons.wikimedia.org/wiki/File:American_police_siren_i.ogg",
+   "original": "American police siren i",
+   "author": "lezer",
+   "license": "Public domain",
+   "heard": {
+    "match": 6.0,
+    "surest": 1.0,
+    "real": 0.81
+   }
+  },
+  {
+   "file": "object-down.m4a",
+   "name": "something being put down on a wooden table",
+   "main": ["cup", "mug", "glass", "set", "put", "puts", "placed", "placing", "laid", "down"],
+   "words": ["phone", "counter", "desk", "table", "object", "keys", "nightstand", "kitchen", "something", "saucer"],
+   "bed": false,
+   "seconds": 0.74,
+   "source": "https://archive.org/details/Red_Library_Foley_Props_2",
+   "original": "R19-11-Set Cup Down on Table.mp3",
+   "author": "USC School of Cinematic Arts / Sunset Editorial collection",
+   "license": "CC0-1.0",
+   "heard": {
+    "match": 3.3,
+    "surest": 0.63,
+    "real": 0.9
+   }
+  },
+  {
+   "file": "alarm-buzz.m4a",
+   "name": "electric alarm clock buzzing",
+   "main": ["alarm", "buzzer"],
+   "words": ["clock", "buzzing", "buzz", "wake", "waking", "snooze", "morning"],
+   "bed": false,
+   "seconds": 1.74,
+   "source": "https://archive.org/details/SSE_Library_ALARMS",
+   "original": "CLOCK/ALRMClok_Electric buzzer alarm clock_CS_USC.mp3",
+   "author": "USC School of Cinematic Arts / Sunset Editorial collection",
+   "license": "CC0-1.0",
+   "heard": {
+    "match": 4.7,
+    "surest": 1,
+    "real": 0.86
+   }
+  }
+ ]
+}

@@ -1,0 +1,209 @@
+{
+ "note": "The soft sounds of the stage and its music, all free to use (CC0 or made in code). peakAt is the loudest moment of a sound, in seconds: that moment lands on the movement. level is that peak in dB, with the voice at -16 LUFS. Moods that are not here take their music from kit/music.",
+ "sounds": [
+  {
+   "name": "pop-a",
+   "file": "pop-a.wav",
+   "what": "a tile lands softly, lowest of three pitches",
+   "peakAt": 0.00525,
+   "level": -17,
+   "licence": "CC0 1.0 + own code",
+   "credit": "Freesound 527522 by Narjara, CC0, https://freesound.org/people/Narjara/sounds/527522/; soft body under it: earshot pro_pop_in/round, sound made in code (earshot gives every render to whoever renders it, free for commercial use)"
+  },
+  {
+   "name": "pop-b",
+   "file": "pop-b.wav",
+   "what": "the same tile, a little higher",
+   "peakAt": 0.00469,
+   "level": -17,
+   "licence": "CC0 1.0 + own code",
+   "credit": "Freesound 527522 by Narjara, CC0, https://freesound.org/people/Narjara/sounds/527522/; soft body under it: earshot pro_pop_in/round, sound made in code (earshot gives every render to whoever renders it, free for commercial use)"
+  },
+  {
+   "name": "pop-c",
+   "file": "pop-c.wav",
+   "what": "the same tile, highest",
+   "peakAt": 0.00396,
+   "level": -17,
+   "licence": "CC0 1.0 + own code",
+   "credit": "Freesound 527522 by Narjara, CC0, https://freesound.org/people/Narjara/sounds/527522/; soft body under it: earshot pro_pop_in/round, sound made in code (earshot gives every render to whoever renders it, free for commercial use)"
+  },
+  {
+   "name": "tick-a",
+   "file": "tick-a.wav",
+   "what": "small tag arrives, lowest of three",
+   "peakAt": 0.00813,
+   "level": -22,
+   "licence": "CC0 1.0 + own code",
+   "credit": "Freesound 384187 by malle99, CC0, https://freesound.org/people/malle99/sounds/384187/; finger contact: earshot fit/land.light/finger_phone, code fitted from Freesound 704862 by jentlemen, CC0, https://freesound.org/people/jentlemen/sounds/704862/"
+  },
+  {
+   "name": "tick-b",
+   "file": "tick-b.wav",
+   "what": "small tag, a little higher",
+   "peakAt": 0.00723,
+   "level": -22,
+   "licence": "CC0 1.0 + own code",
+   "credit": "Freesound 384187 by malle99, CC0, https://freesound.org/people/malle99/sounds/384187/; finger contact: earshot fit/land.light/finger_phone, code fitted from Freesound 704862 by jentlemen, CC0, https://freesound.org/people/jentlemen/sounds/704862/"
+  },
+  {
+   "name": "tick-c",
+   "file": "tick-c.wav",
+   "what": "small tag, highest",
+   "peakAt": 0.00646,
+   "level": -22,
+   "licence": "CC0 1.0 + own code",
+   "credit": "Freesound 384187 by malle99, CC0, https://freesound.org/people/malle99/sounds/384187/; finger contact: earshot fit/land.light/finger_phone, code fitted from Freesound 704862 by jentlemen, CC0, https://freesound.org/people/jentlemen/sounds/704862/"
+  },
+  {
+   "name": "swish-in",
+   "file": "swish-in.wav",
+   "what": "air of something flying in, brighter",
+   "peakAt": 0.07683,
+   "level": -21,
+   "licence": "CC0 1.0",
+   "credit": "Freesound 393811 by deleted_user_6479820, CC0, https://freesound.org/people/deleted_user_6479820/sounds/393811/"
+  },
+  {
+   "name": "swish-out",
+   "file": "swish-out.wav",
+   "what": "air of something flying out, darker",
+   "peakAt": 0.06581,
+   "level": -21,
+   "licence": "CC0 1.0",
+   "credit": "Freesound 683101 by florianreichelt, CC0, https://freesound.org/people/florianreichelt/sounds/683101/"
+  },
+  {
+   "name": "swish-long",
+   "file": "swish-long.wav",
+   "what": "long soft air for a camera move",
+   "peakAt": 0.25092,
+   "level": -21,
+   "licence": "CC0 1.0",
+   "credit": "Freesound 169867 by Halgrimm, CC0, https://freesound.org/people/Halgrimm/sounds/169867/"
+  },
+  {
+   "name": "thud",
+   "file": "thud.wav",
+   "what": "big card or stamp lands, warm and low",
+   "peakAt": 0.01485,
+   "level": -13,
+   "licence": "CC0 1.0 + own code",
+   "credit": "Kenney Impact Sounds (impactPunch_heavy_001, impactSoft_heavy_000), CC0, https://kenney.nl/assets/impact-sounds; contact: earshot fit/land.light/fingertip_book, code fitted from Freesound 760337 by IENBA, CC0, https://freesound.org/people/IENBA/sounds/760337/"
+  },
+  {
+   "name": "click",
+   "file": "click.wav",
+   "what": "mouse or button press, down and up",
+   "peakAt": 0.0029,
+   "level": -15,
+   "licence": "own code",
+   "credit": "earshot pro_click/soft, sound made in code (earshot gives every render to whoever renders it, free for commercial use)"
+  },
+  {
+   "name": "key-1",
+   "file": "key-1.wav",
+   "what": "one soft keyboard stroke",
+   "peakAt": 0.00342,
+   "level": -25,
+   "licence": "CC0 1.0",
+   "credit": "Freesound 447909 by Breviceps, CC0, https://freesound.org/people/Breviceps/sounds/447909/"
+  },
+  {
+   "name": "key-2",
+   "file": "key-2.wav",
+   "what": "one soft keyboard stroke",
+   "peakAt": 0.004,
+   "level": -25,
+   "licence": "CC0 1.0",
+   "credit": "Freesound 447909 by Breviceps, CC0, https://freesound.org/people/Breviceps/sounds/447909/"
+  },
+  {
+   "name": "key-3",
+   "file": "key-3.wav",
+   "what": "one soft keyboard stroke",
+   "peakAt": 0.01273,
+   "level": -25,
+   "licence": "CC0 1.0",
+   "credit": "Freesound 447909 by Breviceps, CC0, https://freesound.org/people/Breviceps/sounds/447909/"
+  },
+  {
+   "name": "key-4",
+   "file": "key-4.wav",
+   "what": "one soft keyboard stroke",
+   "peakAt": 0.00527,
+   "level": -25,
+   "licence": "CC0 1.0",
+   "credit": "Freesound 447909 by Breviceps, CC0, https://freesound.org/people/Breviceps/sounds/447909/"
+  },
+  {
+   "name": "drop",
+   "file": "drop.wav",
+   "what": "something falls into something",
+   "peakAt": 0.00775,
+   "level": -16,
+   "licence": "CC0 1.0 + own code",
+   "credit": "earshot fit/pop/mouth_plop, code fitted from Freesound 181907 by CapsLok, CC0, https://freesound.org/people/CapsLok/sounds/181907/"
+  },
+  {
+   "name": "shimmer",
+   "file": "shimmer.wav",
+   "what": "a result appears; play it very quietly",
+   "peakAt": 0.03094,
+   "level": -23,
+   "licence": "own code",
+   "credit": "earshot shimmer/m2, sound made in code (earshot gives every render to whoever renders it, free for commercial use)"
+  },
+  {
+   "name": "pull",
+   "file": "pull.wav",
+   "what": "things sucked together, ends in a small soft pop",
+   "peakAt": 0.3525,
+   "level": -19,
+   "licence": "CC0 1.0",
+   "credit": "Freesound 683096 by florianreichelt, CC0, https://freesound.org/people/florianreichelt/sounds/683096/; end: Freesound 527522 by Narjara, CC0, https://freesound.org/people/Narjara/sounds/527522/"
+  }
+ ],
+ "music": [
+  {
+   "name": "pickled-pink",
+   "file": "pickled-pink.m4a",
+   "title": "Pickled Pink",
+   "what": "bright ukulele and bells over a steady beat",
+   "credit_required": false,
+   "credit": "Music: \"Pickled Pink\" by Kevin MacLeod (CC0)",
+   "moods": [
+    "happy",
+    "funny",
+    "excited",
+    "hopeful",
+    "calm"
+   ],
+   "seconds": 115.0,
+   "bpm": 100.0,
+   "firstBeat": 0.024,
+   "licence": "CC0 1.0",
+   "source": "\"Pickled Pink\" by Kevin MacLeod, FreePD copy, https://archive.org/download/freepd/upbeat/Pickled%20Pink.mp3"
+  },
+  {
+   "name": "sweet-sun-96",
+   "file": "sweet-sun-96.m4a",
+   "title": "Sweet Sun",
+   "what": "funky keys with drums, more swing",
+   "credit_required": false,
+   "credit": "Music: \"Sweet Sun\" by Loyalty Freak Music (CC0)",
+   "moods": [
+    "happy",
+    "funny",
+    "excited",
+    "hopeful",
+    "calm"
+   ],
+   "seconds": 98.83,
+   "bpm": 96.0,
+   "firstBeat": 0.01,
+   "licence": "CC0 1.0",
+   "source": "\"Sweet Sun\" by Loyalty Freak Music, https://archive.org/details/LoyaltyFreakMusicPOSITIVEATTITUDE20170920175908839, sped up from 82.5 to 96 bpm at the same pitch"
+  }
+ ]
+}

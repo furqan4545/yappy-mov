@@ -1,0 +1,4 @@
+#!/bin/sh
+# Finds Node 22.18 or newer and starts Yappy.mov.
+here="$(cd "$(dirname "$(readlink "$0" || echo "$0")")" && pwd)"
+exec node --disable-warning=ExperimentalWarning "$here/../src/cli.ts" "$@"
