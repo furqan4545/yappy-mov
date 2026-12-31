@@ -1,10 +1,12 @@
 # Yappy.mov terms
 
-Last changed: 28 December 2026
+Last changed: 31 December 2026
 
 - **Your videos are yours.** So is everything you say and add. You let us use it only to make your video.
-- **Only add what you may use.** Don't record people who don't want it, and don't make videos that break the law, threaten somebody,
-  pretend to be somebody else, or show children in a sexual way. We can close an account that does.
+- **Only add what you may use.** Don't record people who don't want it.
+- **There is no room for hurtful things.** Nothing sexual, no hate, no bullying, no cruelty, no fakes of real people, nothing against the law, and never a child in anything sexual. All of it is on the page
+  "What isn't allowed". Everything is checked before a video is made, and what isn't allowed doesn't become one. After five times within a day no videos are made for 24 hours.
+- **You can report a video** in the app or at ali@yappy.mov. We look at every report within 24 hours.
 - **Clips, music and sounds** in a video are ones anybody may use for free, also for business.
 - **Claude makes mistakes.** Watch a video before you share it. What it says and shows is up to you.
 - **Buying videos from our studio.** There are two ways. **40 videos** are one payment, and they never expire. **The monthly plan** gives you 20 new videos

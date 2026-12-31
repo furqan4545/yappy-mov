@@ -8,6 +8,7 @@ import { askClaude, type ClaudeAnswer } from './claude.ts'
 import { shotRow, type Shot } from './broll.ts'
 import type { Want } from './real/types.ts'
 import { countScenes } from './script.ts'
+import { NEVER_SHOWN } from './guard-words.ts'
 
 export interface OwnFile {
   name: string
@@ -226,7 +227,9 @@ ${THINGS}
 ${REAL}
 
 Colours
-- Take them from the world of this story (rain on asphalt, a gym at night, a kitchen in the morning, the brand that is talked about), not from habit. Avoid cream with terracotta, black with neon, and purple-blue gradients unless the story is really about that.`
+- Take them from the world of this story (rain on asphalt, a gym at night, a kitchen in the morning, the brand that is talked about), not from habit. Avoid cream with terracotta, black with neon, and purple-blue gradients unless the story is really about that.
+
+${NEVER_SHOWN}`
 
 export function transcript(heard: Heard): string {
   const rows = heard.tone.rows

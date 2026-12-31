@@ -93,3 +93,6 @@ export const filmOf = (id: string): File => fileOf(id, "film.mp4");
 export const posterOf = (id: string): File => fileOf(id, "poster.jpg");
 
 export const titleOf = (i: Item): string => i.remote?.title ?? "Untitled";
+
+/** It isn't allowed, and trying again won't help: which rule it is about, or null. What was found in a finished video is another matter: the next one is another video. */
+export const notAllowed = (i: Item): string | null => (i.phase === "failed" && i.remote?.error?.canRetry === false ? i.remote.error.rule ?? null : null);

@@ -22,6 +22,8 @@ const icons = {
   signOut: ["rectangle.portrait.and.arrow.right", "logout"],
   unlink: ["minus.circle", "link_off"],
   lock: ["lock", "lock"],
+  rules: ["hand.raised", "front_hand"],
+  mail: ["envelope", "mail"],
   page: ["doc.text", "description"],
   folder: ["folder", "folder"],
   computer: ["laptopcomputer", "laptop_mac"],

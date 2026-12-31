@@ -34,6 +34,8 @@ for m in gsap jose qrcode-generator three; do rsync -a --exclude examples --excl
 
 # Its tools
 for b in node ffmpeg ffprobe whisper-cli; do cp "$here/.parts/bin/$b" "$c/Helpers/"; done
+# Points at nudity in photos and in finished films. Its model lies in studio/kit/guard.
+xcrun swiftc -O -swift-version 5 -target arm64-apple-macos13.0 -o "$c/Helpers/see-nudity" "$here/tools/see-nudity.swift" -framework CoreML -framework Vision -framework ImageIO
 # Takes the room out of a recording, for "Keep my original voice"
 xcrun swiftc -O -swift-version 5 -target arm64-apple-macos13.0 -o "$c/Helpers/clean-voice" "$here/tools/clean-voice.swift" -framework AVFoundation -framework AudioToolbox
 from="$here/.parts/hyperframes/node_modules/hyperframes"

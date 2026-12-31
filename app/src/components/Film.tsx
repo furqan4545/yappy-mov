@@ -3,16 +3,15 @@ import { useEvent, useEventListener } from "expo";
 import { useRouter } from "expo-router";
 import { VideoView, useVideoPlayer } from "expo-video";
 import { useEffect, useState } from "react";
-import { Alert, Linking, Pressable, StyleSheet, Text, View, useWindowDimensions } from "react-native";
+import { Pressable, StyleSheet, Text, View, useWindowDimensions } from "react-native";
 import { Gesture, GestureDetector } from "react-native-gesture-handler";
 import Animated, { FadeIn, FadeOut, useAnimatedStyle, useSharedValue } from "react-native-reanimated";
 import { useSafeAreaInsets } from "react-native-safe-area-context";
 import { scheduleOnRN } from "react-native-worklets";
 
+import { useDelete } from "@/hooks/useDelete";
 import { useFilmOut } from "@/hooks/useFilmOut";
-import { CONTACT, cloudAvailable } from "@/lib/cloud";
-import { copyItem, filmOf, patchItem, removeItem, titleOf, type Item } from "@/lib/library";
-import { forgetInStudio } from "@/lib/sync";
+import { copyItem, filmOf, patchItem, type Item } from "@/lib/library";
 import { HIT, radius, space, type as t } from "@/theme";
 import { Icon } from "./Icon";
 import { Button, Press, RoundButton } from "./Press";
@@ -70,19 +69,7 @@ export function Film({ item }: { item: Item }) {
     router.dismissTo("/");
     router.push({ pathname: "/make/[id]", params: { id: next.id } });
   };
-  const remove = () =>
-    Alert.alert("Delete this video?", `The recording and the video are removed from this phone and from ${item.route === "cloud" ? "our studio" : "your computer"}. This can’t be undone.`, [
-      { text: "Keep it", style: "cancel" },
-      {
-        text: "Delete",
-        style: "destructive",
-        onPress: () => {
-          router.dismissTo("/");
-          forgetInStudio(item);
-          removeItem(item.id);
-        },
-      },
-    ]);
+  const remove = useDelete();
 
   // The film gets all the room above the buttons, and nothing ever lies on top of it but the two round ones.
   const top = insets.top + space.s;
@@ -106,7 +93,7 @@ export function Film({ item }: { item: Item }) {
         )}
         <View style={styles.head} pointerEvents="box-none">
           <RoundButton icon="close" label="Close" on="film" onPress={() => (router.canGoBack() ? router.back() : router.replace("/"))} />
-          <RoundButton icon="trash" label="Delete this video" on="film" onPress={remove} />
+          <RoundButton icon="trash" label="Delete this video" on="film" onPress={() => remove(item)} />
         </View>
       </View>
       <View style={[styles.controls, { width: wide ? side : Math.max(filmWidth, Math.min(width - 2 * space.l, 320)) }]} onLayout={(e) => setControls(e.nativeEvent.layout.height)}>
@@ -142,9 +129,7 @@ export function Film({ item }: { item: Item }) {
             label="Report this video"
             onPress={() => {
               player.pause();
-              // Our studio takes a report by itself. Until it is open, it is an email.
-              if (cloudAvailable) return router.push({ pathname: "/report", params: { id: item.id } });
-              void Linking.openURL(`mailto:${CONTACT}?subject=${encodeURIComponent(`Report a video: ${titleOf(item)}`)}`).catch(() => Alert.alert("Write to us", CONTACT));
+              router.push({ pathname: "/report", params: { id: item.id } });
             }}
             style={styles.link}
           >

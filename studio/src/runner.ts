@@ -1,12 +1,14 @@
 // Takes one video at a time through every step, and keeps the phone up to date.
-import { copyFileSync, existsSync, readFileSync, renameSync, writeFileSync } from 'node:fs'
+import { copyFileSync, existsSync, readFileSync, renameSync, rmSync, writeFileSync } from 'node:fs'
 import { join } from 'node:path'
 import { spawn } from 'node:child_process'
 import type { Store } from './store.ts'
 import type { Step, Video } from './types.ts'
 import { modelName } from './brain.ts'
+import { isCloud } from './config.ts'
 import { ClaudeError, beginWork } from './pipeline/claude.ts'
 import { makeVideo } from './pipeline/index.ts'
+import { NotAllowed, noteRefused } from './pipeline/guard.ts'
 
 export interface RunnerOptions {
   /** How many videos at once. One on a personal computer: rendering uses all of it. */
@@ -121,6 +123,7 @@ export class Runner {
     } catch (err) {
       if (stop.signal.aborted || !this.store.get(id)) return
       const e = err as Error
+      if (e instanceof NotAllowed) return this.refuse(id, e, stop)
       this.note(id, `failed: ${e.message}`)
       const failed = this.store.update(id, { state: 'failed', secondsLeft: undefined, message: 'It didn’t work', error: { message: plain(e), canRetry: !NOTHING_SAID.test(e.message) } })
       this.opts.onFail?.(failed)
@@ -132,6 +135,26 @@ export class Runner {
       this.running.delete(id)
       this.next()
     }
+  }
+
+  /** It isn't allowed. The recording and the photos leave this computer right away, and what was made of them too. The phone has its own copy. */
+  private refuse(id: string, why: NotAllowed, stop: AbortController): void {
+    // What was said stays out of the log.
+    this.note(id, `not allowed: ${why.rule}${why.file ? `, ${why.file}` : ''}${why.after ? ', in the finished film' : ''}`)
+    stop.abort()
+    const v = this.store.get(id)!
+    if (why.after) rmSync(this.store.dir(id, 'work'), { recursive: true, force: true, maxRetries: 10, retryDelay: 100 })
+    else {
+      this.store.clearWork(id)
+      if (!isCloud()) noteRefused(why.rule)
+    }
+    rmSync(this.store.dir(id, 'stills'), { recursive: true, force: true, maxRetries: 10, retryDelay: 100 })
+    const failed = this.store.update(id, {
+      state: 'failed', secondsLeft: undefined, message: 'Not allowed', scenes: undefined, words: undefined, title: undefined,
+      ...(why.after ? {} : { files: v.files.map(f => ({ ...f, received: false })) }),
+      error: { message: why.message, canRetry: why.after, rule: why.rule, ...(why.file ? { file: theirs(v, why.file) } : {}) },
+    })
+    this.opts.onFail?.(failed)
   }
 
   /**
@@ -176,6 +199,9 @@ function withSteps(all: Video['madeBy'] = [], model: string, steps: number): Vid
   const before = all.find(m => m.model === model)?.steps ?? 0
   return [...all.filter(m => m.model !== model), { name: modelName(model), model, steps: before + steps }].sort((a, b) => b.steps - a.steps)
 }
+
+/** The name the phone knows it by. For the edit every photo becomes a .jpg and every clip an .mp4. */
+const theirs = (v: Video, file: string): string => v.files.find(f => f.name.replace(/\.\w+$/, '') === file.replace(/\.\w+$/, ''))?.name ?? file
 
 /** Errors in words a person can use. The details go to the log. */
 export function plain(err: Error): string {

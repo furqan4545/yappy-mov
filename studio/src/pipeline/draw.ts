@@ -10,6 +10,7 @@ import { sceneShell, styleGuideFile, type TimedScene } from './project.ts'
 import { pageRows, readReals, realRow } from './real/see.ts'
 import type { Real } from './real/types.ts'
 import { problems, sceneProblems, type SceneBook } from './tools.ts'
+import { NEVER_SHOWN } from './guard-words.ts'
 
 const MOOD_HINT: Record<Mood, string> = {
   sad: 'Slow, few movements, a lot of still space. Let pictures hold. Colour drains or waits.',
@@ -127,6 +128,7 @@ export async function drawScenes(input: DrawInput): Promise<ClaudeAnswer> {
   const started = Date.now()
   const system = [
     'You are an animator. You draw and animate short vertical videos in HTML, SVG and GSAP, set to a real person’s voice. You have a few tools and nothing else: no terminal, no files outside the scenes, no internet. Never ask questions; decide and finish the work. Somebody is waiting for the film: think briefly, then draw.',
+    NEVER_SHOWN,
     readFileSync(join(KIT_DIR, 'CONTRACT.md'), 'utf8'),
     readFileSync(styleGuideFile(plan.style), 'utf8'),
     // How the real things work, word for word: there is nothing to try out.

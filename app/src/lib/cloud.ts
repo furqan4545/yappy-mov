@@ -275,9 +275,6 @@ export async function managePlan(): Promise<string | null> {
   return page ?? (Platform.OS === "ios" ? "https://apps.apple.com/account/subscriptions" : "https://play.google.com/store/account/subscriptions");
 }
 
-/** No account needed: people who use their own computer can report a video too. */
-export const report = (r: { id: string; reason: string; style: string; route: string; title: string }) => api<{ ok: boolean }>("POST", "/v1/reports", r);
-
 export async function signOut(): Promise<void> {
   signedOut();
   // Otherwise the next sign-in quietly takes the same Google account.

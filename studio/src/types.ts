@@ -1,4 +1,5 @@
 // The shapes shared by the server, the pipeline and (as JSON) the phone app.
+import type { Rule } from './pipeline/guard-words.ts'
 
 export const STYLES = ['auto', 'real', 'explainer', 'cartoon', 'sketch', 'clips', '3d'] as const
 export type StyleChoice = (typeof STYLES)[number]
@@ -71,7 +72,8 @@ export interface Video {
   brollProblem?: 'missing' | 'blocked'
   /** Which models really made it, as they said themselves, and in how many steps. The one that did the most comes first. Own computer only. */
   madeBy?: { name: string; model: string; steps: number }[]
-  error?: { message: string; canRetry: boolean }
+  /** `rule`: it isn't allowed, and by which rule (pipeline/guard.ts). `file`: it is about this photo or clip of theirs. */
+  error?: { message: string; canRetry: boolean; rule?: Rule; file?: string }
   /** Cloud only: whose video this is. Never sent to the phone. */
   owner?: string
   charged?: boolean

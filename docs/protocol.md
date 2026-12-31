@@ -113,6 +113,10 @@ computer doesn't count for Fish Audio: then it is `off` again and asks anew.
 
 Errors are `{error: "<code>", message: "<plain words for the person>"}`.
 
+A video that isn't allowed (docs/safety.md) ends as `failed` with `error: {message, canRetry: false, rule, file?}`. `rule` is `sexual`, `minors`, `hate`, `bullying`, `violence`, `harm`, `danger` or `fake`, `file` the photo or video of the
+person's own that it is about. The recording and the files are gone from the computer then (`received: false`), so the phone sends them again for another try. With `canRetry: true` it was found in the finished film, and another try makes another
+film. After five of them within 24 hours a new video gets `403 paused` for 24 hours.
+
 ## Cloud only
 
 | Call | What it does |

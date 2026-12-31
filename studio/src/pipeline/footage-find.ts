@@ -4,6 +4,7 @@ import { createHash } from 'node:crypto'
 import { existsSync, readFileSync, writeFileSync } from 'node:fs'
 import { join } from 'node:path'
 import { KIT_DIR, cacheDir } from '../config.ts'
+import { maySearch } from './guard-words.ts'
 
 export interface Clip {
   id: string
@@ -188,8 +189,9 @@ export function freeLicence(name: string): 'free' | 'credit' | null {
   return null
 }
 
-/** What may leave the computer: at most three plain words. */
+/** What may leave the computer: at most three plain words, and nothing for adults. */
 export function safeSearch(q: string): string {
+  if (!maySearch(q)) return ''
   return (q.normalize('NFC').match(/\p{L}{2,20}/gu) ?? []).slice(0, 3).join(' ').toLowerCase()
 }
 

@@ -13,7 +13,8 @@ You need no account, and we keep nothing. Not your recording, not your words, no
   finished video stays there until you delete it in the app.
 - **Claude, made by Anthropic**, gets the words you said, notes about how you sounded (louder, slower, happier), and still
   pictures of the scenes to check them. The recording itself is never sent to Claude. If you add your own photos, or stills of your
-  own videos, Claude sees those too, to know where they fit. This happens under your own Claude account and its settings.
+  own videos, Claude sees those too, to know where they fit and whether they are allowed. This happens under your own Claude account and its settings.
+- **Your computer checks for nudity by itself,** in the photos and videos you add and in the finished video. Those pictures aren't sent anywhere for that. What isn't allowed is deleted from your computer right away.
 - **If you choose another model** in the settings of Yappy on your computer, it gets exactly the same instead of Claude: **ChatGPT, made by OpenAI**, under your own ChatGPT
   account, or **DeepSeek, a company in China**, with a key of your own. That key stays in your Mac's Keychain. Where this page says Claude, it then means that model.
 - **Between your phone and your computer** is a small server of ours, link.yappy.mov, which runs at Cloudflare. Away from your Wi-Fi, your
@@ -90,7 +91,8 @@ Deleting a video in the app also deletes it from the computer that made it. If t
 
 ## Reporting a video
 
-Report opens an email to us. We get what you write in it, and your email address. Not the video.
+When you press Report and choose a reason, our server at Cloudflare gets that reason, the title of the video, what kind of video it is, a random number for it and the version of the app, and sends it to us as an email.
+Not the video, not your recording, and no name: we don't know who you are. We keep reports for a year.
 
 ## The companies named here
 

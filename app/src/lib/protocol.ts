@@ -34,7 +34,8 @@ export interface RemoteVideo {
   brollUsed?: number;
   /** Why their folder couldn't be used, when it was allowed. */
   brollProblem?: "missing" | "blocked";
-  error?: { message: string; canRetry: boolean };
+  /** `rule`: it isn't allowed (docs/rules.md), and why. `file`: because of this photo or video of the person's own. */
+  error?: { message: string; canRetry: boolean; rule?: string; file?: string };
 }
 
 /** One thing the Mac needs before it can make a video. `text`: what is missing, or how far it is. */

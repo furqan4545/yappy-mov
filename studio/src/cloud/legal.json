@@ -43,7 +43,15 @@
    "parts": [
     "",
     "Claude, made by Anthropic",
-    ", gets the words you said, notes about how you sounded (louder, slower, happier), and still pictures of the scenes to check them. The recording itself is never sent to Claude. If you add your own photos, or stills of your own videos, Claude sees those too, to know where they fit. This happens under your own Claude account and its settings."
+    ", gets the words you said, notes about how you sounded (louder, slower, happier), and still pictures of the scenes to check them. The recording itself is never sent to Claude. If you add your own photos, or stills of your own videos, Claude sees those too, to know where they fit and whether they are allowed. This happens under your own Claude account and its settings."
+   ]
+  },
+  {
+   "kind": "item",
+   "parts": [
+    "",
+    "Your computer checks for nudity by itself,",
+    " in the photos and videos you add and in the finished video. Those pictures aren't sent anywhere for that. What isn't allowed is deleted from your computer right away."
    ]
   },
   {
@@ -323,7 +331,7 @@
   {
    "kind": "text",
    "parts": [
-    "Report opens an email to us. We get what you write in it, and your email address. Not the video."
+    "When you press Report and choose a reason, our server at Cloudflare gets that reason, the title of the video, what kind of video it is, a random number for it and the version of the app, and sends it to us as an email. Not the video, not your recording, and no name: we don't know who you are. We keep reports for a year."
    ]
   },
   {
@@ -403,7 +411,7 @@
   {
    "kind": "text",
    "parts": [
-    "Last changed: 28 December 2026"
+    "Last changed: 31 December 2026"
    ]
   },
   {
@@ -419,7 +427,23 @@
    "parts": [
     "",
     "Only add what you may use.",
-    " Don't record people who don't want it, and don't make videos that break the law, threaten somebody, pretend to be somebody else, or show children in a sexual way. We can close an account that does."
+    " Don't record people who don't want it."
+   ]
+  },
+  {
+   "kind": "item",
+   "parts": [
+    "",
+    "There is no room for hurtful things.",
+    " Nothing sexual, no hate, no bullying, no cruelty, no fakes of real people, nothing against the law, and never a child in anything sexual. All of it is on the page \"What isn't allowed\". Everything is checked before a video is made, and what isn't allowed doesn't become one. After five times within a day no videos are made for 24 hours."
+   ]
+  },
+  {
+   "kind": "item",
+   "parts": [
+    "",
+    "You can report a video",
+    " in the app or at ali@yappy.mov. We look at every report within 24 hours."
    ]
   },
   {
@@ -518,6 +542,170 @@
    "kind": "text",
    "parts": [
     "Questions: ali@yappy.mov. We are Epoxlab, LLC, 131 Continental Dr, Suite 305, Newark, DE 19713, USA."
+   ]
+  }
+ ],
+ "rules": [
+  {
+   "kind": "title",
+   "parts": [
+    "What isn’t allowed"
+   ]
+  },
+  {
+   "kind": "text",
+   "parts": [
+    "Last changed: 31 December 2026"
+   ]
+  },
+  {
+   "kind": "text",
+   "parts": [
+    "Yappy.mov is for your own stories. These things never become a video, whatever kind of video you pick:"
+   ]
+  },
+  {
+   "kind": "item",
+   "parts": [
+    "",
+    "Nothing sexual.",
+    " No nudity, no sexual acts, nobody undressed. This counts for what you say, for your photos and for what is drawn. Paintings and statues too."
+   ]
+  },
+  {
+   "kind": "item",
+   "parts": [
+    "",
+    "Never children",
+    " in anything sexual, romantic or cruel."
+   ]
+  },
+  {
+   "kind": "item",
+   "parts": [
+    "",
+    "No hate.",
+    " Nobody is attacked for where they come from, their skin, religion, disability, gender, age or whom they love. No praise for hate groups or terrorists."
+   ]
+  },
+  {
+   "kind": "item",
+   "parts": [
+    "",
+    "No bullying.",
+    " No videos that shame, threaten or take revenge on somebody, and no private things about other people."
+   ]
+  },
+  {
+   "kind": "item",
+   "parts": [
+    "",
+    "No cruelty.",
+    " No torture, no gore, no threats, no cheering for violence."
+   ]
+  },
+  {
+   "kind": "item",
+   "parts": [
+    "",
+    "Nothing that helps people get hurt.",
+    " No instructions for weapons, drugs, crimes or hurting yourself."
+   ]
+  },
+  {
+   "kind": "item",
+   "parts": [
+    "",
+    "No fakes.",
+    " Don’t make a real person look as if they did or said something they didn’t, and don’t pretend to be somebody else."
+   ]
+  },
+  {
+   "kind": "text",
+   "parts": [
+    "You can still talk about hard things. A sad story, an illness, being angry, swearing, history and the news are fine."
+   ]
+  },
+  {
+   "kind": "head",
+   "parts": [
+    "How it is checked"
+   ]
+  },
+  {
+   "kind": "item",
+   "parts": [
+    "",
+    "Before a video is made,",
+    " a list of words on your computer and the AI look at what you said, and at every photo and video you add. Your computer also looks for nudity by itself."
+   ]
+  },
+  {
+   "kind": "item",
+   "parts": [
+    "",
+    "While it is made,",
+    " the AI has the same rules for everything it draws and picks. Your computer never searches for things for adults and never opens such websites."
+   ]
+  },
+  {
+   "kind": "item",
+   "parts": [
+    "",
+    "When it is finished,",
+    " your computer looks through the whole video for nudity once more."
+   ]
+  },
+  {
+   "kind": "text",
+   "parts": [
+    "If something isn’t allowed, no video is made, and the app tells you why. Your recording and your photos are deleted from the computer right away. After five recordings within a day that weren’t allowed, no videos are made for 24 hours."
+   ]
+  },
+  {
+   "kind": "text",
+   "parts": [
+    "No filter is perfect. If one of your videos should not exist, please report it."
+   ]
+  },
+  {
+   "kind": "head",
+   "parts": [
+    "Who can see your videos"
+   ]
+  },
+  {
+   "kind": "text",
+   "parts": [
+    "Only you. There are no profiles, no feed, no search and no messages in the app. A video is on your phone and on your own computer until you share it yourself."
+   ]
+  },
+  {
+   "kind": "head",
+   "parts": [
+    "Report a video"
+   ]
+  },
+  {
+   "kind": "item",
+   "parts": [
+    "",
+    "In the app:",
+    " open the video and press Report."
+   ]
+  },
+  {
+   "kind": "item",
+   "parts": [
+    "",
+    "Somebody sent you a video",
+    " that was made with Yappy.mov and should not exist? Write to ali@yappy.mov."
+   ]
+  },
+  {
+   "kind": "text",
+   "parts": [
+    "A person looks at every report within 24 hours. If our filter should have stopped the video, we fix the filter."
    ]
   }
  ],

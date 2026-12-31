@@ -1,16 +1,18 @@
-// Telling us about a video that should not have been made. Works for videos from your own computer too, without an account.
+// Telling us about a video that should not have been made. Choosing a reason sends it, and the same page then says that it has arrived.
+import * as Haptics from "expo-haptics";
 import { Redirect, useLocalSearchParams, useRouter } from "expo-router";
 import { useState } from "react";
-import { Alert, Text } from "react-native";
+import { AccessibilityInfo, Text, View } from "react-native";
 
+import { Icon } from "@/components/Icon";
+import { Button } from "@/components/Press";
 import { Row, Section } from "@/components/Rows";
 import { Sheet } from "@/components/Sheet";
+import { useDelete } from "@/hooks/useDelete";
 import { useStore } from "@/hooks/useStore";
-import { report } from "@/lib/cloud";
-import { jobOf, library } from "@/lib/library";
+import { library } from "@/lib/library";
+import { REASONS, report } from "@/lib/report";
 import { space, type as t, useColors } from "@/theme";
-
-const REASONS = ["Hurtful or hateful", "Sexual", "Violent or dangerous", "Shows a real person falsely", "Something else"];
 
 export default function Report() {
   const c = useColors();
@@ -18,30 +20,52 @@ export default function Report() {
   const { id } = useLocalSearchParams<{ id: string }>();
   const item = useStore(library).find((i) => i.id === id);
   const [sending, setSending] = useState<string | null>(null);
+  const [sent, setSent] = useState(false);
+  const [problem, setProblem] = useState<string | null>(null);
+  const askToDelete = useDelete();
   if (!item) return <Redirect href="/" />;
 
   const send = async (reason: string) => {
     if (sending) return;
     setSending(reason);
+    setProblem(null);
     try {
-      await report({ id: jobOf(item), reason, style: item.style, route: item.route ?? "own", title: item.remote?.title ?? "" });
-      router.back();
-      Alert.alert("Thank you", "We look at every report. You can also delete the video.");
+      await report(item, reason);
+      void Haptics.notificationAsync(Haptics.NotificationFeedbackType.Success);
+      AccessibilityInfo.announceForAccessibility("Your report was sent.");
+      setSent(true);
     } catch (e) {
-      Alert.alert("It wasn’t sent", (e as Error).message);
+      setProblem((e as Error).message);
     } finally {
       setSending(null);
     }
   };
 
+  if (sent)
+    return (
+      <Sheet
+        title="Your report was sent"
+        footer={
+          <View style={{ gap: space.s }}>
+            <Button title="Done" onPress={() => router.back()} testID="report-done" />
+            <Button title="Delete this video" kind="danger" onPress={() => askToDelete(item)} />
+          </View>
+        }
+      >
+        <Icon name="check" size={40} color={c.blue} style={{ marginBottom: space.l }} />
+        <Text style={[t.body, { color: c.ink }]}>Thank you. A person looks at every report within 24 hours. If our filter should have stopped this video, we fix the filter.</Text>
+        <Text style={[t.body, { color: c.ink, marginTop: space.m }]}>Nobody else can see this video. It is only on this phone{item.route === "own" ? " and on your computer" : ""}.</Text>
+      </Sheet>
+    );
+
   return (
-    <Sheet title="What’s wrong with it?">
-      <Text style={[t.body, { color: c.ink, marginBottom: space.l }]}>We get your answer, the title and the kind of video. The video itself stays with you.</Text>
-      <Section top>
+    <Sheet title="What’s wrong with this video?">
+      <Section top note="We get the reason, the title and the kind of video. The video stays with you, and we don’t learn who you are.">
         {REASONS.map((r, k) => (
           <Row key={r} first={!k} title={r} detail={sending === r ? "Sending" : undefined} end="forward" onPress={() => void send(r)} />
         ))}
       </Section>
+      {problem ? <Text style={[t.small, { color: c.red, marginTop: space.m }]}>{problem}</Text> : null}
     </Sheet>
   );
 }

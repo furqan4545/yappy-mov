@@ -3,18 +3,18 @@
 import { Image } from "expo-image";
 import { useRouter } from "expo-router";
 import { useEffect, useState } from "react";
-import { AccessibilityInfo, Alert, ScrollView, StyleSheet, Text, View, useWindowDimensions } from "react-native";
+import { AccessibilityInfo, Alert, Linking, ScrollView, StyleSheet, Text, View, useWindowDimensions } from "react-native";
 import Animated, { FadeIn, ZoomIn, useReducedMotion, useSharedValue, withTiming } from "react-native-reanimated";
 import { useSafeAreaInsets } from "react-native-safe-area-context";
 
 import { useStore } from "@/hooks/useStore";
 import { readAgain } from "@/lib/first";
-import type { Item } from "@/lib/library";
+import { notAllowed, patchItem, type Item } from "@/lib/library";
 import { askToNotify, mayTell } from "@/lib/notify";
 import { shownPercent, timeLeft } from "@/lib/progress";
 import { STORY } from "@/lib/story";
 import { pictureSource } from "@/lib/studio";
-import { stopMaking, tryAgain } from "@/lib/sync";
+import { makeFirst, stopMaking, tryAgain } from "@/lib/sync";
 import { EASE_IN_OUT, EASE_OUT, HIT, MAX_WIDTH, moodColor, radius, space, type as t, useColors } from "@/theme";
 import { Lyrics } from "./Lyrics";
 import { Button, Press, RoundButton } from "./Press";
@@ -37,6 +37,9 @@ export function Making({ item }: { item: Item }) {
   const percent = shownPercent(item);
   const failed = item.phase === "failed";
   const stuck = !failed && !!item.problem;
+  /** It isn't allowed (docs/rules.md): which rule it is about, and the photo or video of theirs, if it was one. */
+  const rule = notAllowed(item);
+  const theirs = rule ? v?.error?.file : undefined;
   const color = moodColor[v?.mood ?? "none"];
 
   const fill = useSharedValue(percent / 100);
@@ -50,7 +53,7 @@ export function Making({ item }: { item: Item }) {
     mouth.set(withTiming(failed ? 0 : 0.8, { duration: reduced ? 0 : 240 }));
   }, [failed, reduced, mouth]);
 
-  const message = failed ? "It didn’t work" : stuck ? "Waiting" : item.phase === "sending" ? "Sending your voice" : (v?.message ?? "Starting");
+  const message = rule === "harm" ? "Please talk to somebody" : rule ? "Not allowed" : failed ? "It didn’t work" : stuck ? "Waiting" : item.phase === "sending" ? "Sending your voice" : (v?.message ?? "Starting");
   useEffect(() => {
     AccessibilityInfo.announceForAccessibility(failed || stuck ? `${message}. ${item.problem ?? ""}` : message);
   }, [message, failed, stuck, item.problem]);
@@ -72,6 +75,22 @@ export function Making({ item }: { item: Item }) {
     if (first) readAgain(item.id);
     router.dismissTo("/");
   };
+  /** Back to the page with the photos, which says once more which one it is. */
+  const change = () => {
+    const problem = item.problem;
+    stopMaking(item.id);
+    patchItem(item.id, { problem });
+    router.replace({ pathname: "/make/[id]", params: { id: item.id } });
+  };
+  /** Their first video has no such page. It is made again right away, without the one that can't be in it. */
+  const without = () => {
+    patchItem(item.id, (i) => ({ own: i.own.filter((o) => o.name !== theirs) }));
+    makeFirst(item.id);
+  };
+  const leave = () => {
+    patchItem(item.id, { seen: true });
+    router.dismissTo("/");
+  };
   const [asking, setAsking] = useState(false);
   const ask = async () => {
     setAsking(true);
@@ -80,8 +99,9 @@ export function Making({ item }: { item: Item }) {
   };
 
   /** Nothing was said in it, so making it again can't help: only a new recording does. */
-  const silent = failed && v?.error?.canRetry === false;
-  const words = v?.words ?? (silent ? (first ? "Read it once more?" : "Say it once more?") : failed ? "Your recording is safe" : first ? STORY : item.phase === "sending" ? "Your voice is on its way" : "Listening to every word");
+  const silent = failed && !rule && v?.error?.canRetry === false;
+  const no = rule === "harm" ? "You’re not alone with this" : theirs ? (/\.(mp4|mov|m4v|webm)$/i.test(theirs) ? "Choose another clip" : "Choose another photo") : rule ? "This can’t be a video" : null;
+  const words = no ?? v?.words ?? (silent ? (first ? "Read it once more?" : "Say it once more?") : failed ? "Your recording is safe" : first ? STORY : item.phase === "sending" ? "Your voice is on its way" : "Listening to every word");
   // The film of the story is prepared, so the Mac only fits it to the voice. As soon as the Mac knows better, it says so itself.
   const left = timeLeft(v?.secondsLeft) ?? (first && v?.secondsLeft === undefined && percent < 30 ? "It takes about a minute" : null);
   const where = item.phase === "sending" ? "It’s on its way to your Mac." : "Your Mac is making it.";
@@ -143,7 +163,14 @@ export function Making({ item }: { item: Item }) {
         </View>
       </View>
 
-      {failed ? (
+      {rule ? (
+        // Says what to do now. The recording stays on this phone, and nothing is on the Mac any more.
+        <View style={styles.actions}>
+          {rule === "harm" ? <Button title="Find help" kind="stage" onPress={() => void Linking.openURL("https://findahelpline.com").catch(() => {})} testID="find-help" /> : null}
+          {theirs ? <Button title={first ? "Make it without this one" : "Change my photos"} kind="stage" onPress={first ? without : change} testID="change-photos" /> : <Button title="Record something else" kind={rule === "harm" ? "stageQuiet" : "stage"} onPress={leave} testID="record-else" />}
+          {rule === "harm" ? null : <Button title="See what isn’t allowed" kind="stageQuiet" onPress={() => router.push({ pathname: "/legal", params: { page: "rules" } })} testID="rules" />}
+        </View>
+      ) : failed ? (
         <View style={styles.actions}>
           {silent ? <Button title={first ? "Read it again" : "Record it again"} kind="stage" onPress={once} /> : <Button title="Try again" kind="stage" onPress={() => tryAgain(item.id)} />}
           {first ? (

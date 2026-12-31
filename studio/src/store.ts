@@ -68,7 +68,7 @@ export class Store {
   /** Removes the recording and the edit, and keeps the finished video. */
   clearWork(id: string): void {
     if (!isVideoId(id) || !this.videos.has(id)) return
-    for (const sub of ['work', 'in']) rmSync(join(videosDir(), id, sub), { recursive: true, force: true })
+    for (const sub of ['work', 'in']) rmSync(join(videosDir(), id, sub), { recursive: true, force: true, maxRetries: 10, retryDelay: 100 })
   }
 
   remove(id: string): void {

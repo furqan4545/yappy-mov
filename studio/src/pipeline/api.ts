@@ -537,7 +537,7 @@ export async function askClaudeApi(task: ClaudeTask): Promise<ClaudeAnswer> {
         return { text: said.join('\n').trim(), data, costUsd: spent, turns, ms: Date.now() - started, model: a.model }
       }
       // The last model said no as well.
-      if (a.stop === 'refusal') throw new ClaudeError('limit', 'Claude would rather not make this one into a video.')
+      if (a.stop === 'refusal') throw new ClaudeError('refused', 'Claude would rather not make this one into a video.')
       messages.push({ role: 'assistant', content })
       if (a.stop === 'pause_turn') continue
       if (a.stop !== 'tool_use') throw new ClaudeError('failed', `Claude stopped before it finished (${a.stop || 'no reason given'}).`)

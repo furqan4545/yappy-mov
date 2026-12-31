@@ -1,15 +1,16 @@
 import Constants from "expo-constants";
 import { useRouter } from "expo-router";
 import { useEffect, useState } from "react";
-import { Alert, Text, Platform } from "react-native";
+import { Alert, Linking, Text, Platform } from "react-native";
 
 import { BrollRows } from "@/components/BrollRows";
+import { LEGAL } from "@/components/LegalLinks";
 import { Row, Section } from "@/components/Rows";
 import { Sheet } from "@/components/Sheet";
 import { VoiceRows } from "@/components/VoiceRows";
 import { useStore } from "@/hooks/useStore";
 import { useStudioVoice } from "@/hooks/useStudioVoice";
-import { cloudAvailable, deleteAccount, refreshCredits, session, signOut } from "@/lib/cloud";
+import { CONTACT, cloudAvailable, deleteAccount, refreshCredits, session, signOut } from "@/lib/cloud";
 import { computer } from "@/lib/connect";
 import { gate, known, silence } from "@/lib/gate";
 import { leaveComputer } from "@/lib/studio";
@@ -95,8 +96,10 @@ export default function SettingsScreen() {
         </Section>
       ) : null}
       <Section>
-        <Row first icon="lock" title="Privacy" end="forward" onPress={() => router.push({ pathname: "/legal", params: { page: "privacy" } })} />
-        <Row icon="page" title="Terms" end="forward" onPress={() => router.push({ pathname: "/legal", params: { page: "terms" } })} />
+        <Row first icon="rules" title={LEGAL.rules} end="forward" onPress={() => router.push({ pathname: "/legal", params: { page: "rules" } })} />
+        <Row icon="lock" title={LEGAL.privacy} end="forward" onPress={() => router.push({ pathname: "/legal", params: { page: "privacy" } })} />
+        <Row icon="page" title={LEGAL.terms} end="forward" onPress={() => router.push({ pathname: "/legal", params: { page: "terms" } })} />
+        <Row icon="mail" title="Write to us" detail={CONTACT} end="forward" onPress={() => void Linking.openURL(`mailto:${CONTACT}`).catch(() => Alert.alert("Write to us", CONTACT))} />
       </Section>
       <Text style={[t.small, { color: c.inkSoft, marginTop: space.xl }]}>Yappy.mov {Constants.expoConfig?.version}. Videos are made with AI: Claude, or the model you chose on your Mac. AI can get things wrong: watch a video before you share it.</Text>
     </Sheet>

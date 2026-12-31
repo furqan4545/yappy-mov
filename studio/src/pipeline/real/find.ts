@@ -13,6 +13,7 @@ import { look } from './eyes.ts'
 import { findThing, hideNews, lowerBars, pageFacts, pageMark, readPage, tidyPage, toSpots, typedText, wakePage, wall, whereIs } from './look.ts'
 import type { Gathered, PageStep, Real, RealState, Want } from './types.ts'
 import { officialPage } from './wiki.ts'
+import { maySearch } from '../guard-words.ts'
 
 const AT_ONCE = 6
 /** Seconds for one want. Every press after the first may take a little longer. */
@@ -62,6 +63,8 @@ export async function gatherReal(o: GatherReal): Promise<Gathered> {
       let answer: { real?: Real; why?: string }
       try {
         if (!/^[a-z0-9][a-z0-9-]{0,60}$/.test(want.id)) throw new NotThere('its id may only have a-z, 0-9 and "-"')
+        // A brand may be called what it wants. What is looked for, or typed on the screen, may not be anything for adults.
+        if (!maySearch([...(want.kind === 'logo' || want.kind === 'page' ? [] : [want.what]), ...want.steps.map(s => s.type ?? '')].join(' '))) throw new NotThere('this is not shown in videos')
         const tab = async () => {
           const t = await (await (chrome ??= openChrome(all))).tab()
           tabs.push(t)
@@ -253,7 +256,7 @@ async function page(want: Want, job: Job): Promise<Got> {
 /** Google's start page, the words half typed and typed, with the suggestions Google really gives. Its result pages are never opened. */
 async function google(want: Want, job: Job): Promise<Real> {
   const tab = await job.tab()
-  await tab.go('https://www.google.com/?hl=en&gl=us')
+  await tab.go('https://www.google.com/?hl=en&gl=us&safe=active')
   await tidy(tab, 2)
   await refuseWalls(tab)
   await tab.js(() => void document.head.append(Object.assign(document.createElement('style'), { textContent: '*{caret-color:transparent!important}' })))

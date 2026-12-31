@@ -59,8 +59,8 @@ export interface ClaudeAnswer {
 }
 
 export class ClaudeError extends Error {
-  /** model: the chosen model can't be used with this account. Every kind but failed carries a sentence for the person. */
-  kind: 'missing' | 'login' | 'limit' | 'model' | 'failed' | 'cancelled'
+  /** model: the chosen model can't be used with this account. refused: the company behind it has stopped it by its own rules. Every kind but failed carries a sentence for the person. */
+  kind: 'missing' | 'login' | 'limit' | 'model' | 'refused' | 'failed' | 'cancelled'
   constructor(kind: ClaudeError['kind'], message: string) {
     super(message)
     this.kind = kind
@@ -217,7 +217,7 @@ function claudeProblem(id: BrainId, why: string, code: string, refused: number):
   }
   if (/usage credits|extra usage/i.test(why)) return id === 'fable' ? new ClaudeError('model', `${name} needs paid usage credits now, and there are none on your Claude account. ${CHOOSE}`) : new ClaudeError('limit', 'Claude has hit its usage limit. Try again when it resets.')
   if (/model_not_found|issue with the selected model|not have access to (it|the model|this model)/i.test(`${code} ${why}`)) return new ClaudeError('model', `Your Claude account can’t use ${name}. ${CHOOSE}`)
-  if (/usage policy|safeguards?\b.*flagged|flagged this message/i.test(why)) return new ClaudeError('limit', 'Claude would rather not make this one into a video.')
+  if (/usage policy|safeguards?\b.*flagged|flagged this message/i.test(why)) return new ClaudeError('refused', 'Claude would rather not make this one into a video.')
   if (/log ?in|authenticat|OAuth|401|invalid api key/i.test(why)) return new ClaudeError('login', 'Claude is signed out on your computer. Open Yappy there and press Sign in.')
   if (/usage limit|rate limit|limit reached|hit your .*limit|429|quota|overloaded|529/i.test(why)) return new ClaudeError('limit', 'Claude has hit its usage limit. Try again when it resets.')
   return new ClaudeError('failed', `Claude stopped before it finished (${code}). ${said}`)

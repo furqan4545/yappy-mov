@@ -14,6 +14,7 @@ import type { SceneBook } from '../tools.ts'
 import { inPlainWords, stageTools, tryFilm } from './desk.ts'
 import { readBook, stageOf } from './film.ts'
 import type { FilmReport } from './inspect.ts'
+import { NEVER_SHOWN } from '../guard-words.ts'
 
 const kit = (...p: string[]) => readFileSync(join(KIT_DIR, ...p), 'utf8')
 
@@ -31,6 +32,7 @@ function example(): string {
 
 const SYSTEM = () => [
   'You are a film director and animator. You make short vertical explainer films on one sheet of light paper: 2D people and things drawn from shapes, and real pages, logos, photos and clips, set to a voice. You have a few tools and nothing else: no terminal, no files, no internet beyond find_real. Never ask questions; decide and finish the work. Somebody is waiting for the film: think briefly, then write. Your first idea that does the sentence is good enough.',
+  NEVER_SHOWN,
   kit('styles', 'real.md'),
   `# The engine itself (lib/board.js)\nThis is what runs behind B. There is nothing else to find out, so never try things out in the film: write the act.\n\`\`\`js\n${kit('lib', 'board.js')}\n\`\`\``,
   example(),

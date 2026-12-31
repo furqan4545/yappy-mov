@@ -13,6 +13,7 @@ import { notReady, type Ready } from './ready.ts'
 import type { Runner } from './runner.ts'
 import { agree, forgetSpeaker, voiceState } from './pipeline/voice.ts'
 import { askForFolder, brollInfo, makeFolder } from './broll-folder.ts'
+import { MOST, pausedUntil } from './pipeline/guard.ts'
 
 export const LIMITS = { voiceBytes: 60e6, fileBytes: 400e6, files: 12, seconds: 10 * 60, waiting: 20, cloudBytes: 2e9 }
 
@@ -273,6 +274,8 @@ export function makeServer(deps: Deps): Server {
   /** The film of the story is prepared and needs no AI. For everything else the setup has to be finished: 409, so the phone keeps the recording and
    *  asks again by itself. */
   const mustBeReady = (first?: boolean): void => {
+    const until = cloud ? null : pausedUntil()
+    if (until) throw new HttpError(403, 'paused', `${MOST} recordings within a day weren’t allowed, so Yappy makes no videos until ${new Date(until).toLocaleString('en-US', { weekday: 'long', hour: 'numeric', minute: '2-digit' })}.`)
     const r = cloud || first ? undefined : deps.readiness?.()
     if (r?.ready === false) throw new HttpError(409, 'not_ready', notReady(r.steps))
   }

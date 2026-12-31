@@ -12,6 +12,7 @@ These programs are inside the app as separate files (Contents/Helpers, Contents/
 | 3D icons: Microsoft Fluent emoji | MIT | https://github.com/microsoft/fluentui-emoji, licence in Contents/Resources/studio/kit/stage/icons |
 | Instrument Sans, Instrument Serif | SIL Open Font License 1.1 | licences in Contents/Resources/studio/kit/stage/fonts |
 | Montserrat, Caveat, Grandstander | SIL Open Font License 1.1 | licences in Contents/Resources/studio/kit/fonts |
+| Nudity check: Marqo/nsfw-image-detection-384, in Apple's Core ML format | Apache 2.0 | https://huggingface.co/Marqo/nsfw-image-detection-384, see Contents/Resources/studio/kit/guard/README.md |
 | three.js, GSAP, jose, qrcode-generator | MIT; GSAP its own free licence | in Contents/Resources/studio/node_modules |
 
 You may get the source of the GPL and LGPL parts at the addresses above.

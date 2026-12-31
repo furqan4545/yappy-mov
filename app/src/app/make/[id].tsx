@@ -207,6 +207,11 @@ export default function Make() {
       </ScrollView>
       <Text style={[t.small, { color: c.inkSoft, marginTop: space.s }]}>{item.own.length ? "Claude shows these where they fit your words." : picks ? "Optional. Add something just for this video." : "Optional. Without them, Claude finds or draws everything."}</Text>
       {route === "own" ? <BrollRows /> : null}
+      <Press role="link" label="Nothing sexual, hateful or cruel. See what isn’t allowed" onPress={() => router.push({ pathname: "/legal", params: { page: "rules" } })} style={styles.rules} testID="rules">
+        <Text style={[t.small, { color: c.inkSoft }]}>
+          Nothing sexual, hateful or cruel. <Text style={{ color: c.blue, fontWeight: "600" }}>See what isn’t allowed</Text>
+        </Text>
+      </Press>
       <Press label="Delete this recording" onPress={remove} style={styles.remove1} testID="delete">
         <Text style={[t.small, { color: c.red, fontWeight: "600" }]}>Delete this recording</Text>
       </Press>
@@ -221,6 +226,7 @@ const styles = StyleSheet.create({
   grid: { flexDirection: "row", flexWrap: "wrap", gap: space.m, rowGap: space.l },
   thumb: { width: 84, height: 84, borderRadius: radius.m, overflow: "hidden", alignItems: "center", justifyContent: "center" },
   remove: { position: "absolute", right: 5, top: 5, width: 22, height: 22, borderRadius: 11, backgroundColor: "rgba(0,0,0,0.6)", alignItems: "center", justifyContent: "center" },
-  remove1: { minHeight: HIT, justifyContent: "center", alignSelf: "flex-start", marginTop: space.l },
+  remove1: { minHeight: HIT, justifyContent: "center", alignSelf: "flex-start" },
+  rules: { minHeight: HIT, justifyContent: "center", marginTop: space.l },
   where: { flexDirection: "row", alignItems: "center", justifyContent: "center", gap: space.xs, minHeight: HIT, paddingTop: space.xs },
 });

@@ -9,6 +9,7 @@ import { tmpdir } from 'node:os'
 import { join } from 'node:path'
 import type { Readable, Writable } from 'node:stream'
 import { run } from '../../exec.ts'
+import { ADULT_SITE } from '../guard-words.ts'
 
 export const VIEW = { w: 430, h: 860, scale: 3 }
 const PHONE = 'Mozilla/5.0 (iPhone; CPU iPhone OS 26_0 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/26.0 Mobile/15E148 Safari/604.1'
@@ -40,6 +41,7 @@ export function publicUrl(raw: string): URL {
     throw new NotThere(`"${raw.slice(0, 80)}" is not a web address`)
   }
   if (!/^https?:$/.test(url.protocol) || url.username || url.password || privateHost(url.hostname)) throw new NotThere('this address is not a public website, so it was not opened')
+  if (ADULT_SITE.test(url.hostname)) throw new NotThere('this website is for adults, so it was not opened')
   return url
 }
 

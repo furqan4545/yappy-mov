@@ -7,7 +7,7 @@ import { Icon } from "@/components/Icon";
 import { Press } from "@/components/Press";
 import { Sheet } from "@/components/Sheet";
 import { useStore } from "@/hooks/useStore";
-import { library, posterOf, type Item } from "@/lib/library";
+import { library, notAllowed, posterOf, type Item } from "@/lib/library";
 import { clock, shownPercent } from "@/lib/progress";
 import { INK, YELLOW, radius, space, type as t, useColors } from "@/theme";
 
@@ -54,8 +54,8 @@ export default function Videos() {
 function Tile({ i, width, onPress }: { i: Item; width: number; onPress: () => void }) {
   const c = useColors();
   const ready = i.phase === "ready";
-  const status = i.phase === "draft" ? "Not made yet" : i.phase === "failed" ? "Needs another try" : ready ? clock(i.remote?.result?.seconds ?? i.seconds) : i.problem ? "Waiting for your Mac" : `${shownPercent(i)}%`;
-  const title = i.remote?.title ?? (i.phase === "draft" ? "Recording" : "Being made");
+  const status = i.phase === "draft" ? "Not made yet" : i.phase === "failed" ? (notAllowed(i) ? "Not allowed" : "Needs another try") : ready ? clock(i.remote?.result?.seconds ?? i.seconds) : i.problem ? "Waiting for your Mac" : `${shownPercent(i)}%`;
+  const title = i.remote?.title ?? (i.phase === "draft" || notAllowed(i) ? "Recording" : "Being made");
   return (
     <Press onPress={onPress} label={`${title}. ${status}. ${day.format(i.createdAt)}`} style={{ width }}>
       <View style={[styles.poster, { height: width * 1.5, backgroundColor: ready ? c.skeleton : c.stage }]}>

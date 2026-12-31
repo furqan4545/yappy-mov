@@ -2,7 +2,7 @@ import type { ExpoConfig } from "expo/config";
 
 const BUNDLE_ID = process.env.YAPPERBOARD_BUNDLE_ID ?? "com.yapperboard.app";
 // One higher for every build that goes on a phone, so that two builds can be told apart.
-const BUILD = "24";
+const BUILD = "25";
 /** Our own studio is only there with its address. Without it nothing a person says or adds ever reaches us. */
 const STUDIO = !!process.env.EXPO_PUBLIC_CLOUD_URL;
 const googleIos = process.env.EXPO_PUBLIC_GOOGLE_IOS_CLIENT_ID;
@@ -38,17 +38,15 @@ const config: ExpoConfig = {
     },
     privacyManifests: {
       NSPrivacyTracking: false,
-      NSPrivacyCollectedDataTypes: (STUDIO ? [
-        ["AudioData", "AppFunctionality"],
-        ["PhotosorVideos", "AppFunctionality"],
-        ["EmailAddress", "AppFunctionality"],
-        ["UserID", "AppFunctionality"],
-        ["PurchaseHistory", "AppFunctionality"],
-      ] : []).map(([type, purpose]) => ({
+      // A report ("Report" under a video) sends the reason and the title of the video, without a name: src/lib/report.ts. Everything else only leaves the phone for our own studio.
+      NSPrivacyCollectedDataTypes: [
+        ...["CustomerSupport", "OtherUserContent"].map((type) => ({ type, linked: false })),
+        ...(STUDIO ? ["AudioData", "PhotosorVideos", "EmailAddress", "UserID", "PurchaseHistory"] : []).map((type) => ({ type, linked: true })),
+      ].map(({ type, linked }) => ({
         NSPrivacyCollectedDataType: `NSPrivacyCollectedDataType${type}`,
-        NSPrivacyCollectedDataTypeLinked: true,
+        NSPrivacyCollectedDataTypeLinked: linked,
         NSPrivacyCollectedDataTypeTracking: false,
-        NSPrivacyCollectedDataTypePurposes: [`NSPrivacyCollectedDataTypePurpose${purpose}`],
+        NSPrivacyCollectedDataTypePurposes: ["NSPrivacyCollectedDataTypePurposeAppFunctionality"],
       })),
     },
   },

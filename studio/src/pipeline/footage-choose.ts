@@ -9,6 +9,7 @@ import { pool, sheets, still } from './footage-look.ts'
 import { footageTools, readList, saveList, type FootageBook, type Numbered } from './footage-tools.ts'
 import type { OwnFile, Plan } from './plan.ts'
 import type { TimedScene } from './project.ts'
+import { NEVER_SHOWN } from './guard-words.ts'
 
 export interface Pick {
   clip: Clip
@@ -137,7 +138,9 @@ How to choose
 - Leave out: writing across the picture, logos, watermarks, borders, computer-made animation, old television noise, people presenting to the camera, anything that would look silly or insulting next to these words, anything that reminds of war, injury or politics.
 - Never show the same subject twice (one moon, one sunset, one pair of shoes), except to answer the beginning at the end.
 - The first scene must make somebody stop scrolling. The last one must feel like an ending.
-- When nothing is honest for a scene, use find_more once for all those scenes together. If there is still nothing, answer null for it.`
+- When nothing is honest for a scene, use find_more once for all those scenes together. If there is still nothing, answer null for it.
+
+${NEVER_SHOWN}`
 
 export function choosePrompt(plan: Plan, scenes: TimedScene[], list: Numbered[]): string {
   const rows = scenes.map(s => {

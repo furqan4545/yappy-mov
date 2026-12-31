@@ -4,7 +4,7 @@ import { Text, View } from "react-native";
 import Animated, { FadeIn, FadeOut } from "react-native-reanimated";
 
 import { useStore } from "@/hooks/useStore";
-import { library } from "@/lib/library";
+import { library, notAllowed } from "@/lib/library";
 import { shownPercent } from "@/lib/progress";
 import { INK, YELLOW, radius, space, type as t } from "@/theme";
 import { Press } from "./Press";
@@ -15,7 +15,7 @@ export function MakingPill() {
   const i = items.find((x) => x.phase === "sending" || x.phase === "making") ?? items.find((x) => (x.phase === "ready" || x.phase === "failed") && !x.seen);
   if (!i) return <View style={{ flex: 1 }} />;
   const ready = i.phase === "ready";
-  const text = ready ? "Ready to watch" : i.phase === "failed" ? "Needs another try" : i.problem ? "Waiting for your Mac" : `Making your video, ${shownPercent(i)}%`;
+  const text = ready ? "Ready to watch" : i.phase === "failed" ? (notAllowed(i) ? "Not allowed" : "Needs another try") : i.problem ? "Waiting for your Mac" : `Making your video, ${shownPercent(i)}%`;
   return (
     <Animated.View entering={FadeIn.duration(200)} exiting={FadeOut.duration(140)} style={{ flex: 1 }}>
       <Press

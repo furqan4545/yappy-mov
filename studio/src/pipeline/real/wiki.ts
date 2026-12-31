@@ -173,7 +173,7 @@ export function readHits(html: string): Hit[] {
 /** Results for a few words. An empty list when DuckDuckGo doesn't want to answer: then we don't insist. */
 export async function search(words: string, signal: AbortSignal): Promise<Hit[]> {
   try {
-    const { data } = await fetchPublic(`https://html.duckduckgo.com/html/?${new URLSearchParams({ q: words.slice(0, 120), kl: 'us-en' })}`, signal, 3e6)
+    const { data } = await fetchPublic(`https://html.duckduckgo.com/html/?${new URLSearchParams({ q: words.slice(0, 120), kl: 'us-en', kp: '1' })}`, signal, 3e6)
     return readHits(data.toString())
   } catch {
     signal.throwIfAborted()

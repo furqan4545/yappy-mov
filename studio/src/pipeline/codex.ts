@@ -122,7 +122,7 @@ function codexProblem(why: string, model: string): ClaudeError {
   if (/model.{0,80}(not supported|does not exist|not available|not have access)|requires a newer version/i.test(why)) return new ClaudeError('model', `Your ChatGPT plan can’t use ${name}, it needs Plus or higher. ${CHOOSE}`)
   if (/not logged in|codex login|log in again|sign in again|refresh token|401|unauthorized/i.test(why)) return new ClaudeError('login', 'ChatGPT is signed out on your computer. Open Yappy’s settings there and press Sign In.')
   if (/usage limit|rate limit|429|quota|out of credits|too many requests|at capacity|overloaded/i.test(why)) return new ClaudeError('limit', 'ChatGPT has hit its usage limit. Try again when it resets.')
-  if (/flagged|content policy|usage policies/i.test(why)) return new ClaudeError('limit', 'ChatGPT would rather not make this one into a video.')
+  if (/flagged|content policy|usage policies/i.test(why)) return new ClaudeError('refused', 'ChatGPT would rather not make this one into a video.')
   return new ClaudeError('failed', `ChatGPT stopped before it finished. ${why.trim().slice(-300)}`)
 }
 

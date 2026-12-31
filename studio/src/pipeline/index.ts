@@ -17,8 +17,9 @@ import { drawScenes } from './draw.ts'
 import { SPEED, checkVideo, fasterVoice, poster, renderVideo } from './finish.ts'
 import { ClaudeError } from './claude.ts'
 import { lookThrough, plainPicture, readShots, type Shot } from './broll.ts'
-import { makeFirst } from './first.ts'
+import { canThink, makeFirst } from './first.ts'
 import { gatherClips } from './footage.ts'
+import { NotAllowed, keepSafe, lookThroughFilm } from './guard.ts'
 import { isPacked, joinWords, listen, type Heard } from './listen.ts'
 import { keepOwnVoice } from './own-voice.ts'
 import { lastText, short, speaker as says } from './live.ts'
@@ -73,7 +74,7 @@ export async function makeVideo(o: MakeInput): Promise<Made> {
   mkdirSync(o.stillsDir, { recursive: true })
   // Somebody's very first video is our short story. Its film is prepared, and needs neither a model nor the parts that are still on their way.
   if (video.first && !isCloud()) {
-    const first = await makeFirst({ ...o, voice: join(o.inDir, video.files.find(f => f.kind === 'voice')!.name), ownFiles: () => prepareOwn(o) })
+    const first = await makeFirst({ ...o, voice: join(o.inDir, video.files.find(f => f.kind === 'voice')!.name), ownFiles: () => safePictures(o) })
     if (first) return first
   }
   // Nobody waits for it: a film whose sounds come before the ear is there gets the ones from the kit.
@@ -91,9 +92,13 @@ export async function makeVideo(o: MakeInput): Promise<Made> {
   // 2. Choose the best parts and plan the scenes
   o.update({ step: 'choosing', percent: STEP_AT.choosing, message: 'Picking the best parts' })
   const added = await prepareOwn(o)
+  // Whether this may become a video at all. It is found out next to the edit, so nobody waits for it, and nothing is fetched, drawn or spoken before.
+  const allowed = keepSafe({ dir, words: heard.words.map(w => w.text).join(' '), note: video.note, own: added, model: o.model, signal }).then(r => void (cost += r.costUsd))
+  /** Goes on with the work, and stops at once when it turns out that it isn't. */
+  const unless = <T>(work: Promise<T>): Promise<T> => Promise.race([work, allowed.then(() => work)])
   /** Their own files that are really in this film: what they added by hand, and what the plan took from their folder. */
   let own = added
-  let speaker = await speakerFor(o, heard)
+  let speaker = await unless(speakerFor(o, heard))
   /** Says what is going on, step by step. */
   const steps = (say = (message: string) => o.update({ message })) => says(say)
   let voiceBy: string | null = null
@@ -111,7 +116,7 @@ export async function makeVideo(o: MakeInput): Promise<Made> {
   }
   // A plan from before the recording was edited points at words that are gone.
   let plan = speaker || existsSync(join(dir, 'own.json')) ? readJsonFile<Plan>(join(dir, 'plan.json')) : undefined
-  if (!speaker) await keepOwn()
+  if (!speaker) await unless(keepOwn())
   const think = async () => {
     const now = steps()
     now.is(speaker ? 'Writing the script' : 'Planning the pictures')
@@ -131,7 +136,8 @@ export async function makeVideo(o: MakeInput): Promise<Made> {
     return left
   }
   // A plan made for the other voice doesn't fit this one.
-  if (!plan || (plan.spoken ?? null) !== null !== !!speaker) plan = await think()
+  if (!plan || (plan.spoken ?? null) !== null !== !!speaker) plan = await unless(think())
+  await allowed
   plan = await take(plan)
 
   // 3. The real things, and the voice
@@ -362,7 +368,8 @@ export async function makeVideo(o: MakeInput): Promise<Made> {
     })
   }
   await render()
-  const checked = await checkVideo(file, fast(seconds), signal)
+  const [checked, looked] = await Promise.all([checkVideo(file, fast(seconds), signal), lookThroughFilm({ dir, film: file, model: o.model, signal })])
+  cost += looked.costUsd
   const posterFile = join(dir, 'poster.jpg')
   await poster(file, scenes.slice(0, 5).map(s => fast(s.start + (s.end - s.start) * 0.6)), posterFile)
   return { file, poster: posterFile, result: { ...checked, credits: [...new Set(credits)] }, costUsd: cost, took: Date.now() - t0 }
@@ -497,6 +504,18 @@ export async function prepareOwn(o: MakeInput): Promise<OwnFile[]> {
   }
   if (lost) o.update({ skipped: lost })
   return out
+}
+
+/** The same for somebody's first video: nobody may have signed in to an AI yet, or it doesn't answer. Then this Mac looks by itself. */
+async function safePictures(o: MakeInput): Promise<OwnFile[]> {
+  const own = await prepareOwn(o)
+  if (!own.length) return own
+  const look = (alone: boolean) => keepSafe({ dir: o.dir, words: '', own, model: o.model, signal: o.signal, alone })
+  await look(!(await canThink())).catch((err: unknown) => {
+    if (err instanceof NotAllowed || o.signal.aborted) throw err
+    return look(true)
+  })
+  return own
 }
 
 /** What lies in their folder, when they allow it. A folder that is empty, gone or locked never stops a video: then it is made without. */
