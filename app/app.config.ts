@@ -2,7 +2,7 @@ import type { ExpoConfig } from "expo/config";
 
 const BUNDLE_ID = process.env.YAPPERBOARD_BUNDLE_ID ?? "com.yapperboard.app";
 // One higher for every build that goes on a phone, so that two builds can be told apart.
-const BUILD = "23";
+const BUILD = "24";
 /** Our own studio is only there with its address. Without it nothing a person says or adds ever reaches us. */
 const STUDIO = !!process.env.EXPO_PUBLIC_CLOUD_URL;
 const googleIos = process.env.EXPO_PUBLIC_GOOGLE_IOS_CLIENT_ID;
