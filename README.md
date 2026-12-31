@@ -103,7 +103,7 @@ Stuck? Look at [the longer guide](docs/building.md).
 
 ## Where does my voice go?
 
-To your own Mac. Away from home it travels over our string, which hands it on and keeps nothing.
+To your own Mac. Away from home it travels over our string, which hands it on and doesn't keep it.
 The AI reads your words and looks at pictures from the video. It never gets the recording. [More about privacy](https://yappy.mov/privacy)
 
 ## May I use the code?
